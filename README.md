@@ -67,6 +67,35 @@ NPC 有各自的动机、秘密和牵挂。他们会帮忙、隐瞒、撒谎，�
   <br><sub>同一场调查，两个现场</sub>
 </p>
 
+会合时，挑一张现场照片，或翻开一份手稿，勾选要递给的队友。你能看到谁已收到。对方可以回到自己的线索板，随时翻看原件。
+
+<table>
+  <tr>
+    <td width="50%"><a href="docs/img/materials.png"><img src="docs/img/materials.png" width="100%" alt="雪街照片下方列出两位队友，托马斯已收到，哈罗德正被选中"></a></td>
+    <td width="50%"><a href="docs/img/material-handout.png"><img src="docs/img/material-handout.png" width="100%" alt="萨缪尔的速写与手稿原文并排显示"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>挑选照片和收件人</sub></td>
+    <td align="center"><sub>翻看手稿</sub></td>
+  </tr>
+</table>
+
+<details>
+<summary>从队伍到队友的线索板</summary>
+
+<table>
+  <tr>
+    <td width="50%"><a href="docs/img/team.png"><img src="docs/img/team.png" width="100%" alt="调查员在出租屋会合，队伍面板列出各自的行动状态"></a></td>
+    <td width="50%"><a href="docs/img/received-photo.png"><img src="docs/img/received-photo.png" width="100%" alt="托马斯从自己的线索板翻开艾格尼丝递来的雪街照片"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>队伍与协作</sub></td>
+    <td align="center"><sub>队友收到的照片</sub></td>
+  </tr>
+</table>
+
+</details>
+
 ### 画面跟着故事变
 
 照片与插图化作真彩字符画，天色、雨雪和雾气随场景变化。你可以在块字符、点阵、速写和纯 ASCII 等画风之间切换，选择自己喜欢的样子。
@@ -131,13 +160,37 @@ NPC 有各自的动机、秘密和牵挂。他们会帮忙、隐瞒、撒谎，�
   </tr>
   <tr>
     <td><a href="docs/img/sanity.png"><img src="docs/img/sanity.png" width="100%" alt="理智损失使部分叙述文字短暂变成乱码"></a></td>
-    <td><a href="docs/img/madness.png"><img src="docs/img/madness.png" width="100%" alt="临时疯狂期间，调查员看到的文字夹杂乱码"></a></td>
+    <td><a href="docs/img/madness.png"><img src="docs/img/madness.png" width="100%" alt="公墓里的一段记忆出现空白，哈罗德想回头看看是谁在叫他"></a></td>
   </tr>
   <tr>
     <td align="center"><sub>失去理智</sub></td>
-    <td align="center"><sub>临时疯狂</sub></td>
+    <td align="center"><sub>记忆断层与执念</sub></td>
   </tr>
 </table>
+
+同在一间屋里，艾格尼丝听见有人在耳边说“别喝第二杯”。托马斯只听见多琳招呼大家把杯子挪近一点。
+
+<table>
+  <tr>
+    <td width="50%"><a href="docs/img/perception-affected.png"><img src="docs/img/perception-affected.png" width="100%" alt="艾格尼丝听见柜门后有人低语，眼前站着一个湿漉漉的报务员"></a></td>
+    <td width="50%"><a href="docs/img/perception-witness.png"><img src="docs/img/perception-witness.png" width="100%" alt="同一间屋里，托马斯看见多琳正要给杯子倒水"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>艾格尼丝的所见</sub></td>
+    <td align="center"><sub>托马斯的所见</sub></td>
+  </tr>
+</table>
+
+异化也可能在人物卡上留下痕迹。你可以把这次经历写成自己的话，或等团里安静下来再决定。
+
+<details>
+<summary>哈罗德的心态裂痕</summary>
+
+<p align="center">
+  <a href="docs/img/fracture.png"><img src="docs/img/fracture.png" width="80%" alt="哈罗德选择问起一位故人，亲手改写这段经历留在人物卡上的措辞"></a>
+</p>
+
+</details>
 
 游戏以《克苏鲁的呼唤》第 7 版为基础，也提供绿色三角洲规则包。你可以导入手上的规则书，查阅原文，或为自己的团加入家规。
 
@@ -179,11 +232,18 @@ NPC 有各自的动机、秘密和牵挂。他们会帮忙、隐瞒、撒谎，�
 
 每回合自动存档，随时继续调查。结束后，可以重看整局经过，切换调查员视角，看看队友当时经历了什么。回放无需连接模型。
 
+结团时，翻开案卷可以重访调查经过、读后日谈，把这次经历写回人物卡。
+
+<p align="center">
+  <a href="docs/img/debrief.png"><img src="docs/img/debrief.png" width="100%" alt="结团案卷并列呈现调查员、最后的现场和本局结果"></a>
+  <br><sub>结团案卷</sub>
+</p>
+
 ## 安装
 
 [中国大陆免代理安装](https://satoshinji2992.github.io/autokeeper/#install) · [卸载](docs/playing.md#卸载)
 
-当前版本 **0.0.11.1**。支持 Windows x64 和 Linux x86_64（不支持 mac 系统）。
+当前版本 **0.0.12.0**。支持 Windows x64 和 Linux x86_64（不支持 mac 系统）。
 
 **Windows PowerShell**
 
