@@ -95,6 +95,7 @@ if (-not $env:AUTOKEEPER_NO_STATS) {
 }
 
 Write-Host "Setting up AutoKeeper."
+# setup reads network choices and model preferences from the console, or defers them with --no-login.
 $SetupOptions = @()
 if ($env:AUTOKEEPER_NO_LOGIN) { $SetupOptions = @("--no-login") }
 & (Join-Path $Bin "autokeeper.exe") setup @SetupOptions

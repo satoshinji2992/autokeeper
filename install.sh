@@ -6,7 +6,7 @@
 # 可选环境变量：
 #   AUTOKEEPER_VERSION  装哪个版本，如 0.0.7（默认最新）
 #   AUTOKEEPER_EXTRAS   可选组件，如 graphrag（模组原文检索，约 1 GB）
-#   AUTOKEEPER_NO_LOGIN=1  跳过交互式模型设置
+#   AUTOKEEPER_NO_LOGIN=1  跳过联网选项和模型设置，首次交互运行时再询问
 #   AUTOKEEPER_NO_MODIFY_PATH=1  不改 shell 配置文件里的 PATH
 #   AUTOKEEPER_NO_STATS=1  跳过匿名安装统计
 set -euo pipefail
