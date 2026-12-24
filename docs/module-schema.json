@@ -3921,6 +3921,14 @@
    "title": "Opening Places",
    "type": "object"
   },
+  "opening_people": {
+   "additionalProperties": {
+    "type": "string"
+   },
+   "description": "开局全桌已认识的人物 id 及当时使用的称呼",
+   "title": "Opening People",
+   "type": "object"
+  },
   "title": {
    "title": "Title",
    "type": "string"
