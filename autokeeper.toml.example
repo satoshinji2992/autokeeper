@@ -1,6 +1,7 @@
-# 复制为 autokeeper.toml 后修改。backend 可选 claude / api / codex / gemini-cli。
+# 复制为 autokeeper.toml 后修改。backend 可选 claude / api / codex。
 module = "zhuishuren"
 theme = "amber"          # amber / phosphor / lavender / blood
+# agent_cli = "auto"     # auto（默认，跟随模型，第三方 API 默认 Claude Code）/ claude / codex
 # tips = false           # 关掉新手提示（游戏里按 F1，新手指南底下也能开关）
 
 [roles.keeper]
@@ -13,9 +14,8 @@ backend = "claude"
 model = "claude-haiku-5-5"
 effort = "medium"
 
-# 若复用 Gemini CLI 登录，选 backend = "gemini-cli"，model = "default" 或 CLI 支持的模型 ID。
-# Gemini API 示例（需要 GOOGLE_API_KEY / GEMINI_API_KEY）：
+# OpenRouter 示例（需要 OPENROUTER_API_KEY）：
 # [roles.investigator]
 # backend = "api"
-# model = "google_genai:gemini-3.5-flash"
-# effort = "low"
+# model = "openrouter:deepseek/deepseek-chat"
+# effort = "none"

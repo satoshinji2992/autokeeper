@@ -1,5 +1,7 @@
 locations:
 - id: huochezhan
+  visible_places:
+    zhenzhongxin: 阿诺兹堡镇中心
   public: true
   name: 阿诺兹堡火车站
   art: huochezhan
@@ -23,6 +25,9 @@ locations:
   - when: hour:7-9
     change: 站台边停着一列刚到的早班车，车头还冒着白汽，行李车横在站台中间。
 - id: jinboer_jia
+  visible_places:
+    jiefang: 艾尔斯伯里大街
+    mudi: 公墓
   name: 金博尔家
   aliases:
   - 托马斯家
@@ -173,6 +178,8 @@ locations:
   outdoors: false
   ground: building
 - id: shufang
+  visible_places:
+    mudi: 公墓
   name: 道格拉斯的书房
   within: jinboer_jia
   art: shufang
@@ -207,6 +214,8 @@ locations:
     - 书房窗户
     prompt: 一扇旧式木框窗，油漆起皮，窗台内侧积着一线浅色细干土；玻璃上映出屋后公墓的树影，窗下露出一角旧书桌。
 - id: jiefang
+  visible_places:
+    jinboer_jia: 金博尔家
   public: true
   name: 艾尔斯伯里大街
   art: jiefang
@@ -544,6 +553,8 @@ locations:
     - 陵墓内部
     prompt: 一间石砌的小室，四壁挂着深色水痕，地上散着碎石和层层干土，手电光只照出面前几步。
 - id: suidao
+  visible_places:
+    mudi: 公墓
   name: 地底隧道网
   within: mudi
   art: suidao
@@ -663,6 +674,9 @@ locations:
     change: 一条岔道被新填的湿土和碎石堵死，土色比四壁新得多，爪痕到那里就断了。
     'on': suidao_fork
 - id: zhenzhongxin
+  visible_places:
+    tushuguan: 图书馆
+    jingju: 警察局
   public: true
   name: 阿诺兹堡镇中心
   art: zhenzhongxin
@@ -726,6 +740,9 @@ locations:
   outdoors: false
   ground: building
 - id: baoshe
+  visible_places:
+    bianjibu: 编辑部
+    ziliaoshi: 资料室
   public: true
   name: 《阿诺兹堡广告报》报社
   within: zhenzhongxin
@@ -746,6 +763,8 @@ locations:
   outdoors: false
   ground: building
 - id: kongwoshi
+  visible_places:
+    mudi: 公墓
   name: 调查员的空卧室
   read_aloud: 一间收拾出来的空卧室，一张铺好的床、一把椅子、一只空衣柜，行李可以放在床脚。窗外就是屋后的公墓，老树的影子压在窗玻璃上。
   within: jinboer_jia
@@ -769,6 +788,8 @@ locations:
   outdoors: false
   ground: building
 - id: bianjibu
+  visible_places:
+    ziliaoshi: 资料室
   name: 编辑部
   read_aloud: 楼上的编辑部烟雾缭绕，几张桌子上堆满校样和稿纸，打字机噼啪作响。走廊尽头有一扇门，门上写着“资料室”。
   within: baoshe

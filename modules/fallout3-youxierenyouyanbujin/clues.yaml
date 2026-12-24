@@ -314,6 +314,14 @@ clues:
   - k_jensen
 handouts:
 - id: h_town_map
+  named_places:
+    church: 美以美会堂
+    steakhouse: 埃尔默牛排馆
+    police_station: 警察局
+    mother_bakers: 贝克妈妈菜
+    bank: 斯托威尔商业信托储蓄银行
+    park_mine: 公园
+    hospital: 医院
   title: 斯托威尔镇地图
   kind: 地图
   originals:

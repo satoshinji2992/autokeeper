@@ -6,6 +6,7 @@
 # 可选环境变量：
 #   AUTOKEEPER_VERSION  装哪个版本，如 0.0.7（默认最新）
 #   AUTOKEEPER_EXTRAS   可选组件，如 graphrag（模组原文检索，约 1 GB）
+#   AUTOKEEPER_AGENT_CLI  内置工作区 CLI：auto（默认，跟随模型方案，第三方 API 默认 Claude Code）/ claude / codex
 #   AUTOKEEPER_NO_LOGIN=1  跳过联网选项和模型设置，首次交互运行时再询问
 #   AUTOKEEPER_NO_MODIFY_PATH=1  不改 shell 配置文件里的 PATH
 #   AUTOKEEPER_NO_STATS=1  跳过匿名安装统计
@@ -79,10 +80,14 @@ if [ -z "${AUTOKEEPER_NO_STATS:-}" ] && command -v curl >/dev/null; then
 fi
 
 say "初始化…"
+setup_args=()
+if [ -n "${AUTOKEEPER_AGENT_CLI:-}" ]; then
+  setup_args+=(--cli "$AUTOKEEPER_AGENT_CLI")
+fi
 if [ -z "${AUTOKEEPER_NO_LOGIN:-}" ] && { : </dev/tty; } 2>/dev/null; then  # a terminal to ask in; curl | bash gives the script stdin
-  "$BIN/autokeeper" setup </dev/tty || die "初始化没完成：上面是报错。解决后运行 autokeeper setup。"
+  "$BIN/autokeeper" setup "${setup_args[@]}" </dev/tty || die "初始化没完成：上面是报错。解决后运行 autokeeper setup。"
 else
-  "$BIN/autokeeper" setup --no-login || die "初始化没完成：上面是报错。解决后运行 autokeeper setup。"
+  "$BIN/autokeeper" setup --no-login "${setup_args[@]}" || die "初始化没完成：上面是报错。解决后运行 autokeeper setup。"
 fi
 
 case ":$PATH:" in

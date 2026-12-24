@@ -1,5 +1,7 @@
 locations:
 - id: meeting_house
+  visible_places:
+    main_street: 大街
   name: 聚会的小屋
   art: meeting_house
   weather:
@@ -33,6 +35,8 @@ locations:
     change: 门廊地板上躺着一具衣衫褴褛、满身污秽和伤疤的男尸，眼睛还睁着。
     'on': meeting_porch_body
 - id: main_street
+  visible_places:
+    gregson_store: 杂货店
   name: 斯托威尔大街
   art: main_street
   public: true
@@ -420,6 +424,8 @@ locations:
   outdoors: true
   ground: fields
 - id: hart_house
+  visible_places:
+    greenhouse: 温室
   name: 哈特教授宅
   art: hart_house
   aliases:

@@ -58,8 +58,11 @@ def handle(event, ctx, api):
 
 题目和小游戏：`{"kind":"prompt","key":"dial1","who":"调查员 id（不写就是正在行动的人）","title":"保险箱","text":"第一个转盘拨到几？","style":"number","low":0,"high":9}`。`style`：`choice`（options 2–8 个按钮，答案是选中的那项）、`text`（最多 80 字）、`number`（low–high 的整数）、`order`（把 options 排成顺序，答案是列表）、`pick`（挑若干项，答案是列表）、`board`（`board` 是最多 8×8 的格子，每格最多 4 字宽，答案是 `[行, 列]`，从 0 数）。可选 `default`（没人答时用；不写就取第一项、low、空字、原顺序、不选、左上角），`timeout` 秒（10–900，默认 180），`ai`（AI 调查员怎么答：`default` 或 `random`）。答案作为新的 `answer` 事件回到同一个 handle，state 照常保存，所以多步小游戏就是 prompt → answer → prompt 的循环。一次输出最多一个 prompt；每人同时只开一道题；一局小游戏最多 30 步；非 answer 事件每轮最多开 2 道题。`by` 不是 player 时多半表示玩家没空，按默认收场就好。
 
+有些规则在行动开始时生效，例如开始守夜。该动作在清单里声明 `before_time: true`，KP 仍通过 `Settlement.plugins` 调用。此时若需要玩家先做决定，返回带 `interrupt: true` 的 `note`，这一拍在原时刻停住。其余动作在结算时生效。
+`ctx.members` 列出当前组的调查员 id，`ctx.investigators` 中的每位调查员带有 `location`、`can_act` 和 `luck`。多组共用插件状态，规则需按参与者分别记账。
+
 其他效果：
-- `timer`：`{"kind":"timer","key":"candle","minutes":30}` 或 `"rounds":3`，到点触发 `timer` 事件；两样都不写表示取消。`schedule`：`{"kind":"schedule","key":"dawn","at":"D2 06:00"}`。
+- `timer`：`{"kind":"timer","key":"candle","minutes":30}` 或 `"rounds":3`，到点触发 `timer` 事件；两样都不写表示取消。`schedule`：`{"kind":"schedule","key":"dawn","at":"D2 06:00"}`。可填 who 跟随该调查员所在组，按插件、key、who 替换或取消。个人计时按本人时间结算，默认只有本人收到结果。分钟计时填 `interrupt: true` 会在到点时交回行动权。需要集体检定时填 `collective: true`。同组同室、同 key 同截止的登记者都到点后，timer 钩子收到原 key、who 和 participants。只有参与者收到结果。用绝对时间 schedule 对齐时钟有差异的同伴。
 - `item`：`{"kind":"item","who":"调查员 id","key":"铜钥匙","amount":1}`，`-1` 拿走。
 - `hint`：`{"kind":"hint","text":"一句话"}`，守秘人这一轮必须用一句话写进叙述，标明来自规则；一次一句，最多 80 字。
 - `attitude`：`{"kind":"attitude","npc":"NPC id","amount":1,"text":"为什么"}`，-3…3，记成 NPC 对调查员的态度，NPC 说话时会照着。
@@ -82,7 +85,7 @@ def handle(event, ctx, api):
 
 对应测试：`{"name":"开场","event":{"hook":"command","command":"降神","text":""},"expected_effects":[{"kind":"prompt","key":"ask","title":"降神会","style":"choice","text":"烛火一跳。你想问什么？","options":["你是谁","你在找什么"]}]}`，再加一项 answer 事件的测试。
 
-`roll` 的 `who` 是实际检定者，可能是队友、NPC 或怪物，不等同于 `ctx.acting`。用 `source` 和 `purpose` 过滤关心的检定；普通行动、事件、战斗、追逐及理智／伤势连带检定均可产生通知。等待幸运或孤注一掷选择时不提前投递最终结果，同一结果只处理一次；插件自身引发的检定保留记录，但不递归触发 roll 钩子。详细类型与提交约定见 `docs/check-interface.md`。
+`roll` 的 `who` 是实际检定者，可能是队友、NPC 或怪物，不等同于 `ctx.acting`。用 `source` 和 `purpose` 过滤关心的检定；普通行动、事件、战斗、追逐及理智／伤势连带检定均可产生通知。等待幸运或孤注一掷选择时不提前投递最终结果，同一结果只处理一次；插件自身引发的检定保留记录，但不递归触发 roll 钩子。
 
 ## 改核心规则、记数值、给守秘人的暗账
 

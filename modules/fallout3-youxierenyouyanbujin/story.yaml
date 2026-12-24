@@ -29,6 +29,7 @@ events:
   fight:
   - mccurdy
   surprise: party
+  surprise_unless: 聆听
   stakes:
   - when: dead:mccurdy
     flags:

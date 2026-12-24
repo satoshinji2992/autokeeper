@@ -2,6 +2,11 @@
  "$defs": {
   "Action": {
    "properties": {
+    "before_time": {
+     "default": false,
+     "title": "Before Time",
+     "type": "boolean"
+    },
     "name": {
      "pattern": "^[a-z][a-z0-9_]{0,47}$",
      "title": "Name",
@@ -1015,6 +1020,12 @@
      "title": "Surprise",
      "type": "string"
     },
+    "surprise_unless": {
+     "default": "",
+     "description": "原文明示调查员可通过检定提前察觉来袭时，填技能名。仅当日、本次停留期间亲自通过该检定的调查员免于措手不及。",
+     "title": "Surprise Unless",
+     "type": "string"
+    },
     "chase": {
      "description": "这件事发生时开始追逐：追或逃的 NPC 或怪物 id。写了 fight 就不写这个：打起来以后调查员逃跑，会追的对手自己会追",
      "items": {
@@ -1385,6 +1396,14 @@
     "id": {
      "title": "Id",
      "type": "string"
+    },
+    "named_places": {
+     "additionalProperties": {
+      "type": "string"
+     },
+     "description": "材料明确标出的地点 id 及原件使用的称呼",
+     "title": "Named Places",
+     "type": "object"
     },
     "title": {
      "title": "Title",
@@ -1949,6 +1968,14 @@
     "id": {
      "title": "Id",
      "type": "string"
+    },
+    "visible_places": {
+     "additionalProperties": {
+      "type": "string"
+     },
+     "description": "到达后可看到的地点 id 及现场使用的称呼",
+     "title": "Visible Places",
+     "type": "object"
     },
     "name": {
      "title": "Name",
@@ -3833,6 +3860,12 @@
      "description": "这条路本身就是哪个街道地点（地点 id），比如主街；不是留空",
      "title": "Street",
      "type": "string"
+    },
+    "one_way": {
+     "default": false,
+     "description": "单向通路（画图时沿 points 方向标箭头）",
+     "title": "One Way",
+     "type": "boolean"
     }
    },
    "required": [
@@ -3879,6 +3912,14 @@
   "id": {
    "title": "Id",
    "type": "string"
+  },
+  "opening_places": {
+   "additionalProperties": {
+    "type": "string"
+   },
+   "description": "开局全桌已知的地点 id 及当时使用的称呼",
+   "title": "Opening Places",
+   "type": "object"
   },
   "title": {
    "title": "Title",
@@ -3974,13 +4015,6 @@
     "type": "object"
    },
    "title": "Plugin Info",
-   "type": "array"
-  },
-  "directed": {
-   "items": {
-    "type": "string"
-   },
-   "title": "Directed",
    "type": "array"
   },
   "hook": {

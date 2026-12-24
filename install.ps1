@@ -95,9 +95,10 @@ if (-not $env:AUTOKEEPER_NO_STATS) {
 }
 
 Write-Host "Setting up AutoKeeper."
-# setup reads network choices and model preferences from the console, or defers them with --no-login.
+# setup reads network choices, model preferences and built-in workspace CLI from the console, or defers them with --no-login.
 $SetupOptions = @()
-if ($env:AUTOKEEPER_NO_LOGIN) { $SetupOptions = @("--no-login") }
+if ($env:AUTOKEEPER_NO_LOGIN) { $SetupOptions += "--no-login" }
+if ($env:AUTOKEEPER_AGENT_CLI) { $SetupOptions += @("--cli", $env:AUTOKEEPER_AGENT_CLI) }
 & (Join-Path $Bin "autokeeper.exe") setup @SetupOptions
 if ($LASTEXITCODE -ne 0) { Fail "Setup failed. Check the output above, then run autokeeper setup." }
 

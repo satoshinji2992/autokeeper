@@ -82,6 +82,10 @@ flags:
   sign_f_mud_on_sill_1: 伏笔 f_mud_on_sill 第 1 步露出了，场景图换成：窗台原有的浅色干土上多了几粒深色湿泥。（露出时由引擎设置）
 start: huochezhan
 start_time: D1 08:15
+opening_places:
+  jiefang: 艾尔斯伯里大街
+  jinboer_jia: 金博尔家
+  mudi: 公墓
 opening: |
   1922 年，早班火车在阿诺兹堡停下。你带着行李踏上站台，身后的车轮还在吱呀作响。
   托马斯·金博尔的信放在你衣袋里，信封上的地址是艾尔斯伯里大街 218 号；他愿意为找书的事付十美元，

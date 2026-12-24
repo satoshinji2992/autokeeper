@@ -447,6 +447,16 @@ clues:
   sanity: null
 handouts:
 - id: h_map_plain
+  named_places:
+    ratger_house: 出租屋
+    post_office: 邮局
+    church: 教堂
+    clinic: 安特医生的诊所
+    darvill_house: 达维尔家
+    satin_hill: 绸缎山
+    brucker_farm: 西北农场
+    eastman_house: 伊斯特曼家
+    cardwell_farm: 原卡德威尔家
   title: 分发材料 1a——埃斯内尔地图（黑字地名版）
   kind: 手绘地图
   text: |-
@@ -456,6 +466,9 @@ handouts:
   images: []
   paper: card
 - id: h_map_full
+  named_places:
+    satin_hill: 绸缎山
+    eastman_house: 伊斯特曼家
   title: 分发材料 1——埃斯内尔地图（完整）
   kind: 手绘地图
   text: |-
