@@ -383,6 +383,19 @@ sketches:
 items:
 - id: stanley_revolver
   name: 警用左轮手枪
+  weapon:
+    skill: 射击(手枪)
+    damage: 1D10
+    firearm: true
+    impale: true
+    range: 15
+    shots: 1
+    volley: 3
+    mechanism: revolver
+    loading: rounds
+    malfunction: 100
+    capacity: 6
+    loaded: 6
   description: 副警长斯坦利腰间的左轮手枪
   where: police_station
   owner: stanley

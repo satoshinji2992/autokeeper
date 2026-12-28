@@ -303,6 +303,7 @@ locations:
   aliases:
   - 杂货店
   - 格雷格森
+  - 商店
   read_aloud: 一家货架堆得满满的杂货店，柜台边有汽水机，孩子们常在这儿买汽水。
   keeper: 麦克迪原本在镇上杂货店理货。阿诺德可能来这里买食材；布拉德和托德聊腻了物理会来喝汽水。
   features:
@@ -520,6 +521,7 @@ locations:
     change: 镜旁一本摊开的记录本，写满一行行人名，每个名字后面标着两种不同的记号。
     'on': greenhouse_scope
 - id: ferguson_kitchen
+  exit_label: 厨房
   name: 弗格森家厨房
   read_aloud: 厨房里暖烘烘的，烤箱开着，案板上摆着面粉和蛋糕模子，炉子上的咖啡壶冒着热气。
   within: ferguson_house
@@ -532,6 +534,7 @@ locations:
   outdoors: false
   ground: building
 - id: ferguson_basement
+  exit_label: 地下室
   name: 弗格森家地下室
   read_aloud: 楼梯通向一间昏暗的地下室，一股药水和血腥混在一起的气味扑面而来。
   within: ferguson_house
@@ -549,6 +552,7 @@ locations:
     - 解剖台
     prompt: 昏暗的地下室，一张带皮束带的木台，旁边白托盘里摆着解剖刀和骨锯，地面湿漉漉的，墙上一盏灯泡发黄。
 - id: steakhouse_kitchen
+  exit_label: 后厨
   name: 牛排馆后厨
   read_aloud: 后厨里油烟呛人，几个厨工低头忙活，没人说话。水槽边一个胖大的男人围裙湿透，一遍遍洗着同一摞盘子。
   within: steakhouse
@@ -561,6 +565,7 @@ locations:
   outdoors: false
   ground: building
 - id: steakhouse_alley
+  exit_label: 后巷
   name: 牛排馆后巷
   read_aloud: 后门外是一条窄巷，墙根堆着垃圾桶，地上汪着油水。
   within: steakhouse
@@ -572,6 +577,7 @@ locations:
   outdoors: true
   ground: street
 - id: police_cell_corridor
+  exit_label: 牢房过道
   name: 牢房过道
   read_aloud: 值班室后面是一条窄过道，一侧排着四扇铁栅栏门，灯泡昏黄。
   within: police_station
@@ -585,6 +591,7 @@ locations:
   outdoors: false
   ground: building
 - id: police_cell_1
+  exit_label: 一号牢房
   name: 一号牢房
   read_aloud: 一间窄小的牢房，一张铁床，一只便桶，墙上刻满划痕。
   within: police_station
@@ -596,6 +603,7 @@ locations:
   outdoors: false
   ground: building
 - id: police_cell_2
+  exit_label: 二号牢房
   name: 二号牢房
   read_aloud: 一间窄小的牢房，一张铁床，一只便桶。
   within: police_station
@@ -607,6 +615,7 @@ locations:
   outdoors: false
   ground: building
 - id: police_cell_3
+  exit_label: 三号牢房
   name: 三号牢房
   read_aloud: 一间窄小的牢房，一张铁床，一只便桶。
   within: police_station
@@ -618,6 +627,7 @@ locations:
   outdoors: false
   ground: building
 - id: police_cell_4
+  exit_label: 四号牢房
   name: 四号牢房
   read_aloud: 一间窄小的牢房，一张铁床，一只便桶。
   within: police_station
@@ -629,6 +639,7 @@ locations:
   outdoors: false
   ground: building
 - id: hart_workshop
+  exit_label: 工作室
   name: 教授的工作室
   read_aloud: 一间宽敞的工作室，工作台和架子上堆满了东西，空气里有金属屑和油的味道。
   within: hart_house
@@ -648,6 +659,7 @@ locations:
     - 工作台
     prompt: 靠墙的架子上码着一排排透镜毛坯和铜镜筒，工作台上摊着磨镜工具、卡尺和一层金属屑，空气里有油味。
 - id: hart_kitchen
+  exit_label: 厨房
   name: 哈特宅厨房
   read_aloud: 厨房里几个人默默干活，洗菜、烧水、给猫碗添食，谁也不抬头。
   within: hart_house
@@ -659,6 +671,7 @@ locations:
   outdoors: false
   ground: building
 - id: hart_bedrooms
+  exit_label: 二楼卧室
   name: 二楼卧室
   read_aloud: 楼上一条走廊连着几间卧室，床铺凌乱，桌上摊着写满算式的纸。
   within: hart_house

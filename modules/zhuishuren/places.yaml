@@ -1,5 +1,6 @@
 locations:
 - id: huochezhan
+  aliases: [火车站]
   visible_places:
     zhenzhongxin: 阿诺兹堡镇中心
   public: true
@@ -178,6 +179,7 @@ locations:
   outdoors: false
   ground: building
 - id: shufang
+  exit_label: 书房
   visible_places:
     mudi: 公墓
   name: 道格拉斯的书房
@@ -392,6 +394,7 @@ locations:
     - 道格拉斯最喜欢的墓碑
     prompt: 一块低矮的旧墓碑，石面被风雨磨得光滑，高度正好当凳子坐，四周是高大的灌木和杂草。
 - id: lingmu
+  exit_label: 陵墓
   name: 墓地深处的陵墓
   within: mudi
   art: lingmu
@@ -553,6 +556,7 @@ locations:
     - 陵墓内部
     prompt: 一间石砌的小室，四壁挂着深色水痕，地上散着碎石和层层干土，手电光只照出面前几步。
 - id: suidao
+  exit_label: 隧道网
   visible_places:
     mudi: 公墓
   name: 地底隧道网
@@ -695,6 +699,7 @@ locations:
   outdoors: true
   ground: street
 - id: tushuguan
+  aliases: [公共图书馆, 图书馆]
   public: true
   name: 阿诺兹堡公共图书馆
   within: zhenzhongxin
@@ -724,6 +729,7 @@ locations:
     change: 摊开的一页上登着一则窄栏短讯，说他人在墓地看见怪人、警察搜遍公墓也没找到。
     'on': tushuguan_newspaper
 - id: jingju
+  aliases: [警察局]
   public: true
   name: 阿诺兹堡警察局
   within: zhenzhongxin
@@ -740,6 +746,7 @@ locations:
   outdoors: false
   ground: building
 - id: baoshe
+  aliases: [报社]
   visible_places:
     bianjibu: 编辑部
     ziliaoshi: 资料室
@@ -763,6 +770,7 @@ locations:
   outdoors: false
   ground: building
 - id: kongwoshi
+  exit_label: 空卧室
   visible_places:
     mudi: 公墓
   name: 调查员的空卧室
@@ -777,6 +785,7 @@ locations:
   outdoors: false
   ground: building
 - id: tuomasi_woshi
+  exit_label: 卧室
   name: 托马斯的卧室
   read_aloud: 托马斯住的卧室，床头堆着几只还没拆完的箱子，衣服搭在椅背上，看得出主人搬进来不久。
   within: jinboer_jia
@@ -788,6 +797,7 @@ locations:
   outdoors: false
   ground: building
 - id: bianjibu
+  exit_label: 编辑部
   visible_places:
     ziliaoshi: 资料室
   name: 编辑部

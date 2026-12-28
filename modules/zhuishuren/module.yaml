@@ -4,6 +4,7 @@ subtitle: 阿诺兹堡的偷书案
 system: CoC7
 era: 1922 年
 setting: 美国密歇根州阿诺兹堡，公墓旁的金博尔家
+public_setting: 美国密歇根州阿诺兹堡，公墓旁的金博尔家
 players: 1-2 人
 duration: 约 2-4 小时
 source: 《追书人》，选自《克苏鲁的呼唤》第七版入门套组第三卷
@@ -80,6 +81,7 @@ flags:
   followed_douglas: 调查员跟随道格拉斯下到了地底
   told_thomas: 调查员把道格拉斯的真相告诉了托马斯
   sign_f_mud_on_sill_1: 伏笔 f_mud_on_sill 第 1 步露出了，场景图换成：窗台原有的浅色干土上多了几粒深色湿泥。（露出时由引擎设置）
+opening_people: {}
 start: huochezhan
 start_time: D1 08:15
 opening_places:

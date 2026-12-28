@@ -1,20 +1,22 @@
 {
   "id": "winter_disease",
   "name": "冬雪之下·疾病计数器",
-  "description": "按原文自动结算疾病计数器：初始 100-2D10；默认从上次掷骰起满 1440 分钟恶化一次，首次 1D10、第二次 2D10、之后最多 3D10；维持 81-100/31-80/0-30 三阶段并设置 disease_phase2、disease_phase3、counter_zero；第二阶段让一名调查员患病、第三阶段增至两名；患病者每次恶化做体质检定，失败扣本次最高单骰并发理智检定，成功仍扣最低单骰，不改为扣 HP。不改写剧情、线索与图像。mitigate 降低以后恶化骰数（参数 1 或 2，累计上限 2，不低于 1D10，计数器不回升，不自动治好）；dramatic_tick 供关键节奏使用，同一回合不重复。 复核：每日与剧情两种节奏互斥；跨多天逐段补结算，每段使用更新后的体质；跳过已死亡调查员。",
+  "description": "按原文自动结算疾病计数器：初始 100-2D10；默认从上次掷骰起满 1440 分钟恶化一次，首次 1D10、第二次 2D10、之后最多 3D10；维持 81-100/31-80/0-30 三阶段并设置 disease_phase2、disease_phase3、counter_zero；第二阶段让一名调查员患病、第三阶段增至两名；患病者每次恶化做体质检定，失败扣本次最高单骰并发理智检定，成功仍扣最低单骰，不改为扣 HP。不改写剧情、线索与图像。mitigate 降低以后恶化骰数（参数 1 或 2，累计上限 2，不低于 1D10，计数器不回升，不自动治好）；dramatic_tick 供关键节奏使用，同一回合不重复。 复核：每日与剧情两种节奏互斥；跨多天逐段补结算，每段使用更新后的体质；跳过已死亡调查员。 及时止住复活且完成放逐时，生还者各额外恢复 1D4 理智。",
   "api_version": 1,
-  "version": "0.3.0",
+  "version": "0.4.0",
   "hooks": [
     "start",
     "turn",
-    "action"
+    "action",
+    "ending"
   ],
   "capabilities": [
     "dice",
     "flag",
     "attribute",
     "condition",
-    "sanity"
+    "sanity",
+    "regain"
   ],
   "actions": [
     {
@@ -571,6 +573,60 @@
         "rolls": 1
       },
       "expected_effects": []
+    },
+    {
+      "name": "归零前阻止复活，没有放逐",
+      "event": {
+        "hook": "ending",
+        "ending": "stopped_in_time",
+        "survivors": [
+          "pc",
+          "other"
+        ],
+        "flags": []
+      },
+      "state": {},
+      "context": {},
+      "dice": [],
+      "checks": [],
+      "expected_state": {},
+      "expected_effects": []
+    },
+    {
+      "name": "归零前阻止复活，同时放逐",
+      "event": {
+        "hook": "ending",
+        "ending": "stopped_in_time",
+        "survivors": [
+          "pc",
+          "other"
+        ],
+        "flags": [
+          "entity_banished"
+        ]
+      },
+      "state": {},
+      "context": {},
+      "dice": [
+        3,
+        1
+      ],
+      "checks": [],
+      "expected_state": {},
+      "expected_effects": [
+        {
+          "kind": "regain",
+          "who": "pc",
+          "key": "san",
+          "amount": 3
+        },
+        {
+          "kind": "regain",
+          "who": "other",
+          "key": "san",
+          "amount": 1
+        }
+      ]
     }
   ]
 }

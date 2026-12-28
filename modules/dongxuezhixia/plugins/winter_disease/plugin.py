@@ -151,6 +151,12 @@ def handle(event, ctx, api):
     hook = _g(event, 'hook', '')
     raw = _g(ctx, 'state', {})
     state = dict(raw) if isinstance(raw, dict) else {}
+    if hook == 'ending':
+        effects = []
+        if event['ending'] == 'stopped_in_time' and 'entity_banished' in event['flags']:
+            for who in event['survivors']:
+                effects.append({'kind': 'regain', 'who': who, 'key': 'san', 'amount': api.roll('1D4')[0]})
+        return {'state': state, 'effects': effects}
     if not isinstance(state.get('infected'), list):
         state['infected'] = []
     if not isinstance(state.get('mitigation'), int) or isinstance(state.get('mitigation'), bool):

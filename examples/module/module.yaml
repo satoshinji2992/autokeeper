@@ -17,4 +17,5 @@ flags:
 start: square
 start_time: D1 14:00
 opening_places: {office: 报社}
+opening_people: {}
 opening: 午后的广场上没什么人，钟楼的影子斜斜地压在石板路上。

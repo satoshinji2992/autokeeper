@@ -2,6 +2,13 @@
  "$defs": {
   "Action": {
    "properties": {
+    "hint": {
+     "default": "",
+     "description": "公开行动提示，留空则不列入补全",
+     "maxLength": 90,
+     "title": "Hint",
+     "type": "string"
+    },
     "before_time": {
      "default": false,
      "title": "Before Time",
@@ -90,6 +97,170 @@
    "title": "Agenda",
    "type": "object"
   },
+  "Attack": {
+   "additionalProperties": false,
+   "properties": {
+    "skill": {
+     "maxLength": 48,
+     "minLength": 1,
+     "title": "Skill",
+     "type": "string"
+    },
+    "damage": {
+     "pattern": "^(?: *\\+? *(?:\\d{0,2}[dD]\\d{1,3}|\\d{1,3}|半?[dD][bB])(?: *[+-] *(?:\\d{0,2}[dD]\\d{1,3}|\\d{1,3}|半?[dD][bB]))* *(?:/ *\\+? *(?:\\d{0,2}[dD]\\d{1,3}|\\d{1,3}|半?[dD][bB])(?: *[+-] *(?:\\d{0,2}[dD]\\d{1,3}|\\d{1,3}|半?[dD][bB]))* *){0,2})?$",
+     "title": "Damage",
+     "type": "string"
+    },
+    "firearm": {
+     "default": false,
+     "title": "Firearm",
+     "type": "boolean"
+    },
+    "impale": {
+     "default": false,
+     "title": "Impale",
+     "type": "boolean"
+    },
+    "range": {
+     "default": 0,
+     "minimum": 0,
+     "title": "Range",
+     "type": "integer"
+    },
+    "capacity": {
+     "default": 0,
+     "minimum": 0,
+     "title": "Capacity",
+     "type": "integer"
+    },
+    "loaded": {
+     "anyOf": [
+      {
+       "minimum": 0,
+       "type": "integer"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Loaded"
+    },
+    "spare": {
+     "anyOf": [
+      {
+       "minimum": 0,
+       "type": "integer"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Spare"
+    },
+    "shots": {
+     "default": 1,
+     "maximum": 3,
+     "minimum": 1,
+     "title": "Shots",
+     "type": "integer"
+    },
+    "volley": {
+     "default": 1,
+     "maximum": 3,
+     "minimum": 1,
+     "title": "Volley",
+     "type": "integer"
+    },
+    "malfunction": {
+     "default": 100,
+     "maximum": 100,
+     "minimum": 1,
+     "title": "Malfunction",
+     "type": "integer"
+    },
+    "mechanism": {
+     "default": "",
+     "enum": [
+      "revolver",
+      "break",
+      "bolt",
+      "lever",
+      "pump",
+      "auto",
+      ""
+     ],
+     "title": "Mechanism",
+     "type": "string"
+    },
+    "loading": {
+     "default": "rounds",
+     "enum": [
+      "rounds",
+      "magazine",
+      "belt"
+     ],
+     "title": "Loading",
+     "type": "string"
+    },
+    "jammed": {
+     "default": false,
+     "title": "Jammed",
+     "type": "boolean"
+    },
+    "facts": {
+     "additionalProperties": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "integer"
+       },
+       {
+        "type": "number"
+       },
+       {
+        "type": "boolean"
+       }
+      ]
+     },
+     "description": "规则包声明的武器数值，跟随实物",
+     "maxProperties": 24,
+     "title": "Facts",
+     "type": "object"
+    },
+    "name": {
+     "maxLength": 72,
+     "minLength": 1,
+     "pattern": "^\\S(?:.*\\S)?$",
+     "title": "Name",
+     "type": "string"
+    },
+    "value": {
+     "description": "命中率",
+     "maximum": 999,
+     "minimum": 0,
+     "title": "Value",
+     "type": "integer"
+    },
+    "natural": {
+     "description": "徒手或天生攻击填 true，不可缴械",
+     "title": "Natural",
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "skill",
+    "damage",
+    "name",
+    "value",
+    "natural"
+   ],
+   "title": "Attack",
+   "type": "object"
+  },
   "Bond": {
    "properties": {
     "a": {
@@ -128,6 +299,119 @@
     "kind"
    ],
    "title": "Bond",
+   "type": "object"
+  },
+  "Build": {
+   "additionalProperties": false,
+   "properties": {
+    "age": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/AgeLimit"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "description": "固定年龄（只写 low）或年龄范围，以及年龄调整是否适用"
+    },
+    "caps": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Caps"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "description": "属性上限：each 按属性名，rest 为其余各项"
+    },
+    "luck": {
+     "default": "standard",
+     "description": "幸运：规则书的，或掷两次取高",
+     "enum": [
+      "standard",
+      "best_of_two"
+     ],
+     "title": "Luck",
+     "type": "string"
+    },
+    "occupations": {
+     "description": "模组自己的职业，写法同规则书职业",
+     "items": {
+      "$ref": "#/$defs/Occupation"
+     },
+     "title": "Occupations",
+     "type": "array"
+    },
+    "only": {
+     "default": false,
+     "description": "只能选 occupations 里的职业",
+     "title": "Only",
+     "type": "boolean"
+    },
+    "skill_caps": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/SkillCaps"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "description": "建卡时技能上限：职业技能和兴趣技能各自的"
+    },
+    "barred_skills": {
+     "description": "不能分配点数的技能；写技能类名则整类不能",
+     "items": {
+      "type": "string"
+     },
+     "title": "Barred Skills",
+     "type": "array"
+    },
+    "credit_label": {
+     "default": "",
+     "maxLength": 20,
+     "title": "Credit Label",
+     "type": "string"
+    },
+    "independent_credit": {
+     "default": false,
+     "title": "Independent Credit",
+     "type": "boolean"
+    },
+    "extra_interest": {
+     "default": 0,
+     "maximum": 999,
+     "minimum": 0,
+     "title": "Extra Interest",
+     "type": "integer"
+    },
+    "issued": {
+     "additionalProperties": {
+      "$ref": "#/$defs/WeaponState"
+     },
+     "description": "入场统一配发的武器，物品名到武器数据",
+     "maxProperties": 12,
+     "title": "Issued",
+     "type": "object"
+    },
+    "connection_label": {
+     "default": "",
+     "maxLength": 20,
+     "title": "Connection Label",
+     "type": "string"
+    },
+    "connection_required": {
+     "default": false,
+     "title": "Connection Required",
+     "type": "boolean"
+    }
+   },
+   "title": "Build",
    "type": "object"
   },
   "Caps": {
@@ -247,6 +531,25 @@
     "name"
    ],
    "title": "Case",
+   "type": "object"
+  },
+  "Casting": {
+   "additionalProperties": false,
+   "properties": {
+    "summary": {
+     "default": "",
+     "description": "公开的身份、时代、居住地和关系要求",
+     "maxLength": 3000,
+     "title": "Summary",
+     "type": "string"
+    },
+    "pregens_only": {
+     "default": false,
+     "title": "Pregens Only",
+     "type": "boolean"
+    }
+   },
+   "title": "Casting",
    "type": "object"
   },
   "Check": {
@@ -407,6 +710,73 @@
    "title": "Clue",
    "type": "object"
   },
+  "CombatTraits": {
+   "additionalProperties": false,
+   "properties": {
+    "per_round": {
+     "default": 1,
+     "maximum": 4,
+     "minimum": 1,
+     "title": "Per Round",
+     "type": "integer"
+    },
+    "armor": {
+     "default": 0,
+     "minimum": 0,
+     "title": "Armor",
+     "type": "integer"
+    },
+    "guns_halved": {
+     "default": false,
+     "title": "Guns Halved",
+     "type": "boolean"
+    },
+    "regen": {
+     "default": 0,
+     "minimum": 0,
+     "title": "Regen",
+     "type": "integer"
+    },
+    "knockout": {
+     "default": 0,
+     "description": "只用拳头时击晕所需的累计伤害，0 表示无此规则",
+     "minimum": 0,
+     "title": "Knockout",
+     "type": "integer"
+    },
+    "swarm": {
+     "default": false,
+     "title": "Swarm",
+     "type": "boolean"
+    },
+    "db": {
+     "anyOf": [
+      {
+       "type": "string"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Db"
+    },
+    "build": {
+     "anyOf": [
+      {
+       "type": "integer"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Build"
+    }
+   },
+   "title": "CombatTraits",
+   "type": "object"
+  },
   "Command": {
    "properties": {
     "name": {
@@ -448,105 +818,8 @@
    "title": "Conclusion",
    "type": "object"
   },
-  "Creation": {
-   "properties": {
-    "summary": {
-     "default": "",
-     "description": "原作面向玩家的角色要求，包括身份背景、居住地、既有关系、推荐技能和车卡说明；保留建议与必须的区别",
-     "title": "Summary",
-     "type": "string"
-    },
-    "age": {
-     "anyOf": [
-      {
-       "$ref": "#/$defs/AgeLimit"
-      },
-      {
-       "type": "null"
-      }
-     ],
-     "default": null,
-     "description": "固定年龄（只写 low）或年龄范围，以及年龄调整是否适用"
-    },
-    "caps": {
-     "anyOf": [
-      {
-       "$ref": "#/$defs/Caps"
-      },
-      {
-       "type": "null"
-      }
-     ],
-     "default": null,
-     "description": "属性上限：each 按属性名，rest 为其余各项"
-    },
-    "luck": {
-     "default": "standard",
-     "description": "幸运：规则书的，或掷两次取高",
-     "enum": [
-      "standard",
-      "best_of_two"
-     ],
-     "title": "Luck",
-     "type": "string"
-    },
-    "occupations": {
-     "description": "模组自己的职业，写法同规则书职业",
-     "items": {
-      "$ref": "#/$defs/Occupation"
-     },
-     "title": "Occupations",
-     "type": "array"
-    },
-    "only": {
-     "default": false,
-     "description": "只能选 occupations 里的职业",
-     "title": "Only",
-     "type": "boolean"
-    },
-    "skill_caps": {
-     "anyOf": [
-      {
-       "$ref": "#/$defs/SkillCaps"
-      },
-      {
-       "type": "null"
-      }
-     ],
-     "default": null,
-     "description": "建卡时技能上限：职业技能和兴趣技能各自的"
-    },
-    "barred_skills": {
-     "description": "不能分配点数的技能；写技能类名则整类不能",
-     "items": {
-      "type": "string"
-     },
-     "title": "Barred Skills",
-     "type": "array"
-    },
-    "credit_label": {
-     "default": "",
-     "description": "人物卡上信用评级的叫法",
-     "title": "Credit Label",
-     "type": "string"
-    },
-    "connection_label": {
-     "default": "",
-     "description": "人物卡上关键连接的叫法",
-     "title": "Connection Label",
-     "type": "string"
-    },
-    "pregens_only": {
-     "default": false,
-     "description": "只用模组的预设调查员，不接受自制人物卡",
-     "title": "Pregens Only",
-     "type": "boolean"
-    }
-   },
-   "title": "Creation",
-   "type": "object"
-  },
   "Creature": {
+   "additionalProperties": false,
    "properties": {
     "id": {
      "title": "Id",
@@ -577,7 +850,7 @@
     },
     "called": {
      "default": "",
-     "description": "调查员还不知道它是什么时怎么称呼它：只写看得见的样子，如「披着人皮的东西」「墓地里的黑影」；不写怪物的学名、真名或剧情真相；留空就用 name",
+     "description": "调查员还不知道它是什么时怎么称呼它：只写看得见的样子，如「披着人皮的东西」「墓地里的黑影」；不写怪物的学名、真名或剧情真相；留空显示不明生物",
      "title": "Called",
      "type": "string"
     },
@@ -611,45 +884,24 @@
      "additionalProperties": {
       "type": "integer"
      },
-     "description": "战斗数值，键用中文：力量、体质、体型、敏捷、意志、生命（HP）、移动、闪避，还有追逐里用得着的侦查、潜行、攀爬、跳跃、聆听；生命和敏捷一定要写，没写的按力量 60、体质 60、体型 60、敏捷 50 算。原文有数值照抄。成群出现、整群当一个对手打的（几十只食尸鬼）可以不写，在 notes 写明成群",
+     "description": "战斗数值，键用中文：力量、体质、体型、敏捷、意志、生命（HP）、移动、闪避，还有追逐里用得着的侦查、潜行、攀爬、跳跃、聆听；生命和敏捷一定要写，没写的按力量 60、体质 60、体型 60、敏捷 50 算。原文有数值照抄。整群当一个对手打时填写 combat.swarm，并明确每轮攻击次数",
      "title": "Stats",
      "type": "object"
     },
     "attacks": {
-     "description": "攻击，一条一种，写成“名字 命中率%，伤害 骰子式”：“爪击 50%，伤害 1D6+DB”“格斗（剥皮爪击）60%，伤害 1D4+2+DB”“射击（步枪）30%，射程 110，弹夹 5，伤害 2D6+4”；命中率要带 %，DB 是它的伤害加值，名字里有咬、刺、角的算贯穿。每轮不止一次攻击时另写一条“每轮 3 次”。闪避写进 stats，不写在这里。一项也可以写成 {line: 那一行, facts: {键: 值}}，facts 原样交给规则插件",
+     "description": "逐项填写名称、技能、命中率、伤害与天生攻击标记",
      "items": {
-      "type": "string"
+      "$ref": "#/$defs/Attack"
      },
      "title": "Attacks",
      "type": "array"
     },
-    "attack_facts": {
-     "additionalProperties": {
-      "additionalProperties": {
-       "anyOf": [
-        {
-         "type": "string"
-        },
-        {
-         "type": "integer"
-        },
-        {
-         "type": "number"
-        },
-        {
-         "type": "boolean"
-        }
-       ]
-      },
-      "type": "object"
-     },
-     "description": "attacks 里某一行带的 facts，以那一行为键",
-     "title": "Attack Facts",
-     "type": "object"
+    "combat": {
+     "$ref": "#/$defs/CombatTraits"
     },
     "notes": {
      "default": "",
-     "description": "规则用得着的特性，照这些写法写引擎才认得：护甲 2（每次受伤先减掉）、枪伤减半、每轮恢复 1 点、只被拳头打 6 点就会打晕、伤害加值 +1D4、体格 1、移动 10、成群（几十只，无法对抗）；它的打算也写在这里，调查员逃跑时它不追就写“不追”",
+     "description": "交由守秘人裁定的特性和行为，数值使用 stats、combat 和 attacks",
      "title": "Notes",
      "type": "string"
     }
@@ -743,6 +995,7 @@
      "type": "string"
     },
     "condition": {
+     "description": "一个已声明的 flag:标记 或由守秘人裁定的自然语言条件。额外必需条件逐项放入 requires，不在此拼接复合条件",
      "title": "Condition",
      "type": "string"
     },
@@ -763,10 +1016,24 @@
      "title": "Requires",
      "type": "array"
     },
+    "mythos": {
+     "default": 0,
+     "description": "结局时存活者获得的神话知识点",
+     "maximum": 99,
+     "minimum": 0,
+     "title": "Mythos",
+     "type": "integer"
+    },
     "sanity_gain": {
      "default": "",
      "description": "进入结局时恢复的理智骰式，如 1D6；reward只负责说明，数值写在这里",
      "title": "Sanity Gain",
+     "type": "string"
+    },
+    "sanity_loss": {
+     "default": "",
+     "description": "进入结局时直接失去的理智骰式，不与恢复同时填写",
+     "title": "Sanity Loss",
      "type": "string"
     },
     "outcome_condition": {
@@ -1033,6 +1300,29 @@
      },
      "title": "Chase",
      "type": "array"
+    },
+    "chase_start": {
+     "anyOf": [
+      {
+       "maxItems": 2,
+       "minItems": 2,
+       "prefixItems": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "integer"
+        }
+       ],
+       "type": "array"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "description": "固定起跑节点，依次为追者、逃者，沿本场路线从 1 开始编号",
+     "title": "Chase Start"
     },
     "chase_party": {
      "default": "",
@@ -1528,6 +1818,15 @@
   },
   "Investigator": {
    "properties": {
+    "connections": {
+     "additionalProperties": {
+      "type": "string"
+     },
+     "description": "关系槽位与本人使用的称呼",
+     "maxProperties": 16,
+     "title": "Connections",
+     "type": "object"
+    },
     "id": {
      "title": "Id",
      "type": "string"
@@ -1647,6 +1946,14 @@
      "title": "Inventory",
      "type": "array"
     },
+    "weapons": {
+     "additionalProperties": {
+      "$ref": "#/$defs/WeaponState"
+     },
+     "description": "随身物品全名 → 这件武器的数据，入场后交给实物",
+     "title": "Weapons",
+     "type": "object"
+    },
     "conditions": {
      "items": {
       "type": "string"
@@ -1667,6 +1974,13 @@
       "type": "string"
      },
      "title": "Spells",
+     "type": "array"
+    },
+    "occupation_skills": {
+     "items": {
+      "type": "string"
+     },
+     "title": "Occupation Skills",
      "type": "array"
     },
     "tracked": {
@@ -1712,6 +2026,18 @@
      "description": "初始持有者 NPC 或调查员 id；无人持有则留空，物品在 where",
      "title": "Owner",
      "type": "string"
+    },
+    "weapon": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/WeaponState"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "description": "这件武器的技能、伤害和使用状态，其他物件留空"
     },
     "important": {
      "default": true,
@@ -1967,6 +2293,12 @@
    "properties": {
     "id": {
      "title": "Id",
+     "type": "string"
+    },
+    "exit_label": {
+     "default": "",
+     "description": "从相邻通路能辨认的公开短称，只标出口，不代表知道目的地。留空按出口编号显示",
+     "title": "Exit Label",
      "type": "string"
     },
     "visible_places": {
@@ -2403,17 +2735,10 @@
      "type": "string"
     },
     "meet": {
-     "anyOf": [
-      {
-       "type": "boolean"
-      },
-      {
-       "type": "null"
-      }
-     ],
-     "default": null,
+     "default": false,
      "description": "见面时的反应填 true：调查员来问、来访、在场时他才会做的事（应门招呼、领人去看、被问到时怎么说），不写 does，when 只表示从什么时候、什么条件起才这样；游戏里是人物资料，不在幕后想；要他自己在幕后去做的填 false",
-     "title": "Meet"
+     "title": "Meet",
+     "type": "boolean"
     },
     "once": {
      "anyOf": [
@@ -2455,6 +2780,7 @@
    "type": "object"
   },
   "NPC": {
+   "additionalProperties": false,
    "properties": {
     "id": {
      "title": "Id",
@@ -2576,7 +2902,7 @@
      "additionalProperties": {
       "type": "integer"
      },
-     "description": "战斗数值，打起来时引擎照这些结算，键用中文：力量、体质、体型、敏捷、生命（HP）、移动、闪避、格斗(斗殴)，会用的武器技能（射击(手枪)、射击(步枪/霰弹枪)、格斗(刀剑)、投掷），追逐里用得着的侦查、潜行、攀爬、跳跃；爪击、撕咬这样以攻击为名的一项算他天生的攻击（伤害 1D6+DB）。原文写明会动手、或剧情里会被卷进打斗的人才写，原文有数值照抄；空着就按普通人算（各项 50 上下，生命 11）。带着的武器写进 look，或在 items 里交给他",
+     "description": "战斗数值，打起来时引擎照这些结算，键用中文：力量、体质、体型、敏捷、生命（HP）、移动、闪避、格斗(斗殴)，会用的武器技能（射击(手枪)、射击(步枪/霰弹枪)、格斗(刀剑)、投掷），追逐里用得着的侦查、潜行、攀爬、跳跃；可能参与战斗者按原文填写，缺省为普通人。天生攻击和持有武器的技能、命中与伤害填 attacks，已登记为物品的武器直接在 items 交给持有者，护甲等特性填 combat",
      "title": "Stats",
      "type": "object"
     },
@@ -2607,36 +2933,15 @@
      "type": "string"
     },
     "attacks": {
-     "description": "会用的攻击，写法同怪物的 attacks：“格斗(斗殴) 50%，伤害 1D3+DB”“射击(手枪) 40%，伤害 1D10”；只写原文写明会动手的人；空着就只有徒手。一项也可以写成 {line: 那一行, facts: {键: 值}}，facts 原样交给规则插件",
+     "description": "有实际攻击时填写，缺省仅徒手。已有物品武器由持有人直接使用。",
      "items": {
-      "type": "string"
+      "$ref": "#/$defs/Attack"
      },
      "title": "Attacks",
      "type": "array"
     },
-    "attack_facts": {
-     "additionalProperties": {
-      "additionalProperties": {
-       "anyOf": [
-        {
-         "type": "string"
-        },
-        {
-         "type": "integer"
-        },
-        {
-         "type": "number"
-        },
-        {
-         "type": "boolean"
-        }
-       ]
-      },
-      "type": "object"
-     },
-     "description": "attacks 里某一行带的 facts，以那一行为键",
-     "title": "Attack Facts",
-     "type": "object"
+    "combat": {
+     "$ref": "#/$defs/CombatTraits"
     }
    },
    "required": [
@@ -2686,7 +2991,7 @@
      "type": "string"
     },
     "methods": {
-     "description": "过这一处的几种办法，各用各的技能（翻墙用攀爬、撞门用力量）；不写就只有 skill 一种",
+     "description": "过这一处的几种办法，各用各的技能（翻墙用攀爬、撞门用力量）；不写就只有 skill 一种，仅本人通过。后人可直接通过的办法须写 opens",
      "items": {
       "$ref": "#/$defs/Method"
      },
@@ -2860,13 +3165,13 @@
     },
     "opens": {
      "default": "",
-     "description": "这条路在什么条件成立时才通：和事件 when 同一套条件（flag:标记、knows:players:clue:线索、at:谁:地点、gone:谁、hour:22-6、D2 20:00，用 &、| 连接）；成立前一直关着，不写就照 gate 的初始状态。插件或规则记的数值（腐化到了几级）让插件在到点时设一个标记，这里写 flag:那个标记。条件说不清的理由，守秘人也可以按剧情用 gate 操作直接打开",
+     "description": "这条路在什么条件成立时才通：和事件 when 同一套条件（flag:标记、knows:players:clue:线索、at:谁:地点、gone:谁、hour:22-6、D2 20:00，用 &、| 连接）；成立前一直关着，不写就照 gate 的初始状态。插件或规则记的数值（腐化到了几级）让插件在到点时设一个标记，这里写 flag:那个标记。条件难以用标记表示时由守秘人裁定是否开放",
      "title": "Opens",
      "type": "string"
     },
     "closes": {
      "default": "",
-     "description": "这条路在什么条件成立后就不通了，写法同 opens；条件一成立这条路就关上，守秘人用 gate 操作另有裁定的除外",
+     "description": "这条路在什么条件成立后就不通了，写法同 opens；条件一成立这条路就关上，守秘人另有裁定的除外",
      "title": "Closes",
      "type": "string"
     },
@@ -3011,6 +3316,15 @@
      "title": "Id",
      "type": "string"
     },
+    "tracks": {
+     "description": "插件要记在调查员人物卡上的数值",
+     "items": {
+      "$ref": "#/$defs/Tracked"
+     },
+     "maxItems": 24,
+     "title": "Tracks",
+     "type": "array"
+    },
     "name": {
      "maxLength": 100,
      "minLength": 1,
@@ -3021,6 +3335,13 @@
      "maxLength": 2000,
      "minLength": 1,
      "title": "Description",
+     "type": "string"
+    },
+    "public": {
+     "default": "",
+     "description": "开局向玩家公开的规则简介。留空隐藏本条目及其指令。",
+     "maxLength": 300,
+     "title": "Public",
      "type": "string"
     },
     "api_version": {
@@ -3046,11 +3367,13 @@
        "timer",
        "roll",
        "clue",
-       "command"
+       "command",
+       "harm",
+       "ending"
       ],
       "type": "string"
      },
-     "maxItems": 9,
+     "maxItems": 11,
      "title": "Hooks",
      "type": "array"
     },
@@ -3075,7 +3398,10 @@
        "track",
        "unreal",
        "regain",
-       "lose_action"
+       "lose_action",
+       "delay",
+       "luck",
+       "skill"
       ],
       "type": "string"
      },
@@ -3110,21 +3436,12 @@
      "title": "Initial",
      "type": "object"
     },
-    "tracks": {
-     "description": "插件要记在调查员人物卡上的数值",
-     "items": {
-      "$ref": "#/$defs/Tracked"
-     },
-     "maxItems": 24,
-     "title": "Tracks",
-     "type": "array"
-    },
     "rules": {
      "description": "这个插件回答的核心判定（rules/decide.py 里的函数名）",
      "items": {
       "type": "string"
      },
-     "maxItems": 10,
+     "maxItems": 11,
      "title": "Rules",
      "type": "array"
     },
@@ -3134,6 +3451,17 @@
      "maxLength": 12000,
      "title": "Rules Text",
      "type": "string"
+    },
+    "creation": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/Build"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null
     },
     "code": {
      "maxLength": 200000,
@@ -3741,6 +4069,12 @@
      "title": "Scores",
      "type": "array"
     },
+    "connections": {
+     "default": false,
+     "description": "每项显示调查员在对应关系槽填写的称呼",
+     "title": "Connections",
+     "type": "boolean"
+    },
     "stands_for": {
      "default": "",
      "description": "pool 顶替人物卡上的哪一行（hp 生命、mp 魔法、san 理智、luck 幸运），换了名字显示；空表示在它们旁边另起一行",
@@ -3876,6 +4210,148 @@
    "title": "Way",
    "type": "object"
   },
+  "WeaponState": {
+   "additionalProperties": false,
+   "properties": {
+    "skill": {
+     "maxLength": 48,
+     "minLength": 1,
+     "title": "Skill",
+     "type": "string"
+    },
+    "damage": {
+     "pattern": "^(?: *\\+? *(?:\\d{0,2}[dD]\\d{1,3}|\\d{1,3}|半?[dD][bB])(?: *[+-] *(?:\\d{0,2}[dD]\\d{1,3}|\\d{1,3}|半?[dD][bB]))* *(?:/ *\\+? *(?:\\d{0,2}[dD]\\d{1,3}|\\d{1,3}|半?[dD][bB])(?: *[+-] *(?:\\d{0,2}[dD]\\d{1,3}|\\d{1,3}|半?[dD][bB]))* *){0,2})?$",
+     "title": "Damage",
+     "type": "string"
+    },
+    "firearm": {
+     "default": false,
+     "title": "Firearm",
+     "type": "boolean"
+    },
+    "impale": {
+     "default": false,
+     "title": "Impale",
+     "type": "boolean"
+    },
+    "range": {
+     "default": 0,
+     "minimum": 0,
+     "title": "Range",
+     "type": "integer"
+    },
+    "capacity": {
+     "default": 0,
+     "minimum": 0,
+     "title": "Capacity",
+     "type": "integer"
+    },
+    "loaded": {
+     "anyOf": [
+      {
+       "minimum": 0,
+       "type": "integer"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Loaded"
+    },
+    "spare": {
+     "anyOf": [
+      {
+       "minimum": 0,
+       "type": "integer"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Spare"
+    },
+    "shots": {
+     "default": 1,
+     "maximum": 3,
+     "minimum": 1,
+     "title": "Shots",
+     "type": "integer"
+    },
+    "volley": {
+     "default": 1,
+     "maximum": 3,
+     "minimum": 1,
+     "title": "Volley",
+     "type": "integer"
+    },
+    "malfunction": {
+     "default": 100,
+     "maximum": 100,
+     "minimum": 1,
+     "title": "Malfunction",
+     "type": "integer"
+    },
+    "mechanism": {
+     "default": "",
+     "enum": [
+      "revolver",
+      "break",
+      "bolt",
+      "lever",
+      "pump",
+      "auto",
+      ""
+     ],
+     "title": "Mechanism",
+     "type": "string"
+    },
+    "loading": {
+     "default": "rounds",
+     "enum": [
+      "rounds",
+      "magazine",
+      "belt"
+     ],
+     "title": "Loading",
+     "type": "string"
+    },
+    "jammed": {
+     "default": false,
+     "title": "Jammed",
+     "type": "boolean"
+    },
+    "facts": {
+     "additionalProperties": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "integer"
+       },
+       {
+        "type": "number"
+       },
+       {
+        "type": "boolean"
+       }
+      ]
+     },
+     "description": "规则包声明的武器数值，跟随实物",
+     "maxProperties": 24,
+     "title": "Facts",
+     "type": "object"
+    }
+   },
+   "required": [
+    "skill",
+    "damage"
+   ],
+   "title": "WeaponState",
+   "type": "object"
+  },
   "Window": {
    "properties": {
     "room": {
@@ -3922,12 +4398,20 @@
    "type": "object"
   },
   "opening_people": {
-   "additionalProperties": {
-    "type": "string"
-   },
+   "anyOf": [
+    {
+     "additionalProperties": {
+      "type": "string"
+     },
+     "type": "object"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
    "description": "开局全桌已认识的人物 id 及当时使用的称呼",
-   "title": "Opening People",
-   "type": "object"
+   "title": "Opening People"
   },
   "title": {
    "title": "Title",
@@ -3950,7 +4434,14 @@
   },
   "setting": {
    "default": "",
+   "description": "守秘人使用的完整舞台资料",
    "title": "Setting",
+   "type": "string"
+  },
+  "public_setting": {
+   "default": "",
+   "description": "写在玩家简介上的背景与地点，不含未发现区域",
+   "title": "Public Setting",
    "type": "string"
   },
   "players": {
@@ -4244,14 +4735,14 @@
   "creation": {
    "anyOf": [
     {
-     "$ref": "#/$defs/Creation"
+     "$ref": "#/$defs/Casting"
     },
     {
      "type": "null"
     }
    ],
    "default": null,
-   "description": "模组自己的车卡规则：原作写明怎样做调查员时才写，没有就不写"
+   "description": "公开的角色要求；机械规则由规则插件声明"
   },
   "relations": {
    "description": "冲突图：人物之间的看法，开局就在本局的世界记录里",

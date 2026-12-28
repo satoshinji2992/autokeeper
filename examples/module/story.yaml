@@ -29,6 +29,7 @@ endings:
     title: 钟停了
     condition: flag:bell_stopped
     text: 钟停在十一点五十九分，镇上第一次安静地过了一夜。
+    sanity_gain: 1D6
     reward: 理智 +1D6
   - id: toll
     title: 多出的那一下

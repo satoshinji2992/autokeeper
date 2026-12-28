@@ -128,6 +128,7 @@ endings:
   condition: flag:hidden_destroyed
   text: 疾病没有等到收走整个镇子就被止住了：症状迅速消失，但要完全康复还需要更长的日子。 埃斯内尔人会为死者悲痛，然后团结起来成为一个整体。若调查员同时把那个异界存在放逐回原属位面， 再额外恢复
     1D4 点 SAN。
+  sanity_gain: 1D6
   reward: 理智 +1D6；若同时 flag:entity_banished，再 +1D4
 - id: revived
   title: 复活“掩藏者”

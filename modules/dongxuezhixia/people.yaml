@@ -112,8 +112,8 @@ npcs:
       bonus: 0
   location: clinic
   portrait: caroline
-  attacks:
-  - 格斗(斗殴) 25%，伤害 1D3  # 原文：攻击方式均为基础值
+  attacks:  # 原文攻击为基础值
+    - {name: 徒手, skill: 格斗(斗殴), value: 25, damage: 1D3, natural: true}
   stats:
     STR: 50
     CON: 60
@@ -274,9 +274,16 @@ creatures:
     DEX: 80
     HP: 18
     MP: 9
+    移动: 10
+    汽车驾驶: 20
+    聆听: 40
+    侦查: 40
+    潜行: 25
+    追踪: 50
+  combat: {regen: 1, db: +1D4, build: 1}
   attacks:
-  - 格斗（剥皮爪击）60%，伤害 1D4+2+DB
-  - 射击（步枪）30%，春田 M1903 栓式猎枪，1 发/轮，弹夹 5，射程 110 码，2D6+4；弹夹里只有 1 发
+    - {name: 剥皮爪击, skill: 格斗(斗殴), value: 60, damage: 1D4+2+DB, natural: true}
+    - {name: 春田 M1903 栓式猎枪, skill: 射击(步枪/霰弹枪), value: 30, damage: 2D6+4, natural: false, firearm: true, impale: true, range: 110, capacity: 5, loaded: 1, spare: 0, mechanism: bolt}
   notes: 体格 1，移动 10，伤害加成 +1D4。技能：汽车驾驶 20%，聆听 40%，侦查 40%，潜行 25%，追踪 50%。 护甲：无，但每轮恢复 1 点 HP。法术：戈尔戈罗斯形体扭曲术。代表性台词：软弱但刺耳的咳嗽声。 它只能听从卡洛琳的命令，没有指示时偶尔按自己的想法行动，比如击倒“掩藏者”。
 pregens:
 - id: agnes_bell
@@ -363,5 +370,19 @@ pregens:
   - 柯尔特左轮手枪
   - 县府通行文件
   - 一瓶劣质威士忌
+  weapons:
+    柯尔特左轮手枪:
+      skill: 射击(手枪)
+      damage: 1D10
+      firearm: true
+      impale: true
+      range: 15
+      shots: 1
+      volley: 3
+      mechanism: revolver
+      loading: rounds
+      malfunction: 100
+      capacity: 6
+      loaded: 6
   conditions: []
   marks: []

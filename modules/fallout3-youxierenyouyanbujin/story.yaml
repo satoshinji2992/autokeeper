@@ -171,11 +171,13 @@ endings:
   title: 黎明之后
   condition: flag:survived_day
   text: 第二天早晨，有福者们作了最后一次疯狂的挣扎，随后一个接一个爆裂成冒着热气的血、骨、肉。昏睡的崩溃者在头痛中醒来，又变回了自己。斯托威尔满目疮痍，但与大智慧的联系断了。
+  sanity_gain: 1D6
   reward: 切断与大智慧的联系：理智 +1D6
 - id: e_abandoned
   title: 抛下小镇
   condition: flag:abandoned_town
   text: 你们开出镇界，后视镜里的斯托威尔依旧灯火如常。那架望远镜还在镇西的温室里，每晚都有新人被领去看它。
+  sanity_loss: 1D6
   reward: 抛弃镇民逃离：理智 -1D6
 - id: e_town_lost
   title: 一切如常

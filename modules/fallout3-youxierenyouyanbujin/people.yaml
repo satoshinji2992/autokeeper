@@ -21,7 +21,7 @@ npcs:
   location: hart_house
   portrait: hart
   attacks:
-  - 格斗(斗殴) 25%，伤害 1D3+DB
+    - {name: 徒手, skill: 格斗(斗殴), value: 25, damage: 1D3+DB, natural: true}
   stats:
     力量: 45
     体质: 60
@@ -64,8 +64,7 @@ npcs:
   location: police_station
   portrait: stanley
   attacks:
-  - 格斗(斗殴) 50%，伤害 1D3+DB
-  - 射击（.38 左轮手枪）50%，伤害 1D10
+    - {name: 徒手, skill: 格斗(斗殴), value: 50, damage: 1D3+DB, natural: true}
   stats:
     力量: 65
     体质: 70
@@ -119,9 +118,9 @@ npcs:
   - 我是来替县里收尸的
   location: jensen_farm
   portrait: jensen
-  attacks:
-  - 格斗(斗殴) 60%，伤害 1D3+DB
-  - 射击（霰弹枪）40%，伤害 4D6/2D6/1D6，保养很差，故障 96  # 原文：故障骰为 96+
+  attacks:  # 原文故障骰为 96+，按双管霰弹枪装填
+    - {name: 徒手, skill: 格斗(斗殴), value: 60, damage: 1D3+DB, natural: true}
+    - {name: 霰弹枪, skill: 射击(步枪/霰弹枪), value: 40, damage: 4D6/2D6/1D6, natural: false, firearm: true, range: 10, capacity: 2, loaded: 2, shots: 2, mechanism: break, malfunction: 96}
   stats:
     力量: 75
     体质: 70
@@ -155,10 +154,10 @@ npcs:
   - 与大智慧断开后清醒过来，他们也许会痛改前非
   location: jensen_farm
   portrait: jensen_gang
-  attacks:
-  - 格斗(斗殴) 40%，伤害 1D3+DB
-  - 刀 40%，伤害 1D6+DB
-  - 射击（手枪）60%，伤害 1D10  # 麦加维身藏手枪；原文只给了技能，伤害按规则书的 .38 左轮
+  attacks:  # 麦加维身藏手枪，按 .38 左轮
+    - {name: 徒手, skill: 格斗(斗殴), value: 40, damage: 1D3+DB, natural: true}
+    - {name: 刀, skill: 格斗(斗殴), value: 40, damage: 1D6+DB, natural: false, impale: true}
+    - {name: .38 左轮手枪, skill: 射击(手枪), value: 60, damage: 1D10, natural: false, firearm: true, impale: true, range: 15, capacity: 6, loaded: 6, volley: 3, mechanism: revolver}
   stats:
     力量: 60
     体质: 80
@@ -190,8 +189,8 @@ npcs:
   - 看过教授的望远镜
   portrait: mccurdy
   called: 衣衫褴褛的闯入者
-  attacks:
-  - 格斗(斗殴) 25%，伤害 1D3  # 原文：属性同典型崩溃成人
+  attacks:  # 原文属性同典型崩溃成人
+    - {name: 徒手, skill: 格斗(斗殴), value: 25, damage: 1D3, natural: true}
   stats:
     力量: 60
     体质: 50
@@ -694,6 +693,10 @@ pregens:
     心理学: 40
   inventory:
   - 旧球棒（大棍子 1D8+1D4）
+  weapons:
+    旧球棒（大棍子 1D8+1D4）:
+      skill: 格斗(斗殴)
+      damage: 1D8+DB
   backstory:
     外貌: 漂亮西装，锃亮背头，你很帅！
     信仰: 想加入本地共济会，听说可以扩展人脉。
