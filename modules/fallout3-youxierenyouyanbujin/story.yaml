@@ -85,7 +85,7 @@ events:
   sanity: 1/1D6
 - id: e_donald_forages
   title: 夜里的响动
-  when: flag:donald_loose
+  when: flag:donald_loose & hour:22-6
   read_aloud: 夜深了，外面传来翻动垃圾桶的声响。一个只穿着破睡衣的男人蹲在路边，抓起什么就往嘴里塞。他转过身来，胸口和胳膊上胡乱缠着渗血的绷带，有几处根本没有包——那样的伤，不该长在活人身上。他还在嚼。
   text: 【催促卫斯理·弗罗斯特】唐纳德·弗格森挣脱了地下室，在街上觅食，摸到了调查员所在之处附近；调查员在屋里时，这是窗外的声响。从伤情看他不可能还活着，但他就是活着。他是被打了镇静剂的武疯子，饿、伤重、说不出整话，动不动手由守秘人临场裁定。与格兰达有牵连的调查员（tie_glenda_kin）认得这是姐夫。双胞胎随后会上街找他（twins_chase_donald）。理智检定是 AutoKeeper 补充。
   sanity: 0/1D3
