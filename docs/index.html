@@ -1,312 +1,421 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-Hans">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-    <meta name="theme-color" content="#0b0806">
-    <meta name="description" content="AutoKeeper，由 AI 担任守秘人的中文跑团游戏。用自己的话行动、交谈、设局与探索，流式叙述、活世界因果、真彩字符画与实时配乐，支持单人调查与好友分队联机。">
-    <meta property="og:title" content="AutoKeeper · AI 守秘人">
-    <meta property="og:description" content="AI 担任守秘人的中文《克苏鲁的呼唤》第 7 版跑团游戏：实时流式叙述、真彩字符画、实时配乐、活世界因果、单人与好友分队联机。">
-    <meta property="og:image" content="https://satoshinji2992.github.io/autokeeper/img/title.png">
-    <meta property="og:url" content="https://satoshinji2992.github.io/autokeeper/">
-    <link rel="canonical" href="https://satoshinji2992.github.io/autokeeper/">
-    <link rel="icon" href="site/icon.png" type="image/png">
-    <link rel="preload" href="site/fonts/fusion-pixel-12px-sc.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="site/style.css?v=20261121">
-    <link rel="stylesheet" href="site/dossier.css?v=10">
-    <script src="site/main.js?v=20261121" defer></script>
-    <script src="site/dossier-glyphs.js" defer></script>
-    <script src="site/dossier.js?v=10" defer></script>
-    <title>AutoKeeper · 调查案卷</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f3ec">
+<title>AutoKeeper · 由 AI 担任 KP 的 CoC 跑团游戏</title>
+<meta name="description" content="探索未知的世界，书写属于你的 CoC 跑团故事。AutoKeeper 是一款由 AI 担任 KP 的 CoC 跑团游戏，基于《Call of Cthulhu》第七版规则，支持单人游玩与多人联机。">
+<link rel="icon" type="image/png" href="site/icon.png">
+<link rel="stylesheet" href="site/press/ink.css">
+<link rel="stylesheet" href="site/press/thread.css">
+<link rel="stylesheet" href="site/press/sheet.css">
+<script defer src="site/press/paper.js"></script>
+<script defer src="site/press/edition.js"></script>
+<script defer src="site/press/thread.js"></script>
+<script defer src="site/press/matrix.js"></script>
+<script defer src="site/press/experience.js"></script>
 </head>
-<body class="dossier">
-    <a class="skip-link" href="#play">跳到内容</a>
-    <header id="top" class="opening">
-        <div class="opening-stage heritage-hero hero">
-            <picture class="heritage-cover" aria-hidden="true">
-                <source media="(max-aspect-ratio:21/20)" srcset="site/heritage-cover-tall.png">
-                <img src="site/heritage-cover-wide.png" alt="" fetchpriority="high">
-            </picture>
-            <div class="scrim" aria-hidden="true"></div>
-            <div class="portal" aria-hidden="true">
-                <div class="terminal-art">
-                    <canvas id="glyph-scene"></canvas>
-                    <canvas id="glyph-fault"></canvas>
-                </div>
-                <div class="portal-bezel"></div>
-                <div class="portal-slit"></div>
-                <div class="portal-near"><i></i><i></i><i></i><i></i></div>
-            </div>
-        <div class="hero-inner heritage-inner">
-            <p class="epigraph">Ph'nglui mglw'nafh Cthulhu R'lyeh wgah'nagl fhtagn.</p>
-            <h1 class="heritage-title"><img src="site/heritage-logo.png" alt="AutoKeeper"></h1>
-            <p class="tagline">《克苏鲁的呼唤》第 7 版 · AI 守秘人</p>
-            <p class="pitch">由 AI 担任守秘人的中文跑团游戏。用自己的话行动、交谈、设局与探索，追查藏在日常生活中的异常。实时流式叙述、活世界因果与独立视角，独自调查、带上 AI 同伴，或邀朋友同桌联机。</p>
-            <nav class="actions" aria-label="开始">
-                <a class="button primary" href="#install">开始调查</a>
-                <a class="button" href="#gallery">实机画面</a>
-                <a class="button" href="https://github.com/satoshinji2992/autokeeper">GitHub</a>
-            </nav>
-            <p class="meta">Windows / Linux · 终端与浏览器 · 0.0.14.3</p>
-        </div>
-            <button type="button" class="prologue-trigger" data-prologue hidden>播放序幕 <span aria-hidden="true">▷</span></button>
-            <div class="folio-plate" aria-hidden="true"><img src="img/game.png" width="1830" height="1074" alt=""><span>《追书人》· 图书馆调查</span></div>
-        </div>
-    </header>
-    <nav class="docket-nav" aria-label="主导航">
-        <a href="#top" class="brand" aria-label="AutoKeeper 首页">⟡ <span>AutoKeeper</span></a>
-        <div class="chapter-links"><a href="#play">调查</a><a href="#evidence">线索</a><a href="#party">联机</a><a href="#modules">模组</a></div>
-        <a class="nav-cta" href="#install">开始调查</a>
-    </nav>
-    <div class="folio-flight" aria-hidden="true" hidden>
-        <img src="img/game.png" width="1830" height="1074" alt="">
-        <span>《追书人》· 图书馆调查</span>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
+ <symbol id="go" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></symbol>
+ <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v15m-6-6 6 6 6-6M3 17v4h18v-4"/></symbol>
+ <symbol id="playicon" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M5 2.5v19L21 12z"/></symbol>
+ <symbol id="pauseicon" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3h5v18H5zM14 3h5v18h-5z"/></symbol>
+ <symbol id="open" viewBox="0 0 24 24"><path d="M3 10V3h7m4 0h7v7m0 4v7h-7m-4 0H3v-7"/></symbol>
+ <symbol id="times" viewBox="0 0 24 24"><path d="M4 4l16 16m0-16L4 20"/></symbol>
+ <symbol id="listen" viewBox="0 0 24 24"><path d="M3 9v6m4-9v12m5-16v20m5-15v10m4-8v6"/></symbol>
+ <symbol id="folio" viewBox="0 0 24 24"><path d="M17 4V2H3v15h2M8 7h13v15H8z"/></symbol>
+</svg>
+<a class="skip" href="#main">跳到正文</a>
+<header id="top" class="mast">
+ <div class="jacket">
+  <a class="mark" href="#top" aria-label="AutoKeeper 首页"><img class="bubbles" src="site/icon.png" width="512" height="512" alt=""><img class="wordmark" src="site/press/word.webp" alt="AutoKeeper"></a>
+  <nav id="contents" aria-label="主导航">
+   <a href="#play">游戏特色</a><a href="#gallery">实机演示</a><a href="#party">多人联机</a><a href="#modules">模组库</a>
+   <a href="https://github.com/satoshinji2992/autokeeper/blob/main/docs/playing.md" target="_blank" rel="noopener">游玩指南<svg class="ico"><use href="#out"/></svg></a>
+  </nav>
+  <div class="aboard">
+   <a class="repo" href="https://github.com/satoshinji2992/autokeeper" target="_blank" rel="noopener">GitHub <svg class="ico"><use href="#out"/></svg></a>
+   <a class="install-top" href="#install">安装游戏 <svg class="ico"><use href="#down"/></svg></a>
+   <button id="menu" aria-label="展开导航" aria-expanded="false" aria-controls="contents"><span></span><span></span></button>
+  </div>
+ </div>
+</header>
+<main id="main">
+ <section class="cover" aria-labelledby="name">
+  <div class="canopy" role="img" aria-label="游戏主界面的克苏鲁横跨天幕，触须从山城上方垂下。">
+   <svg class="relief" viewBox="0 0 1440 530" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+     <path id="coast" d="M-10 -10H1450V290Q1365 276 1317 262L1295 268 1239 242 1221 252 1212 244 1170 262 1118 283 1107 278 1032 302 948 284 910 276 856 305 758 348 708 336 634 298 556 261 440 224 374 229 322 201 290 213 258 200 198 212 169 226 123 224 96 239 71 230 -10 274Z"/>
+     <path id="drift" d="M-10 260L66 211 113 227 165 220 242 194 294 200 344 183 426 232 490 228 577 236 684 279 747 324 826 270 888 249 967 263 1032 278 1080 273 1172 240 1200 213 1229 224 1250 209 1344 236 1404 239 1450 264V339L1360 312 1283 320 1224 270 1154 303 1064 336 977 315 851 356 733 393 613 301 522 292 442 255 370 253 288 217 250 258 189 253 124 285 79 264 -10 340Z"/>
+     <clipPath id="sky-edge"><use href="#coast"/></clipPath>
+     <clipPath id="screen-edge"><use href="#drift"/></clipPath>
+     <pattern id="ink-screen" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="2" fill="white"/></pattern>
+     <mask id="screen-dots"><rect width="1440" height="530" fill="url(#ink-screen)"/></mask>
+     <filter id="patina" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+       <feFuncR type="table" tableValues=".03 .051 .15 .58 .85 .97"/>
+       <feFuncG type="table" tableValues=".082 .19 .36 .59 .80 .94"/>
+       <feFuncB type="table" tableValues=".10 .19 .318 .49 .64 .84"/>
+      </feComponentTransfer>
+     </filter>
+     <pattern id="burin" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(-26)">
+      <path d="M0 .5H4" stroke="#f4ebcd" stroke-width=".85"/>
+     </pattern>
+     <g id="mount" transform="translate(-23 -594) scale(4)">
+      <image href="site/press/keeper.jpg" width="404" height="550" style="image-rendering:pixelated" filter="url(#patina)"/>
+     </g>
+     <g id="intaglio"><use href="#mount"/><rect width="1440" height="530" fill="url(#burin)" opacity=".45"/></g>
+     <path id="scarlet" d="M-5 272C170 107 256 304 436 230S635 337 749 345S921 268 1006 264S1264 175 1445 310"/>
+    </defs>
+    <g clip-path="url(#screen-edge)" mask="url(#screen-dots)"><use href="#mount"/></g>
+    <g clip-path="url(#sky-edge)"><use href="#intaglio"/></g>
+    <g fill="none">
+     <use href="#scarlet" stroke="#9b1435" stroke-width="3.6"/>
+     <use href="#scarlet" stroke="#9b1435" transform="translate(0 8)" stroke-width="1"/>
+     <use href="#scarlet" stroke="#f4eee2" transform="translate(0 -3)" stroke-width="1.4"/>
+    </g>
+   </svg>
+   <canvas id="ascii-sky" width="2880" height="1060" aria-hidden="true"></canvas>
+  </div>
+  <div class="lead jacket">
+   <div class="cover-copy">
+    <div class="edition-line"><i></i>Call of Cthulhu <span>/</span> 7th Edition</div>
+    <h1 id="name"><img class="wordmark" src="site/press/word.webp" alt="AutoKeeper" width="2634" height="524"></h1>
+    <p class="tagline">探索未知的世界，书写属于你的 CoC 跑团故事。</p>
+    <p class="definition">AutoKeeper 是一款由 AI 担任 KP（守秘人）的 CoC 跑团游戏，基于《Call of Cthulhu》第七版规则，支持单人游玩与多人联机。</p>
+    <p class="definition">创建你的调查员，选择感兴趣的模组，与形形色色的 NPC 交谈，搜寻隐藏的线索，在理智与疯狂的边缘揭开未知的真相。</p>
+    <div class="entrance">
+     <a class="watch" href="site/press/travelling.mp4" data-film="未干的油墨 · 完整版" data-poster="site/press/first-ink.webp"><svg class="ico" aria-hidden="true"><use href="#playicon"/></svg>观看宣传片 <time>02:02</time></a>
+     <a class="line" href="#install">开始游戏 <svg class="ico" aria-hidden="true"><use href="#go"/></svg></a>
     </div>
-    <main class="lit-archive">
-        <section id="play">
-            <div class="chapter-copy"><p class="index-label">01 / THE KEEPER</p><h2>由你开始的调查</h2>
-            <p class="lead">早班火车驶入阿诺兹堡。委托人住在小镇尽头的公墓旁，你可以先问路、掏点零钱买杯热咖啡，在门缝夹一根头发，或者去图书馆翻旧报纸。写下你想做的事，守秘人的叙述就会实时流式展开，世界也会记住你的每一次试探与布置，并在需要时请你掷骰。</p>
-            <button class="inline-film case-prologue" type="button" data-prologue hidden>重看序幕 <span aria-hidden="true">↻</span></button>
-            </div>
-            <figure class="print case-print">
-                <img src="img/game.png" width="1830" height="1074" alt="调查员在图书馆查阅旧报，掷骰后获得调查结果">
-                <figcaption>《追书人》· 图书馆调查</figcaption>
-            </figure>
-        </section>
-        <section id="evidence" class="scene-ink">
-            <div class="chapter-copy">
-                <p class="index-label">02 / EVIDENCE</p>
-                <h2>把发现连在一起</h2>
-                <p class="lead">翻阅信件、日记、剪报与随身手稿，把见过的人物、踏足的地点和自己的笔记钉在线索板上。拖动、拉红线、批注、回看原文出处，整理你对这场调查的理解，也可以把材料和笔记分享给队友。</p>
-            </div>
-            <div class="desk-ui" hidden>
-                <div class="scene-tools" aria-label="案桌视图">
-                    <button type="button" id="clear-thread">清除连线</button>
-                </div>
-                <div class="desk-shell" tabindex="0" role="region" aria-label="线索桌视角" aria-describedby="desk-help">
-                    <div class="desk-windowlight" aria-hidden="true"></div>
-                    <div class="desk-plane">
-                        <div class="desk-map" aria-hidden="true"></div>
-                        <div class="desk-grid" aria-hidden="true"></div>
-                        <div class="desk-falloff" aria-hidden="true"></div>
-                        <aside aria-hidden="true" class="desk-insert"><i></i><span>ARKHAM<br>FIELD RECORD</span><b>07</b></aside>
-                        <article class="desk-item item-station" data-key="station">
-                            <button type="button" class="desk-open" data-original="game" aria-label="图书馆调查原件"><span></span><small>《追书人》</small><strong>图书馆调查</strong></button>
-                            <button type="button" class="pin" aria-label="图书馆调查图钉" aria-pressed="false"></button>
-                        </article>
-                        <article class="desk-item item-note" data-key="note">
-                            <button type="button" class="desk-open" data-original="paper" aria-label="调查笔记原件"><span></span><small>手稿</small><strong>调查笔记</strong></button>
-                            <button type="button" class="pin" aria-label="调查笔记图钉" aria-pressed="false"></button>
-                        </article>
-                        <article class="desk-item item-plan" data-key="plan">
-                            <button type="button" class="desk-open" data-original="plan" aria-label="楼内平面图原件"><span></span><small>地图</small><strong>楼内平面图</strong></button>
-                            <button type="button" class="pin" aria-label="楼内平面图图钉" aria-pressed="false"></button>
-                        </article>
-                    </div>
-                    <svg class="red-thread" aria-hidden="true"><g class="bound-threads"></g><path class="loose-thread"/></svg>
-                    <span class="desk-mark" aria-hidden="true">FIELD RECORD &nbsp; / &nbsp; AUTOKEEPER</span>
-                </div>
-                <p class="operating-note" id="desk-help">按住空白处拖动视角；拉图钉连线，点资料看原件。键盘可用方向键调整视角，Home 键复位。</p>
-                <p class="sr-only" id="desk-status" aria-live="polite"></p>
-            </div>
-            <details class="actual-evidence" open>
-                <summary>查看游戏里的线索板和地图</summary>
-                <div class="plates">
-                    <figure><img src="img/board.png" width="1830" height="1074" alt="人物、地点、手稿与笔记钉在线索板上，用红线连接" loading="lazy"><figcaption>实机线索板</figcaption></figure>
-                    <figure><img src="img/map.png" width="1830" height="1074" alt="冬雪之下的小镇地图" loading="lazy"><figcaption>小镇地图</figcaption></figure>
-                    <figure><img src="img/plan.png" width="1830" height="1074" alt="楼内平面图" loading="lazy"><figcaption>楼内平面图</figcaption></figure>
-                </div>
-                <video controls playsinline preload="none" poster="img/board.png" src="media/field-red-thread.mp4" aria-label="实机演示：线索板拉红线"></video>
-            </details>
-        </section>
-        <section id="party" class="scene-ink">
-            <p class="index-label">03 / SPLIT PARTY</p>
-            <h2>和朋友一起调查</h2>
-            <p class="lead">开一间服务器房或发起 P2P 直连，把房间号发给朋友，就能在终端或浏览器同桌。你们可以结伴行动，也可以按具体地点分头探访，各自保有独立现场与时钟，带回属于自己的见闻。</p>
-            <div class="party-console" hidden data-party="split">
-                <header class="dispatch-head">
-                    <span class="dispatch-number" aria-hidden="true">03</span>
-                    <div><p class="index-label">《冬雪之下》</p><p>同一场调查，两个现场</p></div>
-                    <div class="scene-tools" role="group" aria-label="联机展示">
-                        <button type="button" data-party="split" aria-pressed="true">分头调查</button>
-                        <button type="button" data-party="join" aria-pressed="false">同步情报</button>
-                    </div>
-                </header>
-                <div class="dispatch-wall">
-                    <div class="dispatch-lamps" aria-hidden="true"><i></i><i></i></div>
-                    <div class="party-map"><img src="img/map.png" width="1830" height="1074" loading="lazy" alt="《冬雪之下》的小镇地图">
-                        <svg class="dispatch-traces" viewBox="0 0 800 380" preserveAspectRatio="none" aria-hidden="true">
-                            <path d="M400 47 V125 C400 170 190 143 190 240 V350"/>
-                            <path d="M400 47 V125 C400 170 610 143 610 240 V350"/>
-                            <circle cx="400" cy="47" r="6"/><circle cx="190" cy="350" r="4"/><circle cx="610" cy="350" r="4"/>
-                        </svg>
-                        <span class="dispatch-tag" aria-hidden="true">冬雪之下 / 行动示意</span>
-                    </div>
-                    <div class="duplex" aria-label="同一局的两张实机截图">
-                        <div class="projection projection-a"><div></div><span>01 / 主街</span></div>
-                        <div class="projection projection-b"><div></div><span>02 / 农场</span></div>
-                        <div class="division" aria-hidden="true"></div>
-                        <input aria-label="调整主街与农场画面的比例" type="range" min="16" max="84" value="50">
-                    </div>
-                </div>
-                <div class="dispatch-actions" role="group" aria-label="查看双视角截图">
-                    <button type="button" data-viewpoint="street">主街原图 ↗</button>
-                    <button type="button" data-viewpoint="reset">等宽</button>
-                    <button type="button" data-viewpoint="farm">农场原图 ↗</button>
-                </div>
-                <div class="dispatch-report" hidden>
-                    <div class="dispatch-envelope" aria-hidden="true"><i></i><span>FIELD REPORT</span></div>
-                    <figure class="party-report"><img src="img/received-photo.png" width="1342" height="928" loading="lazy" alt="队友收到的现场照片"><figcaption>队友收到的照片</figcaption></figure>
-                    <button class="inline-film" type="button" data-exhibit="coop" data-poster="img/team.png">查看游戏里的协作 <span aria-hidden="true">▷</span></button>
-                </div>
-            </div>
-            <figure class="party-baseline">
-                <img src="img/apart.png" width="3684" height="1074" alt="同一局中的两位调查员分别在主街和农场打听消息">
-                <figcaption>同一场调查，两个现场</figcaption>
-            </figure>
-            <p>每个人只看到自己所在现场的经过，收到自己的私信、随身手稿与认知变化，异地队友还可以通过短信、电话或纸条联络，再决定把哪些发现告诉同伴。断线重连后草稿与现场完整接回；也可以让一位朋友担任 KP，由他决定谁听见门后的声音，或和 AI 私下商量下一幕。</p>
-            <p>会合时，挑一张现场照片，或翻开一份手稿，勾选要递给的队友。你能看到谁已收到。对方可以回到自己的线索板，随时翻看原件。</p>
-            <div class="pair">
-                <figure>
-                    <img src="img/materials.png" width="1342" height="928" loading="lazy" alt="雪街照片下方列出两位队友，托马斯已收到，哈罗德正被选中">
-                    <figcaption>挑选照片和收件人</figcaption>
-                </figure>
-                <figure>
-                    <img src="img/material-handout.png" width="1342" height="928" loading="lazy" alt="萨缪尔的速写与手稿原文并排显示">
-                    <figcaption>翻看手稿</figcaption>
-                </figure>
-            </div>
-            <details>
-                <summary>从队伍到队友的线索板</summary>
-                <div class="pair">
-                <figure>
-                    <img src="img/team.png" width="1220" height="732" loading="lazy" alt="调查员在出租屋会合，队伍面板列出各自的行动状态">
-                    <figcaption>队伍与协作</figcaption>
-                </figure>
-                <figure>
-                    <img src="img/received-photo.png" width="1342" height="928" loading="lazy" alt="托马斯从自己的线索板翻开艾格尼丝递来的雪街照片">
-                    <figcaption>队友收到的照片</figcaption>
-                </figure>
-                </div>
-            </details>
-        </section>
-        <section id="art">
-            <p class="index-label">04 / IMAGE</p>
-            <h2>画面跟着故事变</h2>
-            <p class="lead">照片与插图化作真彩字符画，天色、雨雪和雾气随场景变化。你可以在块字符、点阵、速写和纯 ASCII 等画风之间切换，选择自己喜欢的样子。</p>
-            <div class="render-table" hidden>
-                <div class="render-controls" role="group" aria-label="对比实机画风">
-                    <button type="button" data-render="img/style-blocks.webp" aria-pressed="true">块字符</button>
-                    <button type="button" data-render="img/style-dots.webp" aria-pressed="false">点阵</button>
-                    <button type="button" data-render="img/style-sketch.webp" aria-pressed="false">速写</button>
-                    <button type="button" data-render="img/style-ascii.webp" aria-pressed="false">纯 ASCII</button>
-                </div>
-                <div class="render-screen">
-                    <img src="img/style-blocks.webp" width="1257" height="414" loading="lazy" alt="块字符 · 雪中房屋">
-                    <div class="render-gate" aria-hidden="true"></div>
-                </div>
-                <p class="render-label">块字符 · 雪中房屋</p>
-            </div>
-            <figure class="render-baseline">
-                <img src="img/styles.png" width="2652" height="864" alt="雪中房屋的块字符、点阵、速写与纯 ASCII 画风对比">
-                <figcaption>同一场景，不同画风</figcaption>
-            </figure>
-            <p>人物到来、线索显现、危机发生，画面也会留下变化。开启 AI 绘图后，还能为场景生成新的画面与细节特写。</p>
-            <figure>
-                <img src="img/variants.png" width="2652" height="864" alt="主街出现卡车，农舍墙面在调查后露出符号">
-                <figcaption>《冬雪之下》· 场景中的变化</figcaption>
-            </figure>
-            <div class="pair">
-                <figure>
-                    <img src="img/showcase.png" width="1830" height="1074" alt="早班火车停在阿诺兹堡，车站占满游戏画面">
-                    <figcaption>《追书人》· 早班火车</figcaption>
-                </figure>
-                <figure>
-                    <img src="img/paper.png" width="1830" height="1074" alt="米色纸张上的道格拉斯日记">
-                    <figcaption>道格拉斯的日记</figcaption>
-                </figure>
-            </div>
-        </section>
-        <section id="rules">
-            <p class="index-label">05 / RULES</p>
-            <h2>照规则书结算</h2>
-            <p class="lead">从桌面骰塔亲手掷出十面骰，面对成功与失败。你可以在规则允许时花费幸运，或换一种做法孤注一掷；战斗、追逐、理智损失与疯狂，都有各自的代价。游戏以《克苏鲁的呼唤》第 7 版为基础，也提供绿色三角洲规则包，支持导入规则书与添加家规。</p>
-            <p>理智受创时，笔记上熟悉的字可能变得陌生，亲历的一段记忆也可能突然中断。要不要顺着心里的执念行动，由你决定。</p>
-            <div class="pair">
-                <figure>
-                    <img src="img/fight.png" width="1830" height="1074" alt="调查员在书房遭遇敌人，选择战斗行动">
-                    <figcaption>书房里的战斗</figcaption>
-                </figure>
-                <figure>
-                    <img src="img/chase.png" width="1830" height="1074" alt="调查员沿墓园路线追逐，前方有灌木障碍">
-                    <figcaption>墓园里的追逐</figcaption>
-                </figure>
-                <figure>
-                    <img src="img/sanity.png" width="1830" height="1074" loading="lazy" alt="理智损失使部分叙述文字短暂变成乱码">
-                    <figcaption>失去理智</figcaption>
-                </figure>
-                <figure>
-                    <img src="img/madness.png" width="1830" height="1074" loading="lazy" alt="公墓里的一段记忆出现空白，哈罗德想回头看看是谁在叫他">
-                    <figcaption>记忆断层与执念</figcaption>
-                </figure>
-            </div>
-            <p>同在一间屋里，艾格尼丝听见有人在耳边说“别喝第二杯”。托马斯只听见多琳招呼大家把杯子挪近一点。</p>
-            <div class="pair">
-                <figure>
-                    <img src="img/perception-affected.png" width="1318" height="781" loading="lazy" alt="艾格尼丝听见柜门后有人低语，眼前站着一个湿漉漉的报务员">
-                    <figcaption>艾格尼丝的所见</figcaption>
-                </figure>
-                <figure>
-                    <img src="img/perception-witness.png" width="1318" height="781" loading="lazy" alt="同一间屋里，托马斯看见多琳正要给杯子倒水">
-                    <figcaption>托马斯的所见</figcaption>
-                </figure>
-            </div>
-            <details>
-                <summary>异化后，为角色写下心态裂痕</summary>
-                <figure>
-                    <img src="img/fracture.png" width="1220" height="781" loading="lazy" alt="哈罗德选择问起一位故人，亲手改写这段经历留在人物卡上的措辞">
-                    <figcaption>写下心态裂痕</figcaption>
-                </figure>
-            </details>
-        </section>
-        <section id="music">
-            <p class="index-label">06 / SCORE</p>
-            <h2>随剧情而生的配乐</h2>
-            <p class="lead">调查时的钢琴与拨弦、危险逼近时的低沉吟唱、追逐中的铜管，都随故事的气氛变化。配乐在游玩中实时生成，每局有自己的主题，在终端和浏览器中都能听见。</p>
-            <div class="score-table">
-            <div class="score-record" aria-hidden="true"><div class="score-disc"><span></span></div><div class="score-arm"></div></div>
-            <div class="tracks">
-                <div class="track"><h3>悬疑</h3><p>钢琴与拨弦伴随调查展开。</p><audio controls preload="none" src="media/music-mystery.mp3"></audio></div>
-                <div class="track"><h3>恐怖</h3><p>低沉吟唱中，不安逐渐逼近。</p><audio controls preload="none" src="media/music-dread.mp3"></audio></div>
-                <div class="track"><h3>紧迫</h3><p>铜管领奏，追逐开始。</p><audio controls preload="none" src="media/music-action.mp3"></audio></div>
-            </div>
-            </div>
-        </section>
-        <section id="modules" aria-labelledby="modules-title">
-            <div class="module-heading">
-                <div>
-                    <p class="index-label">07 / SCENARIOS</p>
-                    <h2 id="modules-title">公开模组库</h2>
-                    <p class="lead">挑选下一场调查。进入游戏后，在「导入模组 → 模组库」下载。</p>
-                </div>
-                <a class="module-repo" href="https://github.com/satoshinji2992/autokeeper/tree/mod_library">在 GitHub 查看模组库 <span aria-hidden="true">↗</span></a>
-            </div>
-            <div class="module-display" hidden></div>
-            <div class="module-clips" aria-label="实机演示" hidden>
-                <button class="inline-film" type="button" data-exhibit="import" data-poster="img/module.png">导入模组 <span aria-hidden="true">▷</span></button>
-                <button class="inline-film" type="button" data-exhibit="taffy" data-poster="img/sheet.png">塔菲 · 车卡三问 <span aria-hidden="true">▷</span></button>
-                <button class="inline-film" type="button" data-exhibit="points" data-poster="img/dossier-taffy-points.webp">塔菲 · 分配技能点 <span aria-hidden="true">▷</span></button>
-            </div>
-            <div class="module-tools" id="module-tools" hidden>
-                <label class="module-search" for="module-search">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg>
-                    <span class="module-search-label">搜索模组、年代或地点</span>
-                    <input type="search" id="module-search" placeholder="搜索模组、年代或地点" aria-controls="module-list">
-                </label>
-                <p class="module-count" id="module-count" role="status"></p>
-            </div>
-            <ul class="module-list" id="module-list">
-                <li class="module-card" data-search="bayu 鲅鱼？鲅鱼！ 谁还不是个钓鱼佬了！ 现代（2025 年春） 2-5 人 · 3-5 小时（线上文字团） 中国山东烟台芝罘湾渔人码头，以及黄海近海与远海的礁石滩 春天的鲅鱼汛期，你们恰好来烟台旅游，一时兴起合伙租了一艘渔船出海钓鱼。凌晨四点半，大家在芝罘湾渔人码头集合，目标只有一个：鲅鱼！">
+   </div>
+   <div class="colophon">
+    <a class="imprint" href="#play"><span><svg class="ico" aria-hidden="true"><use href="#go"/></svg></span>探索玩法</a>
+    <button id="switch-print" aria-label="切换封面原画与字符画" aria-pressed="false" hidden><b aria-hidden="true">&gt;_</b><span>字符画</span></button>
+   </div>
+  </div>
+  <div class="cover-art" role="img" aria-label="飞蛾掠过红日和山脊。调查员站在石桥边，等候一列驶来的蒸汽火车。">
+    <img class="layer hills" src="site/press/horizon.webp" fetchpriority="high" alt="">
+    <img class="layer train" src="site/press/express.webp" fetchpriority="high" alt="">
+    <img class="layer traveler" src="site/press/witness.webp" alt="">
+    <img class="layer flight" src="site/press/moths.webp" alt="">
+    <canvas id="ascii" width="2160" height="1800" aria-hidden="true"></canvas>
+  </div>
+ </section>
+
+ <section id="play" class="chapter jacket">
+  <header class="rubric"><b>Ⅰ</b><span>自由行动</span><em></em><span>《追书人》</span></header>
+<div aria-hidden="true" class="display-type">Freedom</div>
+  <div class="spread">
+   <div class="copy">
+    <h2>前所未有的<br>跑团自由度</h2>
+    <p>用自然语言描述你的行动，自由探索模组中的世界。</p>
+    <p>AI KP 将根据你的选择、调查员的能力以及不断变化的世界状态，即时演绎接下来的故事。无论是精心策划的行动，还是突如其来的奇思妙想，都可能将冒险引向意想不到的方向。</p>
+    <div class="input-quote">
+     <div><strong>PL</strong><span>哈罗德</span></div>
+         <blockquote>我想找家车站对街的餐馆，进去问掌柜今天有什么好吃的。</blockquote>
+     <button id="order">查看 AI KP 的回应 <svg class="ico" aria-hidden="true"><use href="#go"/></svg></button>
+    </div>
+   </div>
+   <div class="frame-set" id="station">
+    <a class="negative" href="site/press/kettle.webp" data-plate="《追书人》街口小食铺 · 影片演绎">
+      <img width="1920" height="1080" src="site/press/kettle.webp" alt="铜壶出现在街口，车站前多出了一家小食铺" decoding="async" loading="lazy">
+      <i class="expand"><svg class="ico"><use href="#open"/></svg></i>
+    </a>
+    <div class="frame-caption"><span class="seat" aria-live="polite">街口小食铺　/　影片演绎</span><span id="station-index">01　/　06</span></div>
+    <div class="tabs" aria-label="小食铺的来历">
+     <button aria-pressed="true">街口</button><button aria-pressed="false">原地图</button><button aria-pressed="false">输入</button><button aria-pressed="false">回应</button><button aria-pressed="false">新路线</button><button aria-pressed="false">掌柜</button>
+    </div>
+    <p class="note">《追书人》开场时，AI KP 提到街口有家刚开门的小食铺。扮演哈罗德的玩家决定去吃顿早饭。</p>
+   </div>
+  </div>
+  <div class="living">
+   <div>
+    <div class="display-type" aria-hidden="true">Living World</div>
+    <h3>一个充满无限可能的世界</h3>
+   </div>
+   <div>
+    <p>每一位登场人物都有自己的经历、性格、立场与秘密。他们会记住与你的交往，并根据你的行为作出不同的反应。</p>
+    <p>探索剧本之外的地点，结识素未谋面的陌生人。随着调查的深入，新的事件、人物与场景将不断涌现，你所做出的选择也将持续影响这个世界。</p>
+    <div class="handles">
+     <button class="red-link" data-station="4">查看新增地点 <svg class="ico" aria-hidden="true"><use href="#go"/></svg></button>
+     <button class="red-link" data-station="5">查看 NPC 档案 <svg class="ico" aria-hidden="true"><use href="#go"/></svg></button>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section id="gallery" class="terminal">
+  <div class="jacket chapter">
+   <header class="rubric"><b>Ⅱ</b><span>实机演示</span><em></em><span>TRPG</span></header>
+<div aria-hidden="true" class="display-type">Investigator</div>
+   <div class="reader" id="projector">
+    <div class="contents">
+     <h2 id="deck-title">成为你想成为的人</h2>
+     <p id="deck-lead">从经验丰富的私家侦探到初出茅庐的大学生，自由选择调查员的职业、能力、外貌与人生经历。</p>
+    <div class="reels" aria-label="切换实机片段">
+     <button data-deck="creation" aria-pressed="true">自由车卡</button>
+     <button data-deck="source" aria-pressed="false">模组编译</button>
+     <button data-deck="clues" aria-pressed="false" id="evidence">多人协作</button>
+     <button data-deck="luck" aria-pressed="false">检定与幸运</button>
+     <button data-deck="chase" aria-pressed="false">战斗与追逐</button>
+     <button data-deck="aftermath" aria-pressed="false" id="replay">结团与回放</button>
+    </div>
+   </div>
+   <div class="catalog-stage">
+    <a class="negative" href="site/press/create.webp" data-plate="《追书人》自由车卡 · 实机">
+     <img loading="lazy" src="site/press/create.webp" width="1920" height="1080" alt="《追书人》塔菲在回答人物背景问题"><i class="expand"><svg class="ico"><use href="#open"/></svg></i>
+    </a>
+    <div class="frame-caption"><span class="seat" aria-live="polite">《追书人》自由车卡　/　实机</span><span>01　/　06</span></div>
+    <p class="note">通过互动式背景问答塑造独一无二的角色，或亲手分配属性与技能。你的专业知识、社会关系和过往经历，都可能成为解开谜团的关键。</p>
+    <div class="handles" id="play-cuts"></div>
+   </div>
+  </div>
+  <details id="album">
+   <summary>翻阅实机相册</summary>
+   <div class="index-pictures">
+    <a href="img/title.png" data-plate="主菜单">主菜单</a><a href="img/lobby.png" data-plate="组队">组队</a>
+    <a href="img/cards.png" data-plate="调查员档案">调查员档案</a><a href="site/press/story.webp" data-plate="《追书人》人物经历">人物经历</a>
+    <a href="img/module.png" data-plate="选择模组">选择模组</a><a href="img/game.png" data-plate="《追书人》图书馆调查">图书馆调查</a>
+    <a href="img/board.png" data-plate="线索板">线索板</a><a href="img/map.png" data-plate="小镇地图">小镇地图</a>
+    <a href="img/plan.png" data-plate="楼内平面图">楼内平面图</a><a href="img/paper.png" data-plate="手稿">手稿</a>
+    <a href="img/team.png" data-plate="队伍与协作">队伍与协作</a><a href="img/telegram.png" data-plate="军队电报">军队电报</a>
+    <a href="img/received-photo.png" data-plate="队友收到的照片">队友收到的照片</a><a href="img/materials.png" data-plate="选择资料">选择资料</a>
+    <a href="img/material-handout.png" data-plate="分发手稿">分发手稿</a><a href="img/variants.png" data-plate="场景中的变化">场景变化</a>
+    <a href="img/fight.png" data-plate="书房内的战斗">书房战斗</a><a href="img/chase.png" data-plate="墓园里的追逐">墓园追逐</a>
+    <a href="img/sanity.png" data-plate="理智损失">理智损失</a><a href="img/madness.png" data-plate="记忆断层与执念">记忆断层与执念</a>
+    <a href="img/perception-witness.png" data-plate="托马斯的所见">托马斯的所见</a><a href="img/fracture.png" data-plate="心态裂痕">心态裂痕</a>
+    <a href="img/saves.png" data-plate="继续调查">继续调查</a><a href="img/debrief.png" data-plate="结团案卷">结团案卷</a>
+   </div>
+  </details>
+  </div>
+ </section>
+
+ <section class="scene" id="party">
+  <div class="jacket chapter">
+   <header class="rubric"><b>Ⅲ</b><span>多人协作</span><em></em><span>《失落的对称》</span></header>
+<div aria-hidden="true" class="display-type">Multiplayer</div>
+   <div class="spread reverse">
+    <div class="copy">
+     <h2>与好友<br>共同展开调查</h2>
+     <p>邀请好友加入同一场冒险，共同制定计划、分享线索，或兵分多路，探索不同的区域。</p>
+     <p>每位玩家（PL）都拥有独立的视角与信息。你们可能目睹同一事件的不同侧面，也可能掌握足以改变整场调查的秘密。</p>
+     <p>你也可以亲自担任 KP，在 AI 的协助下主持属于自己的团。</p>
+     <div class="handles">
+      <button id="desk-opener" class="red-link" aria-haspopup="dialog">体验《追书人》线索板 <svg class="ico"><use href="#out"/></svg></button>
+      <a href="media/field-red-thread.mp4" data-film="线索板连线 · 实机" data-poster="site/press/first-field-red-thread.webp">观看连线演示 <svg class="ico"><use href="#playicon"/></svg></a>
+     </div>
+    </div>
+    <div class="frame-set" id="split">
+     <a class="negative" href="site/press/floor.webp" data-plate="詹姆斯家二楼 · 影片演绎">
+       <img width="1920" height="1080" loading="lazy" src="site/press/floor.webp" alt="卧室和楼梯平台的剖面，门内外是两位调查员的剪影">
+       <i class="expand"><svg class="ico"><use href="#open"/></svg></i>
+     </a>
+     <div class="frame-caption"><span class="seat" aria-live="polite">二楼剖面　/　影片演绎</span><span id="split-index">01　/　07</span></div>
+     <div class="tabs" aria-label="两个人的调查">
+      <button aria-pressed="true">二楼</button><button aria-pressed="false">手稿</button><button aria-pressed="false">收件</button><button aria-pressed="false">Yau</button><button aria-pressed="false">Sykes</button><button aria-pressed="false">检定</button><button aria-pressed="false">推论</button>
+     </div>
+     <p class="note">Yau 走进詹姆斯家的卧室，Sykes 留在楼梯口警戒。切换两位 PL 的视角，查看他们各自获得的情报。</p>
+    </div>
+   </div>
+   <div class="margin-note"><span>邀请好友</span><p>在同一局域网内，好友用浏览器打开房间链接即可加入。异地联机时，通过联机服务器输入房间号加入游戏。只需房主配置模型。</p><a data-film="多人实机" href="site/press/handout.mp4" data-poster="site/press/first-handout.webp">多人实机 <svg class="ico" aria-hidden="true"><use href="#playicon"/></svg></a></div>
+  </div>
+ </section>
+
+ <section id="fate" class="jacket chapter">
+  <header class="rubric"><b>Ⅳ</b><span>检定、战斗与追逐</span><em></em><span>CoC 7th</span></header>
+<div aria-hidden="true" class="display-type">Fate</div>
+  <div class="spread">
+   <div class="copy">
+    <h2>将命运交给骰子</h2>
+    <p>遵循 CoC 7th 规则，体验充满变数的技能检定、战斗与追逐。</p>
+    <p>消耗幸运挽回一次失败，冒险孤注一掷，或坦然接受命运的安排。一次不可思议的大成功，亦或一次灾难性的大失败，都可能彻底改变故事的走向。</p>
+    <div class="handles"><a data-film="战斗实机" href="site/press/shot.mp4" data-poster="site/press/first-shot.webp">战斗实机 <svg class="ico" aria-hidden="true"><use href="#playicon"/></svg></a><a data-film="追逐实机" href="site/press/pursuit.mp4" data-poster="site/press/first-pursuit.webp">追逐实机 <svg class="ico" aria-hidden="true"><use href="#playicon"/></svg></a></div>
+   </div>
+   <div class="machine">
+    <div class="cylinder">
+     <video id="tower" muted playsinline preload="none" aria-label="骰塔机械结构，宣传片演绎" src="site/press/tower.mp4" poster="site/press/glass.webp"></video>
+     <button id="roll"><svg class="ico" aria-hidden="true"><use href="#playicon"/></svg><span>播放骰塔动画</span></button>
+    </div>
+    <div class="decision">
+     <div class="formula"><span>SYKES</span> 科学（数学）<i></i><span>D100</span></div>
+     <p>楼梯下传来的低鸣，和队友发来的几何图形有什么联系？</p>
+     <div class="check-row">
+      <div id="outcome" role="status"><b>68</b><span> / 65</span><strong>失败</strong><em>幸运 28</em></div>
+      <button id="luck">花费 3 点幸运 <svg class="ico" aria-hidden="true"><use href="#go"/></svg></button>
+     </div>
+     <p id="finding" hidden>Sykes 听出低鸣的间隔逐次缩短，和手稿中层层嵌套的图形遵循相似的规律。</p>
+    </div>
+    <div class="frame-caption"><span>《失落的对称》　/　检定回顾</span><a id="proof" href="site/press/luck.webp" data-plate="Sykes · 科学（数学）检定">查看检定实机 <svg class="ico" aria-hidden="true"><use href="#out"/></svg></a></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="rules" class="night">
+  <div class="interval" id="oculus">
+   <img src="site/press/sky.webp" alt="倒悬于夜空之上的城市轮廓，一轮黑月缓缓睁开了眼" width="1920" height="1080" loading="lazy">
+   <div class="jacket">
+    <small>Ⅴ　　认知冲击</small>
+    <div class="display-type" aria-hidden="true">Sanity</div>
+    <h2>在理智与疯狂的边缘</h2>
+    <p>直面超越人类认知的存在，迎接一次又一次 SAN Check。</p>
+    <a href="site/press/voice.webp" class="line" data-plate="《有些人油盐不进》埃洛娃的认知冲击 · 实机">查看认知冲击实机 <svg class="ico" aria-hidden="true"><use href="#out"/></svg></a>
+   </div>
+  </div>
+  <div class="jacket under">
+   <div class="spread">
+    <div class="copy">
+     <h3>你还能相信自己的判断吗？</h3>
+     <p>随着调查的深入，幻觉、执念、记忆断层与认知错乱将逐渐影响你的感官和判断，甚至改变你所熟悉的世界。</p>
+     <p>同处一室，艾格尼丝听见耳畔有人低语“别喝第二杯”。坐在一旁的托马斯只看见多琳端着水壶，招呼大家把杯子挪近些。</p>
+    </div>
+    <div class="frame-set" id="rift">
+     <a class="negative" href="img/perception-affected.png" data-plate="艾格尼丝的所见 · 实机"><img src="img/perception-affected.png" alt="艾格尼丝的所见" loading="lazy"><i class="expand"><svg class="ico"><use href="#open"/></svg></i></a>
+     <div class="frame-caption"><span class="seat" aria-live="polite">艾格尼丝　/　实机</span><span id="rift-index">01　/　04</span></div>
+     <div class="tabs" aria-label="同一个房间"><button aria-pressed="true">艾格尼丝</button><button aria-pressed="false">托马斯</button><button aria-pressed="false">记忆断层</button><button aria-pressed="false">心态裂痕</button></div>
+     <p class="note">艾格尼丝听见柜门后传来的低语，还看见了一个湿漉漉的人影。</p>
+    </div>
+   </div>
+  <div class="raster" id="art">
+   <div class="copy">
+    <h3>沉浸式视听体验</h3>
+    <p>复古终端美学与现代生成技术相结合，以细腻的字符画、动态场景和实时配乐呈现克苏鲁神话中的世界。从晨雾笼罩的小镇到人迹罕至的雪山，昼夜、天气与环境随游戏进程不断变化。</p>
+    <div class="tabs" aria-label="选择终端画风">
+     <button data-print="site/press/blocks.webp" aria-pressed="true">块字符</button>
+     <button data-print="site/press/dots.webp" aria-pressed="false">点阵</button>
+     <button data-print="site/press/sketch.webp" aria-pressed="false">速写</button>
+     <button data-print="site/press/ascii.webp" aria-pressed="false">ASCII</button>
+    </div>
+   </div>
+   <a class="negative" href="site/press/blocks.webp" data-plate="块字符 · 雪中房屋"><img loading="lazy" width="1257" height="414" src="site/press/blocks.webp" alt="块字符 · 雪中房屋"><i class="expand"><svg class="ico"><use href="#open"/></svg></i></a>
+  </div>
+   <div class="score" id="music">
+    <div><h3>动态配乐</h3><p>翻阅旧报纸时的悬疑，直面未知时的恐惧，夺路狂奔时的紧迫。试听三段随游戏情境变化的配乐。</p></div>
+    <div class="takes">
+     <button data-song="media/music-mystery.mp3" aria-pressed="false"><svg class="ico"><use href="#playicon"/></svg>悬疑</button>
+     <button data-song="media/music-dread.mp3" aria-pressed="false"><svg class="ico"><use href="#playicon"/></svg>恐怖</button>
+     <button data-song="media/music-action.mp3" aria-pressed="false"><svg class="ico"><use href="#playicon"/></svg>紧迫</button>
+     <audio preload="none"></audio>
+     <div class="scrub"><input type="range" min="0" max="1000" value="0" aria-label="乐曲进度" disabled><time>00:00</time></div>
+     <span id="song-info" class="sr" role="status"></span>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section id="worlds" class="editions">
+  <div class="jacket chapter">
+   <header class="rubric"><b>Ⅵ</b><span>冒险模组</span><em></em><span>Call of Cthulhu</span></header>
+<div aria-hidden="true" class="display-type">Scenarios</div>
+   <div class="anthology">
+    <h2>跨越时代与地域的冒险</h2>
+    <p>探索丰富多样的 CoC 跑团模组，前往不同的时代与地区，体验风格迥异的调查故事。</p>
+   </div>
+   <div class="stations">
+    <div class="world-info">
+     <div class="places" aria-label="切换地点">
+      <button aria-pressed="true"><small>埃森</small>雨中葬礼</button>
+      <button aria-pressed="false"><small>石头屿</small>废弃乐园</button>
+      <button aria-pressed="false"><small>黄海</small>海上日出</button>
+     </div>
+     <div class="world-text" aria-live="polite">
+      <h3>直到我们灰飞烟灭</h3>
+      <p>1939 年冬雨中的埃森墓园，黑伞低垂。洛特夫人俯身告别时，棺木缝里忽然渗出一缕青烟。</p>
+      <div class="handles"><a class="red-link" href="site/press/ember.webp" data-plate="埃森墓园 · 实机">棺中冒烟 <svg class="ico"><use href="#out"/></svg></a><a href="site/press/ash.webp" data-plate="检查余烬 · 实机">检查余烬</a></div>
+     </div>
+     <button class="paper-link" type="button" id="open-leaves" hidden>翻阅实机原图 <span></span><svg class="ico"><use href="#out"/></svg></button>
+    </div>
+    <div class="atlas">
+     <a href="site/press/ashfall.webp" data-plate="埃森 · 影片演绎">
+      <img src="site/press/ashfall.webp" loading="lazy" alt="黑伞围拢的埃森墓园里，火从棺中升起" width="1920" height="1080">
+     </a>
+     <div class="pages" role="group" aria-label="点开纸页，查看原尺寸实机"></div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section id="modules" class="jacket chapter">
+  <header class="rubric"><b>Ⅶ</b><span>模组库</span><em></em><a href="https://github.com/satoshinji2992/autokeeper/tree/mod_library" target="_blank" rel="noopener">在线模组目录 <svg class="ico"><use href="#out"/></svg></a></header>
+  <div class="included">
+   <h2>精选模组</h2>
+   <p>第一次跑团，推荐从《追书人》开始。一个人也能玩。</p>
+  </div>
+  <div class="featured">
+   <article>
+    <a class="print" href="site/press/order.webp" data-plate="《追书人》阿诺兹堡火车站 · 实机" aria-label="查看《追书人》车站实机">
+     <img src="site/module-covers/zhuishuren.jpg" alt="阿诺兹堡火车站" loading="lazy">
+    </a>
+    <div class="binding"><span>内置 · CoC 7th</span><span>1–2 人 · 约 2–4 小时</span></div>
+    <h3>追书人</h3>
+    <div class="setting">1922 年 · 阿诺兹堡</div>
+    <p>托马斯·金博尔愿意付你十美元，找回几本失窃的藏书。小偷偏偏挑走了他叔叔最爱的那几本，而这位叔叔，一年前就失踪了。</p>
+    <a class="line" href="site/press/order.webp" data-plate="《追书人》阿诺兹堡火车站 · 实机">查看车站实机 <svg class="ico"><use href="#open"/></svg></a>
+   </article>
+   <article>
+    <button class="print" type="button" data-online-id="shiluodeduichen" aria-controls="online" aria-label="在模组库中查看《失落的对称》"><img src="site/module-covers/shiluodeduichen.webp?v=6f7de331b432" alt="" loading="lazy" decoding="async"></button>
+    <div class="binding"><span>模组库 · CoC 7th</span><span>1–4 人 · 约 3–4 小时</span></div>
+    <h3>失落的对称</h3>
+    <div class="setting">1920 年代 · 新英格兰</div>
+    <p>明天就要考试了，詹姆斯却没来上最后一堂课。你们赶到这位数学系同窗的住处，屋里空无一人。谁还记得他在佛蒙特州有位姨妈？</p>
+    <button class="line" type="button" data-online-id="shiluodeduichen" aria-controls="online" aria-label="在模组库中查看《失落的对称》">在模组库中查看 <svg class="ico" aria-hidden="true"><use href="#go"/></svg></button>
+   </article>
+   <article>
+    <a class="print" href="img/map.png" data-plate="《冬雪之下》小镇地图 · 实机" aria-label="查看《冬雪之下》小镇地图">
+     <img src="site/module-covers/dongxuezhixia.jpg" alt="埃斯内尔镇的壁炉与座椅" loading="lazy">
+    </a>
+    <div class="binding"><span>内置 · CoC 7th</span><span>1–3 人 · 约 4–6 小时</span></div>
+    <h3>冬雪之下</h3>
+    <div class="setting">1921 年 · 埃斯内尔</div>
+    <p>埃斯内尔的居民接连病倒。症状像极了流感，病人却死得快得多。沃德县卫生部门派你们前去调查，大雪中只剩一条路通往小镇。</p>
+    <a class="line" href="img/map.png" data-plate="《冬雪之下》小镇地图 · 实机">查看小镇地图 <svg class="ico"><use href="#open"/></svg></a>
+   </article>
+   <article>
+    <button class="print" type="button" data-online-id="shiling" aria-controls="online" aria-label="在模组库中查看《失灵》"><img src="site/module-covers/shiling.webp?v=f6e1b5cca3bb" alt="" loading="lazy" decoding="async"></button>
+    <div class="binding"><span>模组库 · 绿色三角洲</span><span>1 人 · 约 3–5 次跑团</span></div>
+    <h3>失灵</h3>
+    <div class="setting">2008 年冬 · 奥克兰</div>
+    <p>午夜，绿色三角洲的联络人送来一份密令。你的老搭档要求组织除掉自己，还指名要你来动手。</p>
+    <button class="line" type="button" data-online-id="shiling" aria-controls="online" aria-label="在模组库中查看《失灵》">在模组库中查看 <svg class="ico" aria-hidden="true"><use href="#go"/></svg></button>
+   </article>
+   <article>
+    <a class="print" href="site/press/voice.webp" data-plate="《有些人油盐不进》认知冲击 · 实机，含剧透" aria-label="查看《有些人油盐不进》认知冲击实机，含剧透">
+     <img src="site/module-covers/fallout3-youxierenyouyanbujin.jpg" alt="斯托威尔镇上同窗聚会的客厅" loading="lazy">
+     <span class="spoiler" aria-hidden="true">实机含剧透</span>
+    </a>
+    <div class="binding"><span>内置 · CoC 7th</span><span>2–6 人 · 约 4–8 小时</span></div>
+    <h3>有些人油盐不进</h3>
+    <div class="setting">1920 年代 · 斯托威尔</div>
+    <p>你们是一起在斯托威尔长大的老同学。这几天，熟悉的镇民接连变了样。有人不接电话，有人丢了工作。今晚，你们约好碰个面，查个究竟。</p>
+    <a class="line" href="site/press/voice.webp" data-plate="《有些人油盐不进》认知冲击 · 实机，含剧透">查看认知冲击实机（含剧透） <svg class="ico"><use href="#open"/></svg></a>
+   </article>
+   <article>
+    <button class="print" type="button" data-online-id="xianghuoduxing" aria-controls="online" aria-label="在模组库中查看《向火独行》"><img src="site/module-covers/xianghuoduxing.webp?v=5a562178b6f4" alt="" loading="lazy" decoding="async"></button>
+    <div class="binding"><span>模组库 · CoC 7th</span><span>1 人 · 约 2 小时</span></div>
+    <h3>向火独行</h3>
+    <div class="setting">1927 年秋 · 烬头村</div>
+    <p>阿卡姆有一份新工作正等着你。可天色将晚，长途客车在山顶的小村抛了锚。今晚，你得在烬头村找个落脚处。</p>
+    <button class="line" type="button" data-online-id="xianghuoduxing" aria-controls="online" aria-label="在模组库中查看《向火独行》">在模组库中查看 <svg class="ico" aria-hidden="true"><use href="#go"/></svg></button>
+   </article>
+  </div>
+  <details id="online">
+   <summary>浏览在线模组库</summary>
+   <div class="library-head">
+    <h3>在线模组</h3>
+   <label class="find" for="module-search">
+    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7.4"></circle><path d="m15.5 15.5 6 6"/></svg>
+    <input type="search" id="module-search" placeholder="搜索模组、年代或地点" aria-label="搜索模组、年代或地点" aria-controls="module-list">
+    <span id="module-count" role="status"></span>
+   </label>
+  </div>
+  <div class="shelves">
+   <div class="spines" hidden aria-label="选择一个模组"></div>
+   <ul id="module-list">
+    <li class="module-card" data-search="bayu 鲅鱼？鲅鱼！ 谁还不是个钓鱼佬了！ 现代（2025 年春） 2-5 人 · 3-5 小时（线上文字团） 中国山东烟台芝罘湾渔人码头，以及黄海近海与远海的礁石滩 春天的鲅鱼汛期，你们恰好来烟台旅游，一时兴起合伙租了一艘渔船出海钓鱼。凌晨四点半，大家在芝罘湾渔人码头集合，目标只有一个：鲅鱼！">
 <img class="module-card-cover" src="site/module-covers/bayu.webp?v=d775c130c2d2" alt="" loading="lazy" decoding="async">
 <div class="module-card-info">
 <p class="module-card-era">现代（2025 年春）</p>
@@ -366,126 +475,82 @@
 <a class="module-card-link" href="https://github.com/satoshinji2992/autokeeper/tree/mod_library/modules/yuyuyu" aria-label="查看《鱼！鱼！鱼！》详情">查看详情 <span aria-hidden="true">↗</span></a>
 </div>
 </li>
-            </ul>
-            <p class="module-empty" id="module-empty" hidden>没有找到符合条件的模组。</p>
-            <details class="module-note">
-                <summary>模组下载超时</summary>
-                <p>使用备用源下载。将 <code>bayu</code> 换成模组详情页上的安装名称。</p>
-                <pre data-copy><code>autokeeper library get bayu --server https://gh-proxy.com/https://raw.githubusercontent.com/satoshinji2992/autokeeper/mod_library/catalog/mirror</code></pre>
-            </details>
-            <p class="module-note"><a href="https://github.com/satoshinji2992/autokeeper/blob/mod_library/catalog/cover-credits.md">封面署名</a></p>
-            <p class="module-note">游戏另附《追书人》《冬雪之下》《有些人油盐不进》，可直接从「新的调查」开始。</p>
-        </section>
-        <section id="gallery">
-            <p class="index-label">08 / INVESTIGATORS</p>
-            <h2>准备下一次出发</h2>
-            <p class="lead">选择预设调查员，或从自己的设想开始建卡。AI 可以协助你准备背景、肖像、属性和技能；你也可以手动分配点数，导入已有的人物卡。</p>
-            <ul class="gallery">
-                <li><figure><img src="img/lobby.png" width="1830" height="1074" loading="lazy" alt="房间中可以安排真人和 AI 调查员的座位"><figcaption>组好你的调查小队</figcaption></figure></li>
-                <li><figure><img src="img/telegram.png" width="1830" height="1074" loading="lazy" alt="黄色电报纸上的军队电报"><figcaption>军队电报</figcaption></figure></li>
-                <li><figure><img src="img/cards.png" width="1830" height="1074" loading="lazy" alt="角色库中保存着玩家创建和导入的调查员"><figcaption>角色库</figcaption></figure></li>
-                <li><figure><img src="img/sheet.png" width="1830" height="1074" loading="lazy" alt="调查员的背景、属性与技能"><figcaption>人物卡</figcaption></figure></li>
-                <li><figure><img src="img/module.png" width="1830" height="1074" loading="lazy" alt="模组列表与故事介绍"><figcaption>选择模组</figcaption></figure></li>
-                <li><figure><img src="img/saves.png" width="1830" height="1074" loading="lazy" alt="存档列表与对局预览"><figcaption>继续调查</figcaption></figure></li>
-            </ul>
-        </section>
-        <section id="replay">
-            <p class="index-label">09 / ARCHIVE</p>
-            <h2>回看你们的故事</h2>
-            <p>每回合自动存档，随时继续调查；遇到偶发中断也能无缝续接。结束后，可以重看整局经过，切换调查员视角，看看队友当时经历了什么。回放无需连接模型。</p>
-            <p>结团时翻开案卷，重访最后的现场，阅读按全桌真实行动与暗中贡献写就的后日谈，也可以把这段经历写回人物卡，带进下一场调查。</p>
-            <figure>
-                <img src="img/debrief.png" width="1830" height="1074" loading="lazy" alt="结团案卷左页是调查员和最后的现场，右页是本局结果与调查记录">
-                <figcaption>结团案卷</figcaption>
-            </figure>
-        </section>
-        <section id="projector" class="scene-ink">
-            <div class="chapter-copy projector-copy">
-                <div><p class="index-label">THE ARCHIVE</p><h2>实机片段</h2></div>
-                <button class="inline-film replay-reel" type="button" hidden>重放转场 <span aria-hidden="true">↻</span></button>
-            </div>
-            <div class="reel-window">
-                <div class="reel-proscenium">
-                    <div class="projecting-lamp" aria-hidden="true"><i></i><i></i><i></i></div>
-                    <div class="reel-outer" aria-hidden="true">
-                        <i></i><i></i><i></i><i></i><span>AK / 07</span>
-                    </div>
-                    <div class="reel-carriage">
-                        <div class="reel-marks" aria-hidden="true"><b></b><span>35 MM</span><b></b></div>
-                <div class="reel-stack">
-                    <button type="button" data-exhibit="menu"><img src="img/title.png" loading="lazy" alt=""><span>主菜单</span></button>
-                    <button type="button" data-exhibit="import"><img src="img/module.png" loading="lazy" alt=""><span>导入模组</span></button>
-                    <button type="button" data-exhibit="taffy"><img src="img/sheet.png" loading="lazy" alt=""><span>人物卡</span></button>
-                    <button type="button" data-exhibit="fight"><img src="img/fight.png" loading="lazy" alt=""><span>战斗</span></button>
-                    <button type="button" data-exhibit="coop"><img src="img/team.png" loading="lazy" alt=""><span>协作</span></button>
-                    <button type="button" data-exhibit="result"><img src="img/debrief.png" loading="lazy" alt=""><span>结团案卷</span></button>
-                </div>
-                    </div>
-                </div>
-            </div>
-            <noscript><p><a href="media/dossier/menu.mp4">主菜单</a> · <a href="media/dossier/import.mp4">导入模组</a> · <a href="media/dossier/taffy.mp4">人物卡</a> · <a href="media/dossier/fight.mp4">战斗</a> · <a href="media/dossier/coop.mp4">协作</a> · <a href="img/debrief.png">结团案卷</a></p></noscript>
-            <dialog id="reel-viewer" aria-label="查看实机片段">
-                <div class="dialog-head"><strong></strong><button type="button">关闭</button></div>
-                <video controls playsinline preload="none"></video>
-                <img alt="">
-            </dialog>
-        </section>
-        <section id="install">
-            <p class="index-label">10 / INSTALL</p>
-            <h2>开始你的调查</h2>
-            <p>支持 Windows x64 和 Linux x86_64（不支持 mac 系统）。</p>
-            <h3>一键安装</h3>
-            <p>优先从官方 PyPI 下载游戏和依赖；超时后才用清华镜像重试。Linux 和 WSL 请先准备 Node.js 22+ 和 npm，Windows 脚本会检查并安装 Node.js。</p>
-            <pre data-copy><span class="label"># Linux、WSL</span><code>curl -fsSL https://satoshinji2992.github.io/autokeeper/install.sh | bash</code></pre>
-            <pre data-copy><span class="label"># Windows PowerShell</span><code>irm https://satoshinji2992.github.io/autokeeper/install.ps1 | iex</code></pre>
-            <details>
-                <summary>已有 uv，手动安装</summary>
-                <pre data-copy><code>uv tool install --python 3.12 --default-index https://pypi.org/simple autokeeper
-autokeeper setup</code></pre>
-                <p>官方源超时才改用 <code>https://pypi.tuna.tsinghua.edu.cn/simple</code>。镜像可能还没有最新版本。</p>
-            </details>
-            <ol class="steps">
-                <li>运行 <code>autokeeper</code>，选择模型接入方式，直接开团。</li>
-                <li>选择「新的调查」，挑选模组与调查员。</li>
-                <li>写下你的第一步行动；随时按 <strong>F1</strong> 打开分组玩法说明与按键速查。</li>
-            </ol>
-            <h3>卸载</h3>
-            <pre data-copy><code>uv tool uninstall autokeeper</code></pre>
-            <p>在原来安装的终端执行，存档、角色卡和设置会保留。通过 pipx 安装时使用 <code>pipx uninstall autokeeper</code>。</p>
-            <p>支持本机登录 <strong>Codex</strong>、<strong>Claude Code</strong>，以及 <strong>DeepSeek</strong>、<strong>OpenRouter</strong>、本地 Ollama 和任意 OpenAI 兼容接口。朋友加入房间只需浏览器，无需单独配置模型。安装与游玩帮助见<a href="https://github.com/satoshinji2992/autokeeper/blob/main/docs/playing.md">游玩指南</a>。</p>
-        </section>
-    </main>
+   </ul>
+   <div id="empty" hidden><p>未找到相符的模组。</p><button class="red-link">查看全部</button></div>
+  </div>
+  </details>
+  <details><summary>如何导入自己的模组？</summary><p>在本机配置好 Codex 或 Claude Code 后，进入「导入模组」，选择自己的 PDF、Word（.docx）、Markdown、纯文本或 ZIP 文件。AI 将整理地点、人物与线索，模组通过校验后即可安装。</p></details>
+  <div class="library-foot">
+   <p>想尝试更多冒险？在游戏中选择「导入模组 → 模组库」即可下载在线模组，也可以用 AI 编译自己的剧本。</p>
+   <div class="handles"><a href="site/press/winter.mp4" data-film="导入模组 · 实机" data-poster="site/press/first-winter.webp">导入演示 <svg class="ico"><use href="#playicon"/></svg></a>
+   <a href="https://github.com/satoshinji2992/autokeeper/blob/mod_library/catalog/cover-credits.md" target="_blank" rel="noopener">封面署名 <svg class="ico"><use href="#out"/></svg></a></div>
+  </div>
+  <details><summary>模组下载缓慢或超时</summary><p>可在终端改用镜像源拉取，将下方的 <code>bayu</code> 替换为对应模组的安装代号即可。</p>
+   <div class="command"><code>autokeeper library get bayu --server https://gh-proxy.com/https://raw.githubusercontent.com/satoshinji2992/autokeeper/mod_library/catalog/mirror</code><button data-copy>复制</button></div>
+  </details>
+ </section>
 
-    <footer>
-        <div class="inner">
-            <nav aria-label="链接">
-                <a href="https://github.com/satoshinji2992/autokeeper">GitHub</a>
-                <a href="https://github.com/satoshinji2992/autokeeper/blob/main/docs/playing.md">游玩指南</a>
-                <a href="#modules">模组库</a>
-                <a href="https://github.com/satoshinji2992/autokeeper/issues">反馈问题</a>
-                <a href="https://github.com/satoshinji2992/autokeeper/blob/main/docs/credits.md">致谢与许可</a>
-            </nav>
-            <p>感谢模组作者与素材创作者。使用许可见 <a href="https://github.com/satoshinji2992/autokeeper/blob/main/LICENSE">LICENSE</a>。</p>
-            <p>Call of Cthulhu 是 Chaosium Inc. 的注册商标，本项目与 Chaosium 无关。</p>
-        </div>
-    </footer>
-
-    <dialog id="prologue" aria-labelledby="prologue-title">
-        <div class="prologue-bar"><strong id="prologue-title">AutoKeeper · 序幕</strong><button type="button" data-prologue-close>关闭</button></div>
-        <div class="prologue-stage">
-            <picture aria-hidden="true"><source media="(max-aspect-ratio:21/20)" srcset="site/heritage-cover-tall.png"><img src="site/heritage-cover-wide.png" alt=""></picture>
-            <canvas class="prologue-screen" aria-hidden="true"></canvas>
-            <div class="prologue-status" aria-hidden="true"><b></b><span>TERM 01 / AUTOKEEPER</span><span class="prologue-signal">SIGNAL LOCKED</span></div>
-            <figure class="prologue-print"><img src="img/game.png" alt="图书馆调查的实机画面"><figcaption>《追书人》· 图书馆调查</figcaption></figure>
-        </div>
-        <div class="prologue-bar prologue-actions">
-            <button type="button" data-prologue-replay>重播</button>
-            <button type="button" data-prologue-file>翻开案卷</button>
-        </div>
-    </dialog>
-    <dialog id="viewer" aria-label="查看大图">
-        <header><span data-caption></span><span><a href="img/game.png" target="_blank" rel="noopener">原图</a>　<button type="button">关闭</button></span></header>
-        <img src="img/game.png" alt="">
-    </dialog>
+ <section id="install">
+  <div class="jacket chapter">
+   <div class="install-grid">
+    <div>
+     <img class="bubbles" src="site/icon.png" width="512" height="512" alt="">
+     <h2>开始游戏</h2>
+     <p>支持 Windows x64 与 Linux x86_64（含 WSL），暂不支持 macOS。</p>
+     <a class="line" href="https://github.com/satoshinji2992/autokeeper/blob/main/docs/playing.md" target="_blank" rel="noopener">游玩指南 <svg class="ico"><use href="#out"/></svg></a>
+    </div>
+    <div class="kit">
+     <div class="tabs" aria-label="选择安装环境"><button aria-pressed="true">Windows</button><button aria-pressed="false">Linux / WSL</button></div>
+     <div class="platform">
+      <p>在 PowerShell 中粘贴并运行安装命令。若缺少 Node.js，安装脚本会尝试通过 winget 安装。没有 winget 时请先安装 Node.js 22 或更高版本。</p>
+      <div class="command"><code>irm https://satoshinji2992.github.io/autokeeper/install.ps1 | iex</code><button data-copy><svg class="ico"><use href="#folio"/></svg>复制命令</button></div>
+     </div>
+     <div class="platform">
+      <p>请使用 glibc 2.28 或更高版本。安装 Node.js 22+ 与 npm 后，在终端执行以下命令。</p>
+      <div class="command"><code>curl -fsSL https://satoshinji2992.github.io/autokeeper/install.sh | bash</code><button data-copy><svg class="ico"><use href="#folio"/></svg>复制命令</button></div>
+     </div>
+     <ol><li>运行 <code>autokeeper</code>，按向导配置模型。</li><li>选择「新的调查」，选定模组与调查员。</li><li>用文字描述你的行动。随时按 <kbd>F1</kbd> 查阅玩法与按键。</li></ol>
+     <details><summary>模型接入与多人联机</summary><p>支持直接复用本机已登录的 Codex、Claude Code，也可接入 DeepSeek、OpenRouter、本地 Ollama 或任意 OpenAI 兼容接口。模型调用费用或订阅额度以所选服务为准。局内按 Ctrl+B 可查看估算。联机时仅需房主配置模型，其他玩家可通过浏览器或终端加入。</p></details>
+     <details><summary>手动安装与卸载</summary>
+      <p>若本机已安装 <code>uv</code>，可手动安装并完成初始化。</p>
+      <div class="command"><code>uv tool install --python 3.12 --default-index https://pypi.org/simple autokeeper
+autokeeper setup</code><button data-copy>复制</button></div>
+      <p>若官方 PyPI 连接超时，可将索引换为清华镜像 <code>https://pypi.tuna.tsinghua.edu.cn/simple</code>（新版本同步可能略有延迟）。</p>
+      <p>卸载请在原安装终端执行下方命令（本地存档、角色库与配置均会保留；若通过 <code>pipx</code> 安装则改用 <code>pipx uninstall autokeeper</code>）：</p>
+      <div class="command"><code>uv tool uninstall autokeeper</code><button data-copy>复制</button></div>
+     </details>
+     <div class="sr" id="copy-live" role="status"></div>
+    </div>
+   </div>
+  </div>
+ </section>
+</main>
+<footer>
+ <div class="jacket">
+  <a href="#top" class="return"><img class="wordmark" src="site/press/word.webp" alt="AutoKeeper"><svg class="ico"><use href="#go"/></svg></a>
+  <nav aria-label="其他链接">
+   <a href="https://github.com/satoshinji2992/autokeeper">GitHub</a><a href="https://github.com/satoshinji2992/autokeeper/issues">反馈问题</a>
+   <a href="https://github.com/satoshinji2992/autokeeper/blob/main/docs/credits.md">素材致谢</a><a href="site/press/notice.txt">字体与图像</a>
+   <a href="https://github.com/satoshinji2992/autokeeper/blob/main/LICENSE">许可</a>
+  </nav>
+  <p>Call of Cthulhu 是 Chaosium Inc. 的注册商标，本项目与 Chaosium 无关。</p>
+ </div>
+</footer>
+<dialog id="thread-reader" aria-labelledby="table-label">
+ <div class="bar"><strong id="table-label">线索板</strong><button data-dismiss aria-label="关闭线索板"><svg class="ico"><use href="#times"/></svg></button></div>
+ <div id="thread" data-board="img/board.png" data-map="img/map.png" data-plan="img/plan.png" data-paper="img/paper.png" data-game="img/game.png"></div>
+</dialog>
+<dialog id="viewer" aria-labelledby="plate-name">
+ <div class="bar">
+  <strong id="plate-name"></strong>
+  <div><button id="pixels">原始尺寸</button><a id="external" href="img/game.png" target="_blank" rel="noopener">打开原件 <svg class="ico"><use href="#out"/></svg></a>
+   <button id="back" aria-label="上一个"><svg class="ico"><use href="#go"/></svg></button>
+   <button id="forward" aria-label="下一个"><svg class="ico"><use href="#go"/></svg></button>
+   <button aria-label="关闭" data-dismiss><svg class="ico"><use href="#times"/></svg></button>
+  </div>
+ </div>
+ <div class="projection"><img id="full" alt=""><video id="cinema" preload="none" playsinline controls hidden></video></div>
+ <p id="media-message" role="status" hidden>当前浏览器无法播放这份素材，可通过上方的「打开原件」查看。</p>
+</dialog>
 </body>
 </html>
