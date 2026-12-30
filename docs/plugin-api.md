@@ -129,10 +129,10 @@ def handle(event, ctx, api):
 家规与别的百分骰体系要改的往往是核心判定本身，不只是结算之后追加效果。插件可以回答核心规则的判定：manifest 写 `rules: ["sanity_effect"]`（一个判定只能有一个启用的插件回答，两个同名是错误）。每次游戏要做这个判定时，宿主先算出核心规则的答案，再以 `{"hook":"rule","rule":"判定名","input":{...},"core":{...}}` 调用你的 `handle`：`input` 是判定的输入，`core` 是核心规则对这个输入的答案。返回里加 `rule`，写你要改的字段（没写的保持核心的值）；不写 `rule` 表示核心的答案照旧。同一次返回里的 `state` 照常保存。
 
 可回答的判定与字段（等级是整数：0 大失败、1 失败、2 常规、3 困难、4 极难、5 大成功）：
-- `roll_level`：入 value（算数的 d100）、target、label、who、skill；出 level。
+- `roll_level`：入 value（算数的 d100）、target、who、skill；出 level。
 - `check_terms`：入 target、difficulty（常规/困难/极难）、bonus（奖惩骰数）、who、skill；出 target、bonus、needed、thresholds。
 - `can_push`：入 skill、passed、pushed、level、who；出 can_push。
-- `luck_needed`：入同上加 value、target、difficulty、luck；出 need（转成功要花的点数，不能为 null）、affordable。
+- `luck_needed`：入同上加 value、target、threshold（掷骰时该难度的门槛）、difficulty、luck；出 need（转成功要花的点数，不能为 null）、affordable。
 - `sanity_terms` 在真正掷理智骰前调用一次。输入 `who`、`kind`、`success` 和 `failure`，返回 `bonus`（−2 到 2）及 `minimum`（按损失骰式下限结算）。直接扣除和查看已有骰点不触发。
 - `sanity_effect`：入 who、loss、kind（模组、守秘人或插件在写这次理智损失时说的“是哪一类事”，如 暴力、无助、非自然，没写是 `""`）、passed（理智检定过了没有：true/false，没有检定的损失是 null）、success_loss、failure_loss（检定过了、没过各损失的骰式）、san、san_start_of_day、san_lost_today、underlying、int_passed、level（理智检定的等级，没有检定时没有这个键）；出 after、permanent、indefinite、int_check、temporary、relapse、duration_dice。需要先掷智力时 `int_check` 为真，带着结果会再问一次。理智检定的 `roll` 事件另带 `sanity_kind`（同上）。
 - `wound_assess`、`wound_apply`：入出为伤害与身体的字典；入里的 `weapon` 是打出这一下的武器 `{"name","damage"（伤害骰式）,"impale"（是否贯穿）,"firearm","facts"}`，`facts` 是模组里这一条攻击写的 `facts`（`{键: 数字/文字/真假}`）原样给你；不知道武器的伤害（守秘人裁定、插件自己的伤害）是 `{}`。`derive_sheet`：入 sheet、characteristics、age、skills、lore（本体系禁忌知识的当前数值）、who；出 hp_max、mp_max、san、san_max、damage_bonus、build、move。`ending_gains` 输出 `improve` 技能名列表。默认 `serves.advancement="checks"` 对符合条件的成功打勾，结团掷成长检定，通过后再掷 1D10。`"awards"` 由体系包自行记录成长，须提供 `ending_gains` 和 `improvement`。结团直接结算，`roll` 和 `gain_roll` 均为空，规则包可按需返回 `dice`。`improvement` 读 who、skill、before、roll、gain_roll，返回 improves、gain。
