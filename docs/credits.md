@@ -6,7 +6,7 @@ AutoKeeper 程序不开源。本仓库公开玩法文档、项目网页、模组
 
 城际地图的地形晕渲采用 Natural Earth II，河流和海岸线采用 Natural Earth 1:10m 矢量数据，均按公有领域条款提供。[Natural Earth 数据与许可](https://www.naturalearthdata.com/about/terms-of-use/)
 
-网页标题字体为 TakWolf 的 Fusion Pixel，按 SIL Open Font License 1.1 提供，见[字体许可](site/fonts/OFL.txt)。
+网页字体为 Noto Serif CJK SC 子集，按 SIL Open Font License 1.1 提供，许可与署名见[网页素材说明](site/press/notice.txt)。
 
 ## 模组库封面
 

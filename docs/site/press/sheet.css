@@ -3,7 +3,11 @@
 @media(min-width:961px) and (max-width:1140px){
  .mast .jacket{gap:16px}.mast nav{gap:2vw}.aboard{gap:16px}.mast .mark{gap:7px}
 }
-.cover{min-height:clamp(640px,min(55vw,100svh - var(--header)),1050px);transition:background-color .55s,color .55s}
+.cover{min-height:clamp(640px,min(55vw,100svh - var(--header)),1050px)}
+.cover::after{content:'';position:absolute;inset:0;background:var(--lacquer);opacity:0;pointer-events:none;z-index:0;transition:opacity .45s ease;will-change:opacity}
+.cover.offscreen::after{will-change:auto}
+.cover.console::after{opacity:1}
+.canopy{z-index:1}
 .lead{padding-block:clamp(48px,4.1vw,90px) clamp(105px,7.9vw,158px)}
 .cover-copy{width:46.3%}
 .cover h1{margin-left:-.5%;width:96%}
@@ -22,11 +26,19 @@
 #switch-print{position:absolute;z-index:3;right:max(var(--side),calc((100% - 1650px)/2));top:clamp(17px,1.65vw,33px);display:flex;align-items:baseline;gap:.62em;letter-spacing:.12em;padding:.25em .1em;font-size:clamp(12px,.92vw,17px)}
 #switch-print b{font:700 1.26em var(--num);letter-spacing:-.08em;color:var(--red)}
 #switch-print:hover{color:var(--red)}
-#ascii{width:100%;height:100%;position:absolute;inset:0;clip-path:inset(0 0 0 100%);transition:clip-path .68s cubic-bezier(.6,0,.2,1)}
-.cover .layer{clip-path:inset(0 0 0 0);transition:clip-path .68s cubic-bezier(.6,0,.2,1)}
-.cover.console{background:var(--lacquer);color:#fdf1cf;--red:var(--amber);--ink:#ffdf87}
-.console .layer{clip-path:inset(0 100% 0 0)}
-.console #ascii{clip-path:inset(0)}
+.curtain{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.curtain-inner,.curtain>img.relief,.curtain>canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.curtain>img.relief{object-fit:fill}
+.cover .curtain,.cover .curtain-inner,.cover .curtain>img.relief,.cover .curtain>canvas{transition:transform .68s cubic-bezier(.6,0,.2,1);will-change:transform}
+.cover.offscreen .curtain,.cover.offscreen .curtain-inner,.cover.offscreen .curtain>img.relief,.cover.offscreen .curtain>canvas{will-change:auto}
+.art-curtain,.art-curtain>.curtain-inner,.art-curtain>img.relief{transform:translate3d(0,0,0)}
+.ascii-curtain{visibility:hidden;transform:translate3d(100%,0,0)}
+.ascii-curtain>canvas{transform:translate3d(-100%,0,0)}
+.cover.console-ready .ascii-curtain{visibility:visible}
+.cover.console{color:#fdf1cf;--red:var(--amber);--ink:#ffdf87}
+.cover.console .art-curtain{transform:translate3d(-100%,0,0)}
+.cover.console .art-curtain>.curtain-inner,.cover.console .art-curtain>img.relief{transform:translate3d(100%,0,0)}
+.cover.console .ascii-curtain,.cover.console .ascii-curtain>canvas{transform:translate3d(0,0,0)}
 .console .cover-copy p.definition{color:#d5c9b8}
 .console .imprint span{border-color:#e7cc9666}
 .console .imprint:hover span{color:var(--lacquer)}
@@ -179,19 +191,19 @@
  .handles{gap:1.1em}
  .machine .frame-caption{font-size:11px}
 }
-@media(prefers-reduced-motion:reduce){.cover,.cover .layer,#ascii{transition:none}.copy .input-quote blockquote::after{animation:none}}
+@media(prefers-reduced-motion:reduce){.cover::after,.cover .curtain,.cover .curtain-inner,.cover .curtain>img.relief,.cover .curtain>canvas{transition:none}.copy .input-quote blockquote::after{animation:none}}
 /* Optical spacing and tablet line lengths. */
 .cover-copy p.definition{letter-spacing:0}
 .cover-copy .tagline+.definition,.copy>p:first-of-type{ text-wrap:balance }
 .scene .spread .copy p,.living p{ text-wrap:pretty }
 #rules .interval p{max-width:32em}
-body:has(.console) .mast{--paper:#120f0d;--red:var(--amber);--key:var(--amber);background:var(--paper);color:#fdf1cf}
-body:has(.console) .mast .jacket{border-color:#ffe8b12d}
-body:has(.console) .mark .wordmark{filter:brightness(0) invert(.9) sepia(.5)}
-body:has(.console) .install-top{background:#f5c166;color:#18120c}
-body:has(.console) .install-top:hover{background:#ffe8b0}
-body:has(.console) #menu span{background-color:var(--amber)}
-.mast,.mast .install-top{transition:background-color .5s,color .5s}
+body.console .mast{--paper:#120f0d;--red:var(--amber);--key:var(--amber);background-color:var(--paper);background-image:none;color:#fdf1cf}
+body.console .mast .jacket{border-color:#ffe8b12d}
+body.console .mark .wordmark{filter:brightness(0) invert(.9) sepia(.5)}
+body.console .install-top{background:#f5c166;color:#18120c}
+body.console .install-top:hover{background:#ffe8b0}
+body.console #menu span{background-color:var(--amber)}
+.mast .install-top{transition:background-color .22s,color .22s}
 @media(min-width:1101px){
  .cover-copy p.definition{font-size:clamp(15px,1.095vw,20.5px);width:84%}
 }
@@ -234,7 +246,7 @@ body:has(.console) #menu span{background-color:var(--amber)}
 .included h2{flex:none}
 .included p{max-width:43em;color:var(--dim)}
 .featured{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3.8vw;margin-bottom:clamp(42px,5vw,86px)}
-.featured article{display:flex;flex-direction:column;--dye:#80243b;--wash:#eaded8}
+.featured article{display:flex;flex-direction:column;--dye:#80243b;--wash:#eaded8;contain:layout style}
 .featured article:nth-child(2){--dye:#574861;--wash:#e2dfe5}
 .featured article:nth-child(3){--dye:#135249;--wash:#d9e3dc}
 .featured article:nth-child(4){--dye:#16514f;--wash:#dce4df}
@@ -275,10 +287,6 @@ body:has(.console) #menu span{background-color:var(--amber)}
 @media(min-width:761px) and (max-width:1100px){.cover{min-height:595px}}
 /* A single, full-bleed title plate across the top of the spread. */
 .canopy{position:absolute;inset:0 0 auto;pointer-events:none;height:36.81vw;overflow:hidden}
-.canopy svg,.canopy canvas{display:block;width:100%;height:100%;position:absolute;inset:0;transition:clip-path .68s cubic-bezier(.6,0,.2,1)}
-.canopy svg,.console #ascii-sky{clip-path:inset(0)}
-.canopy canvas{clip-path:inset(0 0 0 100%)}
-.console .canopy svg{clip-path:inset(0 100% 0 0)}
 @media(min-width:761px){
  .cover{min-height:0}
  .lead{padding-top:21vw;padding-bottom:max(6.8vw,83px);align-items:flex-start}
@@ -293,8 +301,8 @@ body:has(.console) #menu span{background-color:var(--amber)}
 }
 @media(max-width:760px){
  .canopy{height:65vw}
- .canopy svg,.canopy canvas{width:176.6%;left:-39%}
+ .canopy .curtain{width:176.6%;left:-39%;right:auto}
  .lead{padding-top:49vw}
  .colophon #switch-print{top:calc(49vw - 11px)}
 }
-@media(prefers-reduced-motion:reduce){.canopy svg,.canopy canvas{transition:none}}
+@media(prefers-reduced-motion:reduce){.canopy .curtain,.canopy .curtain>img,.canopy .curtain>canvas{transition:none}}

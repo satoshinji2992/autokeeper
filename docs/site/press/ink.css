@@ -28,8 +28,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .skip:focus{position:absolute;z-index:100;inset:5px auto auto 10px;padding:8px 18px;color:white;background:var(--red)}
 .jacket{width:min(calc(100% - var(--side) * 2),1650px);margin:0 auto}
 body,.chapter,.mast,.cover{position:relative}
-.mast,.cover{isolation:isolate;background-color:var(--paper)}
-.mast::before,.cover::before,.editions::before{content:'';position:absolute;inset:0;background:url("fiber.webp") repeat 50% 0/520px auto;mix-blend-mode:multiply;opacity:.19;pointer-events:none;z-index:-1}
+.mast,.cover{background:var(--paper) url("fiber-paper.webp") repeat 50% 0/520px auto}
 .mast{z-index:5}
 .mast .jacket,.mast a,.mast nav,.aboard{display:flex;align-items:center}
 .mast .jacket{height:var(--header);justify-content:space-between;gap:24px;border-bottom:1px solid var(--faint);font-size:clamp(14px,1.04vw,17px)}
@@ -70,12 +69,12 @@ body,.chapter,.mast,.cover{position:relative}
 .imprint span{display:grid;place-items:center;color:var(--ink);width:36px;height:36px;border:1px solid #17161959;border-radius:50%;transition:color .3s,background .3s}
 .imprint svg{transform:rotate(90deg);width:17px;height:17px}
 .imprint:hover span{background:var(--ink);color:var(--paper)}
-.cover-art{position:absolute;bottom:-1px;right:-1px;opacity:.999;isolation:isolate;aspect-ratio:1.2;width:min(61.6%,1330px);pointer-events:none;overflow:visible;--x:0px;--y:0px;--pan:0px;--lift:0px}
-.layer{display:block;width:100%;height:auto;position:absolute;inset:0;transform-origin:center bottom}
-.hills{transform:translate3d(calc(var(--x) * .23),calc(var(--y) * .28 + var(--pan)),0)}
-.train{transform:translate3d(calc(var(--x) * .68),0,0)}
-.traveler{transform:translate3d(calc(var(--x) * 1.18),0,0)}
-.flight{transform:translate3d(calc(var(--x) * 1.55),calc(var(--y) + var(--lift)),0);animation:drift 9s ease-in-out infinite}
+.cover-art{position:absolute;bottom:-1px;right:-1px;aspect-ratio:1.2;width:min(61.6%,1330px);pointer-events:none;overflow:visible}
+.layer{display:block;width:100%;height:auto;position:absolute;inset:0;transform-origin:center bottom;will-change:transform}
+.hills,.train,.traveler{transform:translate3d(0,0,0)}
+.flight{transform:translate3d(0,0,0);animation:drift 9s ease-in-out infinite}
+.cover.offscreen .layer{will-change:auto}
+.cover.offscreen .flight{animation-play-state:paused}
 @keyframes drift{0%,100%{translate:0 0;rotate:0deg}50%{translate:1% -1.2%;rotate:-.55deg}}
 h2,h3{font-family:var(--book);font-weight:700;line-height:1.35;letter-spacing:-.035em;text-wrap:balance}
 h2{font-size:clamp(38px,4.03vw,84px)}
@@ -166,7 +165,7 @@ h3{font-size:clamp(28px,2.55vw,55px)}
 .index-pictures a{display:flex;gap:.6em;flex-direction:column;font-size:.9em}
 .index-pictures a:hover{color:var(--key)}
 .index-pictures img{width:100%;aspect-ratio:1.72;object-fit:contain;background:#0c0b09}
-.editions{isolation:isolate;position:relative;overflow:hidden;background:#f1eee8}
+.editions{position:relative;overflow:hidden;background:#f1eee8 url("fiber-editions.webp") repeat 50% 0/520px auto}
 .editions .chapter{padding-bottom:clamp(68px,7.1vw,134px)}
 .stations{display:grid;grid-template-columns:29% 67%;align-items:center;gap:4%}
 .atlas{position:relative;overflow:hidden;margin-right:calc(-1 * var(--side))}

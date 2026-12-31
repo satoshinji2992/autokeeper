@@ -6,14 +6,13 @@
 <meta name="theme-color" content="#f6f3ec">
 <title>AutoKeeper · 由 AI 担任 KP 的 CoC 跑团游戏</title>
 <meta name="description" content="探索未知的世界，书写属于你的 CoC 跑团故事。AutoKeeper 是一款由 AI 担任 KP 的 CoC 跑团游戏，基于《Call of Cthulhu》第七版规则，支持单人游玩与多人联机。">
-<link rel="icon" type="image/png" href="site/icon.png">
+<link rel="icon" type="image/png" href="site/press/favicon.png">
 <link rel="stylesheet" href="site/press/ink.css">
 <link rel="stylesheet" href="site/press/thread.css">
 <link rel="stylesheet" href="site/press/sheet.css">
 <script defer src="site/press/paper.js"></script>
 <script defer src="site/press/edition.js"></script>
 <script defer src="site/press/thread.js"></script>
-<script defer src="site/press/matrix.js"></script>
 <script defer src="site/press/experience.js"></script>
 </head>
 <body>
@@ -31,7 +30,7 @@
 <a class="skip" href="#main">跳到正文</a>
 <header id="top" class="mast">
  <div class="jacket">
-  <a class="mark" href="#top" aria-label="AutoKeeper 首页"><img class="bubbles" src="site/icon.png" width="512" height="512" alt=""><img class="wordmark" src="site/press/word.webp" alt="AutoKeeper"></a>
+  <a class="mark" href="#top" aria-label="AutoKeeper 首页"><img class="bubbles" src="site/press/icon-s.webp" width="160" height="160" decoding="async" alt=""><img class="wordmark" src="site/press/word-s.webp" width="520" height="103" decoding="async" alt="AutoKeeper"></a>
   <nav id="contents" aria-label="主导航">
    <a href="#play">游戏特色</a><a href="#gallery">实机演示</a><a href="#party">多人联机</a><a href="#modules">模组库</a>
    <a href="https://github.com/satoshinji2992/autokeeper/blob/main/docs/playing.md" target="_blank" rel="noopener">游玩指南<svg class="ico"><use href="#out"/></svg></a>
@@ -46,45 +45,17 @@
 <main id="main">
  <section class="cover" aria-labelledby="name">
   <div class="canopy" role="img" aria-label="游戏主界面的克苏鲁横跨天幕，触须从山城上方垂下。">
-   <svg class="relief" viewBox="0 0 1440 530" preserveAspectRatio="none" aria-hidden="true">
-    <defs>
-     <path id="coast" d="M-10 -10H1450V290Q1365 276 1317 262L1295 268 1239 242 1221 252 1212 244 1170 262 1118 283 1107 278 1032 302 948 284 910 276 856 305 758 348 708 336 634 298 556 261 440 224 374 229 322 201 290 213 258 200 198 212 169 226 123 224 96 239 71 230 -10 274Z"/>
-     <path id="drift" d="M-10 260L66 211 113 227 165 220 242 194 294 200 344 183 426 232 490 228 577 236 684 279 747 324 826 270 888 249 967 263 1032 278 1080 273 1172 240 1200 213 1229 224 1250 209 1344 236 1404 239 1450 264V339L1360 312 1283 320 1224 270 1154 303 1064 336 977 315 851 356 733 393 613 301 522 292 442 255 370 253 288 217 250 258 189 253 124 285 79 264 -10 340Z"/>
-     <clipPath id="sky-edge"><use href="#coast"/></clipPath>
-     <clipPath id="screen-edge"><use href="#drift"/></clipPath>
-     <pattern id="ink-screen" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="2" fill="white"/></pattern>
-     <mask id="screen-dots"><rect width="1440" height="530" fill="url(#ink-screen)"/></mask>
-     <filter id="patina" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
-      <feColorMatrix type="saturate" values="0"/>
-      <feComponentTransfer>
-       <feFuncR type="table" tableValues=".03 .051 .15 .58 .85 .97"/>
-       <feFuncG type="table" tableValues=".082 .19 .36 .59 .80 .94"/>
-       <feFuncB type="table" tableValues=".10 .19 .318 .49 .64 .84"/>
-      </feComponentTransfer>
-     </filter>
-     <pattern id="burin" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(-26)">
-      <path d="M0 .5H4" stroke="#f4ebcd" stroke-width=".85"/>
-     </pattern>
-     <g id="mount" transform="translate(-23 -594) scale(4)">
-      <image href="site/press/keeper.jpg" width="404" height="550" style="image-rendering:pixelated" filter="url(#patina)"/>
-     </g>
-     <g id="intaglio"><use href="#mount"/><rect width="1440" height="530" fill="url(#burin)" opacity=".45"/></g>
-     <path id="scarlet" d="M-5 272C170 107 256 304 436 230S635 337 749 345S921 268 1006 264S1264 175 1445 310"/>
-    </defs>
-    <g clip-path="url(#screen-edge)" mask="url(#screen-dots)"><use href="#mount"/></g>
-    <g clip-path="url(#sky-edge)"><use href="#intaglio"/></g>
-    <g fill="none">
-     <use href="#scarlet" stroke="#9b1435" stroke-width="3.6"/>
-     <use href="#scarlet" stroke="#9b1435" transform="translate(0 8)" stroke-width="1"/>
-     <use href="#scarlet" stroke="#f4eee2" transform="translate(0 -3)" stroke-width="1.4"/>
-    </g>
-   </svg>
-   <canvas id="ascii-sky" width="2880" height="1060" aria-hidden="true"></canvas>
+   <div class="curtain art-curtain">
+    <img class="relief" src="site/press/relief-s.webp" srcset="site/press/relief-s.webp 1440w, site/press/relief.webp 2160w" sizes="(max-width:760px) 177vw, 100vw" width="1440" height="530" fetchpriority="high" decoding="async" alt="">
+   </div>
+   <div class="curtain ascii-curtain">
+    <canvas id="ascii-sky" width="0" height="0" aria-hidden="true"></canvas>
+   </div>
   </div>
   <div class="lead jacket">
    <div class="cover-copy">
     <div class="edition-line"><i></i>Call of Cthulhu <span>/</span> 7th Edition</div>
-    <h1 id="name"><img class="wordmark" src="site/press/word.webp" alt="AutoKeeper" width="2634" height="524"></h1>
+    <h1 id="name"><img class="wordmark" src="site/press/word.webp" alt="AutoKeeper" width="2634" height="524" fetchpriority="high" decoding="async"></h1>
     <p class="tagline">探索未知的世界，书写属于你的 CoC 跑团故事。</p>
     <p class="definition">AutoKeeper 是一款由 AI 担任 KP（守秘人）的 CoC 跑团游戏，基于《Call of Cthulhu》第七版规则，支持单人游玩与多人联机。</p>
     <p class="definition">创建你的调查员，选择感兴趣的模组，与形形色色的 NPC 交谈，搜寻隐藏的线索，在理智与疯狂的边缘揭开未知的真相。</p>
@@ -99,11 +70,17 @@
    </div>
   </div>
   <div class="cover-art" role="img" aria-label="飞蛾掠过红日和山脊。调查员站在石桥边，等候一列驶来的蒸汽火车。">
-    <img class="layer hills" src="site/press/horizon.webp" fetchpriority="high" alt="">
-    <img class="layer train" src="site/press/express.webp" fetchpriority="high" alt="">
-    <img class="layer traveler" src="site/press/witness.webp" alt="">
-    <img class="layer flight" src="site/press/moths.webp" alt="">
-    <canvas id="ascii" width="2160" height="1800" aria-hidden="true"></canvas>
+   <div class="curtain art-curtain">
+    <div class="curtain-inner">
+     <img class="layer hills" src="site/press/horizon-s.webp" srcset="site/press/horizon-s.webp 936w, site/press/horizon.webp 2160w" sizes="(max-width:760px) 104vw, min(58vw, 1350px)" width="2160" height="1800" fetchpriority="high" decoding="async" alt="">
+     <img class="layer train" src="site/press/express-s.webp" srcset="site/press/express-s.webp 936w, site/press/express.webp 2160w" sizes="(max-width:760px) 104vw, min(58vw, 1350px)" width="2160" height="1800" fetchpriority="high" decoding="async" alt="">
+     <img class="layer traveler" src="site/press/witness-s.webp" srcset="site/press/witness-s.webp 936w, site/press/witness.webp 2160w" sizes="(max-width:760px) 104vw, min(58vw, 1350px)" width="2160" height="1800" decoding="async" alt="">
+     <img class="layer flight" src="site/press/moths-s.webp" srcset="site/press/moths-s.webp 936w, site/press/moths.webp 2160w" sizes="(max-width:760px) 104vw, min(58vw, 1350px)" width="2160" height="1800" decoding="async" alt="">
+    </div>
+   </div>
+   <div class="curtain ascii-curtain">
+    <canvas id="ascii" width="0" height="0" aria-hidden="true"></canvas>
+   </div>
   </div>
  </section>
 
@@ -168,7 +145,7 @@
    </div>
    <div class="catalog-stage">
     <a class="negative" href="site/press/create.webp" data-plate="《追书人》自由车卡 · 实机">
-     <img loading="lazy" src="site/press/create.webp" width="1920" height="1080" alt="《追书人》塔菲在回答人物背景问题"><i class="expand"><svg class="ico"><use href="#open"/></svg></i>
+     <img loading="lazy" decoding="async" src="site/press/create.webp" width="1920" height="1080" alt="《追书人》塔菲在回答人物背景问题"><i class="expand"><svg class="ico"><use href="#open"/></svg></i>
     </a>
     <div class="frame-caption"><span class="seat" aria-live="polite">《追书人》自由车卡　/　实机</span><span>01　/　06</span></div>
     <p class="note">通过互动式背景问答塑造独一无二的角色，或亲手分配属性与技能。你的专业知识、社会关系和过往经历，都可能成为解开谜团的关键。</p>
@@ -212,7 +189,7 @@
     </div>
     <div class="frame-set" id="split">
      <a class="negative" href="site/press/floor.webp" data-plate="詹姆斯家二楼 · 影片演绎">
-       <img width="1920" height="1080" loading="lazy" src="site/press/floor.webp" alt="卧室和楼梯平台的剖面，门内外是两位调查员的剪影">
+       <img width="1920" height="1080" loading="lazy" decoding="async" src="site/press/floor.webp" alt="卧室和楼梯平台的剖面，门内外是两位调查员的剪影">
        <i class="expand"><svg class="ico"><use href="#open"/></svg></i>
      </a>
      <div class="frame-caption"><span class="seat" aria-live="polite">二楼剖面　/　影片演绎</span><span id="split-index">01　/　07</span></div>
@@ -257,7 +234,7 @@
 
  <section id="rules" class="night">
   <div class="interval" id="oculus">
-   <img src="site/press/sky.webp" alt="倒悬于夜空之上的城市轮廓，一轮黑月缓缓睁开了眼" width="1920" height="1080" loading="lazy">
+   <img src="site/press/sky.webp" alt="倒悬于夜空之上的城市轮廓，一轮黑月缓缓睁开了眼" width="1920" height="1080" loading="lazy" decoding="async">
    <div class="jacket">
     <small>Ⅴ　　认知冲击</small>
     <div class="display-type" aria-hidden="true">Sanity</div>
@@ -274,7 +251,7 @@
      <p>同处一室，艾格尼丝听见耳畔有人低语“别喝第二杯”。坐在一旁的托马斯只看见多琳端着水壶，招呼大家把杯子挪近些。</p>
     </div>
     <div class="frame-set" id="rift">
-     <a class="negative" href="img/perception-affected.png" data-plate="艾格尼丝的所见 · 实机"><img src="img/perception-affected.png" alt="艾格尼丝的所见" loading="lazy"><i class="expand"><svg class="ico"><use href="#open"/></svg></i></a>
+     <a class="negative" href="img/perception-affected.png" data-plate="艾格尼丝的所见 · 实机"><img src="img/perception-affected.png" width="1318" height="781" alt="艾格尼丝的所见" loading="lazy" decoding="async"><i class="expand"><svg class="ico"><use href="#open"/></svg></i></a>
      <div class="frame-caption"><span class="seat" aria-live="polite">艾格尼丝　/　实机</span><span id="rift-index">01　/　04</span></div>
      <div class="tabs" aria-label="同一个房间"><button aria-pressed="true">艾格尼丝</button><button aria-pressed="false">托马斯</button><button aria-pressed="false">记忆断层</button><button aria-pressed="false">心态裂痕</button></div>
      <p class="note">艾格尼丝听见柜门后传来的低语，还看见了一个湿漉漉的人影。</p>
@@ -291,7 +268,7 @@
      <button data-print="site/press/ascii.webp" aria-pressed="false">ASCII</button>
     </div>
    </div>
-   <a class="negative" href="site/press/blocks.webp" data-plate="块字符 · 雪中房屋"><img loading="lazy" width="1257" height="414" src="site/press/blocks.webp" alt="块字符 · 雪中房屋"><i class="expand"><svg class="ico"><use href="#open"/></svg></i></a>
+   <a class="negative" href="site/press/blocks.webp" data-plate="块字符 · 雪中房屋"><img loading="lazy" decoding="async" width="1257" height="414" src="site/press/blocks.webp" alt="块字符 · 雪中房屋"><i class="expand"><svg class="ico"><use href="#open"/></svg></i></a>
   </div>
    <div class="score" id="music">
     <div><h3>动态配乐</h3><p>翻阅旧报纸时的悬疑，直面未知时的恐惧，夺路狂奔时的紧迫。试听三段随游戏情境变化的配乐。</p></div>
@@ -331,7 +308,7 @@
     </div>
     <div class="atlas">
      <a href="site/press/ashfall.webp" data-plate="埃森 · 影片演绎">
-      <img src="site/press/ashfall.webp" loading="lazy" alt="黑伞围拢的埃森墓园里，火从棺中升起" width="1920" height="1080">
+      <img src="site/press/ashfall.webp" loading="lazy" decoding="async" alt="黑伞围拢的埃森墓园里，火从棺中升起" width="1920" height="1080">
      </a>
      <div class="pages" role="group" aria-label="点开纸页，查看原尺寸实机"></div>
     </div>
@@ -348,7 +325,7 @@
   <div class="featured">
    <article>
     <a class="print" href="site/press/order.webp" data-plate="《追书人》阿诺兹堡火车站 · 实机" aria-label="查看《追书人》车站实机">
-     <img src="site/module-covers/zhuishuren.jpg" alt="阿诺兹堡火车站" loading="lazy">
+     <img src="site/module-covers/zhuishuren.jpg" alt="阿诺兹堡火车站" loading="lazy" decoding="async">
     </a>
     <div class="binding"><span>内置 · CoC 7th</span><span>1–2 人 · 约 2–4 小时</span></div>
     <h3>追书人</h3>
@@ -366,7 +343,7 @@
    </article>
    <article>
     <a class="print" href="img/map.png" data-plate="《冬雪之下》小镇地图 · 实机" aria-label="查看《冬雪之下》小镇地图">
-     <img src="site/module-covers/dongxuezhixia.jpg" alt="埃斯内尔镇的壁炉与座椅" loading="lazy">
+     <img src="site/module-covers/dongxuezhixia.jpg" alt="埃斯内尔镇的壁炉与座椅" loading="lazy" decoding="async">
     </a>
     <div class="binding"><span>内置 · CoC 7th</span><span>1–3 人 · 约 4–6 小时</span></div>
     <h3>冬雪之下</h3>
@@ -384,7 +361,7 @@
    </article>
    <article>
     <a class="print" href="site/press/voice.webp" data-plate="《有些人油盐不进》认知冲击 · 实机，含剧透" aria-label="查看《有些人油盐不进》认知冲击实机，含剧透">
-     <img src="site/module-covers/fallout3-youxierenyouyanbujin.jpg" alt="斯托威尔镇上同窗聚会的客厅" loading="lazy">
+     <img src="site/module-covers/fallout3-youxierenyouyanbujin.jpg" alt="斯托威尔镇上同窗聚会的客厅" loading="lazy" decoding="async">
      <span class="spoiler" aria-hidden="true">实机含剧透</span>
     </a>
     <div class="binding"><span>内置 · CoC 7th</span><span>2–6 人 · 约 4–8 小时</span></div>
@@ -416,7 +393,7 @@
    <div class="spines" hidden aria-label="选择一个模组"></div>
    <ul id="module-list">
     <li class="module-card" data-search="bayu 鲅鱼？鲅鱼！ 谁还不是个钓鱼佬了！ 现代（2025 年春） 2-5 人 · 3-5 小时（线上文字团） 中国山东烟台芝罘湾渔人码头，以及黄海近海与远海的礁石滩 春天的鲅鱼汛期，你们恰好来烟台旅游，一时兴起合伙租了一艘渔船出海钓鱼。凌晨四点半，大家在芝罘湾渔人码头集合，目标只有一个：鲅鱼！">
-<img class="module-card-cover" src="site/module-covers/bayu.webp?v=d775c130c2d2" alt="" loading="lazy" decoding="async">
+<img class="module-card-cover" src="site/module-covers/bayu.webp?v=3f78e8c7376c" alt="" loading="lazy" decoding="async">
 <div class="module-card-info">
 <p class="module-card-era">现代（2025 年春）</p>
 <h3>鲅鱼？鲅鱼！</h3>
@@ -426,7 +403,7 @@
 </div>
 </li>
 <li class="module-card" data-search="shiling 失灵 Glitches · 一场关于黄衣之王的单人调查 2008 年（现代） 1 人 · 约 3–5 次团（原作未写时长，按篇幅估计） 美国加利福尼亚州奥克兰 2008 年 2 月 15 日午夜，绿色三角洲的联络人敲开你家的门，交给你一份名为“停机行动”的任务：你的老队友亚当森·考克斯精神崩溃，请求组织“处理”他，并指名由你来完成。">
-<img class="module-card-cover" src="site/module-covers/shiling.webp?v=f6e1b5cca3bb" alt="" loading="lazy" decoding="async">
+<img class="module-card-cover" src="site/module-covers/shiling.webp?v=4e09395efa07" alt="" loading="lazy" decoding="async">
 <div class="module-card-info">
 <p class="module-card-era">2008 年（现代）</p>
 <h3>失灵</h3>
@@ -436,7 +413,7 @@
 </div>
 </li>
 <li class="module-card" data-search="shiluodeduichen 失落的对称 Lost Symmetry 1920 年代 1-4 人 · 约 3-4 小时 美国马萨诸塞州波士顿的一所大学（原文为波士顿大学，守秘人可换成任何合适的大学），以及佛蒙特州勒德洛镇边缘的一栋小房子 明天就要考试了。你们的同学、数学系最有前途的学生之一詹姆斯·布莱恩特，在考前最后一堂课上没有出现。 詹姆斯痴迷数学，不善交际，却是可靠、忠实、值得信赖的朋友。他很少谈自己，唯一提起过的“家人”是住在佛蒙特州的科拉阿姨。">
-<img class="module-card-cover" src="site/module-covers/shiluodeduichen.webp?v=6f7de331b432" alt="" loading="lazy" decoding="async">
+<img class="module-card-cover" src="site/module-covers/shiluodeduichen.webp?v=d6613028e22d" alt="" loading="lazy" decoding="async">
 <div class="module-card-info">
 <p class="module-card-era">1920 年代</p>
 <h3>失落的对称</h3>
@@ -446,7 +423,7 @@
 </div>
 </li>
 <li class="module-card" data-search="tillwevanish 直到我们灰飞烟灭 Till We Vanish 1939 年 2 月（纳粹德国） 1-4 人（原作建议单人） · 约 1-2 次跑团 德国鲁尔区埃森市，赫施伯格钢铁厂所在地 1939 年 2 月 11 日，阴雨。你是帝国保安处负责国内安全的人员，从柏林被派到埃森。德国军方的武器供应商赫施伯格钢铁厂的董事长阿克塞尔·冯·赫施伯格刚刚去世，按遗嘱由大儿子沃德蒙特继承家业。">
-<img class="module-card-cover" src="site/module-covers/tillwevanish.webp?v=ff5d4e916c80" alt="" loading="lazy" decoding="async">
+<img class="module-card-cover" src="site/module-covers/tillwevanish.webp?v=84b534a7eea8" alt="" loading="lazy" decoding="async">
 <div class="module-card-info">
 <p class="module-card-era">1939 年 2 月（纳粹德国）</p>
 <h3>直到我们灰飞烟灭</h3>
@@ -456,7 +433,7 @@
 </div>
 </li>
 <li class="module-card" data-search="xianghuoduxing 向火独行 《克苏鲁的呼唤》介绍性单人冒险 1927 年（秋） 1 人 · 约 2 小时 美国新罕布什尔州北部，北面白山山脉、南面温尼伯索基湖之间的山顶小村烬头村（Emberhead） 你要去阿卡姆开始新的工作和新的生活。家乡车站没有亲友来送你，你独自登上拉赫曼与科斯特洛车行的长途车，这只是漫长换乘的第一站。">
-<img class="module-card-cover" src="site/module-covers/xianghuoduxing.webp?v=5a562178b6f4" alt="" loading="lazy" decoding="async">
+<img class="module-card-cover" src="site/module-covers/xianghuoduxing.webp?v=fd2a68c5a45d" alt="" loading="lazy" decoding="async">
 <div class="module-card-info">
 <p class="module-card-era">1927 年（秋）</p>
 <h3>向火独行</h3>
@@ -466,7 +443,7 @@
 </div>
 </li>
 <li class="module-card" data-search="yuyuyu 鱼！鱼！鱼！ 石头屿的夏天，十岁的我们去找阿宁 2009 年夏（原作融合 00 年代与 10 年代的时代风貌） 2-4 人（原文未写人数） · 约 4-6 小时（原文未写，按各地点时长估算） 中国闽南沿海小城石头屿（原型为福建厦门），老城区、夜市与正在清淤的避风坞石坡尾 2009 年 8 月 7 日，一个闷热的夏天。你们约好在废弃的海洋乐园交换小浣熊卡片、互抄暑假作业，可一向准时的阮施宁一直没来。下午一点，你们决定自己去找她。">
-<img class="module-card-cover" src="site/module-covers/yuyuyu.webp?v=4acd1c2cedc1" alt="" loading="lazy" decoding="async">
+<img class="module-card-cover" src="site/module-covers/yuyuyu.webp?v=b285ab3a354a" alt="" loading="lazy" decoding="async">
 <div class="module-card-info">
 <p class="module-card-era">2009 年夏（原作融合 00 年代与 10 年代的时代风貌）</p>
 <h3>鱼！鱼！鱼！</h3>
@@ -494,7 +471,7 @@
   <div class="jacket chapter">
    <div class="install-grid">
     <div>
-     <img class="bubbles" src="site/icon.png" width="512" height="512" alt="">
+     <img class="bubbles" src="site/press/icon-s.webp" width="160" height="160" loading="lazy" decoding="async" alt="">
      <h2>开始游戏</h2>
      <p>支持 Windows x64 与 Linux x86_64（含 WSL），暂不支持 macOS。</p>
      <a class="line" href="https://github.com/satoshinji2992/autokeeper/blob/main/docs/playing.md" target="_blank" rel="noopener">游玩指南 <svg class="ico"><use href="#out"/></svg></a>
@@ -527,7 +504,7 @@ autokeeper setup</code><button data-copy>复制</button></div>
 </main>
 <footer>
  <div class="jacket">
-  <a href="#top" class="return"><img class="wordmark" src="site/press/word.webp" alt="AutoKeeper"><svg class="ico"><use href="#go"/></svg></a>
+  <a href="#top" class="return"><img class="wordmark" src="site/press/word-s.webp" width="520" height="103" loading="lazy" decoding="async" alt="AutoKeeper"><svg class="ico"><use href="#go"/></svg></a>
   <nav aria-label="其他链接">
    <a href="https://github.com/satoshinji2992/autokeeper">GitHub</a><a href="https://github.com/satoshinji2992/autokeeper/issues">反馈问题</a>
    <a href="https://github.com/satoshinji2992/autokeeper/blob/main/docs/credits.md">素材致谢</a><a href="site/press/notice.txt">字体与图像</a>

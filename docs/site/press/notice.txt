@@ -10,7 +10,7 @@ https://www.loc.gov/item/2016794798/
 《冬雪之下》段落的山景老照片由用户提供。声音包含原创影片配乐、拟音以及游戏原站的三段游戏配乐示例。
 
 主界面的克苏鲁原画来自游戏的 tui/drawing/cover.jpg。网页用矢量轮廓和套色表现，字符版按同一轮廓排字。
-网页图标使用 AutoKeeper 原版彩色泡泡（docs/site/icon.png）。
+网页图标使用 AutoKeeper 原版彩色泡泡（site/press/favicon.png、site/press/icon-s.webp）。
 《失落的对称》《失灵》《向火独行》使用在线模组库现有封面。
 以下为游戏内置模组的开场场景。网页保留游戏所用图片，通过页面样式裁切及调色。
 《追书人》 File:Pinjarra train station platform.jpg · Sam Wilson  (taken with Samsung Galaxy S21 FE 5G) · CC BY-SA 4.0

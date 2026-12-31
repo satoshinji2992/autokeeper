@@ -44,30 +44,41 @@ mobile.addEventListener('change',()=>menu(false));
 $('#top').addEventListener('focusout',e=>{if(!$('#top').contains(e.relatedTarget))menu(false)});
 
 // Every layer comes from its own camera exposure. Keep the soles and the track registered.
-const scene=$('.cover'),art=$('.cover-art');
-let aimX=0,aimY=0,x=0,y=0,h=0,target=0,raf=0;
+const scene=$('.cover'),hills=$('.hills'),train=$('.train'),traveler=$('.traveler'),flight=$('.flight');
+let aimX=0,aimY=0,x=0,y=0,h=0,target=0,raf=0,heroInView=true,sceneW=1440,sceneH=800,sceneTop=0;
+function measureScene(){
+ const r=scene.getBoundingClientRect();
+ sceneW=r.width||1;sceneH=r.height||1;sceneTop=r.top+scrollY;
+}
 function paint(){
  raf=0;
  const n=motion.matches?1:.096;
  x+=(aimX-x)*n;y+=(aimY-y)*n;h+=(target-h)*n;
- art.style.setProperty('--x',x.toFixed(2)+'px');
- art.style.setProperty('--y',y.toFixed(2)+'px');
- art.style.setProperty('--pan',(-h*12).toFixed(2)+'px');
- art.style.setProperty('--lift',(-h*48).toFixed(2)+'px');
- if(Math.abs(x-aimX)+Math.abs(y-aimY)+Math.abs(h-target)>.016)raf=requestAnimationFrame(paint);
+ hills.style.transform=`translate3d(${(x*.23).toFixed(2)}px,${(y*.28-h*12).toFixed(2)}px,0)`;
+ train.style.transform=`translate3d(${(x*.68).toFixed(2)}px,0,0)`;
+ traveler.style.transform=`translate3d(${(x*1.18).toFixed(2)}px,0,0)`;
+ flight.style.transform=`translate3d(${(x*1.55).toFixed(2)}px,${(y-h*48).toFixed(2)}px,0)`;
+ if(heroInView&&Math.abs(x-aimX)+Math.abs(y-aimY)+Math.abs(h-target)>.016)raf=requestAnimationFrame(paint);
 }
-function draw(){if(!raf)raf=requestAnimationFrame(paint)}
+function draw(){if(!raf&&heroInView)raf=requestAnimationFrame(paint)}
 function tilt(){
- const r=scene.getBoundingClientRect();
- target=motion.matches?0:cap(-r.top/r.height);
+ if(!heroInView&&target===1&&h===1)return;
+ target=motion.matches?0:cap((scrollY-sceneTop)/sceneH);
  if(target!==h)draw();
 }
+new IntersectionObserver(([entry])=>{
+ heroInView=entry.isIntersecting;
+ scene.classList.toggle('offscreen',!heroInView);
+ if(heroInView){measureScene();tilt();draw()}
+ else if(raf){cancelAnimationFrame(raf);raf=0}
+},{rootMargin:'120px 0px'}).observe(scene);
+new ResizeObserver(()=>{measureScene();tilt()}).observe(scene);
+measureScene();
 scene.addEventListener('pointermove',e=>{
- if(motion.matches||e.pointerType!=='mouse')return;
- const r=scene.getBoundingClientRect();
- aimX=(e.clientX/r.width-.5)*12;
- aimY=((e.clientY-r.y)/r.height-.5)*14;draw();
-});
+ if(motion.matches||!heroInView||e.pointerType!=='mouse')return;
+ aimX=(e.clientX/sceneW-.5)*12;
+ aimY=((e.clientY+scrollY-sceneTop)/sceneH-.5)*14;draw();
+},{passive:true});
 scene.addEventListener('pointerleave',()=>{aimX=0;aimY=0;draw()});
 motion.addEventListener('change',()=>{aimX=0;aimY=0;tilt();draw();stopInserts();if(motion.matches)moon.remove()});
 addEventListener('scroll',tilt,{passive:true});tilt();
@@ -124,11 +135,17 @@ const inlineWatch=new IntersectionObserver(entries=>{
 ['#station','#split','.stations','#oculus'].forEach(s=>inlineWatch.observe($(s)));
 
 const sky=$('#oculus'),moon=new Image();
-if(!motion.matches){
- moon.alt='';moon.width=1920;moon.height=1080;moon.loading='lazy';
+let moonAdded=false;
+function prepareMoon(){
+ if(moonAdded||skySeen||motion.matches)return;
+ moonAdded=true;
+ moon.alt='';moon.width=1920;moon.height=1080;moon.decoding='async';
  moon.src='site/press/before-sky.webp';
  sky.append(moon);
 }
+new IntersectionObserver(([entry],obs)=>{
+ if(entry.isIntersecting){prepareMoon();obs.disconnect()}
+},{rootMargin:'400px 0px'}).observe(sky);
 // Recheck after the current intersection batch. Leaving another scene may
 // release its silent video later in the same batch, especially on anchor jumps.
 let skySeen=false;
@@ -155,11 +172,14 @@ const bar=$('.projection'),px=$('#pixels'),back=$('#back'),forward=$('#forward')
 const sound=$('.takes audio'),marks=new WeakMap();
 let strip=[],page=0,wide=false;
 const still=(src,caption,extra={})=>({src,caption,...extra});
-function hold(el,records,index){
+function hold(el,records,index,init=false){
  const shot=records[index];
  el.href=shot.src;el.dataset.plate=shot.caption;
  const img=$('img',el);
- if(img){img.alt=shot.caption;img.src=shot.src;appear(img)}
+ if(img){
+  img.alt=shot.caption;
+  if(!init){img.src=shot.src;appear(img)}
+ }
  marks.set(el,{records,index});
 }
 function actual(value){
@@ -253,7 +273,7 @@ const chapter=(id,steps)=>{
   stopInserts();
   const [src,caption,note]=steps[i];
   active(buttons,i);
-  hold(frame,records,i);
+  hold(frame,records,i,quiet);
   $('.seat',host).textContent=caption;
   $('.frame-caption span+span',host).textContent=two(i+1)+'　/　'+two(steps.length);
   $('.note',host).textContent=note||'';
@@ -349,14 +369,14 @@ const decks=[
 ];
 const pad=$('.catalog-stage'),deckKeys=$$('.reels button');
 const gallery=decks.map(row=>still(row[1],row[0]+' · 实机'));
-function setDeck(i){
+function setDeck(i,init=false){
  const [title,,note,extras]=decks[i];
  active(deckKeys,i);
  const [heading,description,display]=deckCopy[i];
  $('#deck-title').textContent=heading;
  $('#deck-lead').textContent=description;
  $('#gallery .display-type').textContent=display;
- hold($('.negative',pad),gallery,i);
+ hold($('.negative',pad),gallery,i,init);
  $('.seat',pad).textContent=title+'　/　实机';
  $('.frame-caption span+span',pad).textContent=two(i+1)+'　/　'+two(decks.length);
  $('.note',pad).textContent=note;
@@ -372,12 +392,12 @@ function setDeck(i){
  }
 }
 change(deckKeys,setDeck);
-setDeck(0);
+setDeck(0,true);
 const artKeys=$$('[data-print]');
 const styles=artKeys.map(a=>still(a.dataset.print,a.textContent+' · 雪中房屋'));
-function paintHouse(i){active(artKeys,i);hold($('#art .negative'),styles,i)}
+function paintHouse(i,init=false){active(artKeys,i);hold($('#art .negative'),styles,i,init)}
 change(artKeys,paintHouse);
-paintHouse(0);
+paintHouse(0,true);
 const songKeys=$$('[data-song]'),slider=$('.scrub input'),meter=$('.scrub time');
 let song=-1;
 function cueSong(){
@@ -450,7 +470,7 @@ function visit(i,quiet=false){
  hold(anchors[0],records,0);
  anchors[1].hidden=!second;
  if(second){anchors[1].textContent=extra;hold(anchors[1],records,1)}
- hold(windowArt,places,i);
+ hold(windowArt,places,i,quiet);
  layOut(i);
  papers.hidden=!quiet&&!motion.matches;
  const restore=()=>{papers.hidden=false};

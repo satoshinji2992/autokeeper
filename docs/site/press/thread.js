@@ -194,8 +194,9 @@
     sheet.setAttribute('aria-label','查看'+p.name+'，方向键移动资料');
     const img=new Image();
     img.draggable=false;
+    img.decoding='async';
     img.alt='';
-    img.src=root.dataset[p.key];
+    img.dataset.src=root.dataset[p.key];
     const legend=document.createElement('span');
     legend.className='th-caption';
     legend.innerHTML='<b>0'+(i+1)+'</b>'+p.name;
@@ -229,11 +230,18 @@
       action('undo').click();
     }
   });
+  let hydrated=false;
   root.addEventListener('opened',()=>{
+    if (!hydrated) {
+      hydrated=true;
+      for (const p of prints) {
+        const img=p.sheet.querySelector('img');
+        if (img && img.dataset.src) { img.src=img.dataset.src; delete img.dataset.src; }
+      }
+    }
     select(null);
     arrange();
   });
-  new ResizeObserver(()=>arrange()).observe(field);
+  new ResizeObserver(()=>{ if (field.clientWidth) arrange(); }).observe(field);
   select(null);
-  arrange();
 })();
