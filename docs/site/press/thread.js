@@ -12,14 +12,14 @@
   ];
   root.innerHTML = [
     '<div class="th-tools">',
-    '<span class="th-title">《追书人》<small>四份案卷材料</small></span>',
+    '<span class="th-title">《追书人》</span>',
     '<button type="button" data-act="undo"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M8 3 3 8l5 5M3 8h9a4.5 4.5 0 0 1 0 9H8"/></svg>撤销</button>',
     '<button type="button" data-act="clear" aria-label="清除连线"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M2 5h16M7 5V2h6v3M5 5l1 12h8l1-12M10 8v6"/></svg>清线</button>',
     '<button type="button" data-act="reset" aria-label="资料归位"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M2 8V3h5M13 3h5v5M2 12v5h5M13 17h5v-5M7 7h6v6H7Z"/></svg>归位</button>',
     '</div>',
     '<div class="th-field" role="group" aria-label="整理调查资料" aria-describedby="th-help">',
     '<svg aria-hidden="true" class="th-strings"></svg></div>',
-    '<div class="th-foot"><span id="th-help">点选或拖拽图钉拉红线，拖动卡片排布版面，点画面查看原件。<span class="th-key">方向键微调。</span></span>',
+    '<div class="th-foot"><span id="th-help">拖拽图钉连红线，拖动卡片排版，点击看原图。<span class="th-key">方向键可微调。</span></span>',
     '<button type="button" data-act="map">另阅《冬雪之下》地图 ↗</button></div>',
     '<span class="th-status" role="status" aria-live="polite"></span>'
   ].join('');

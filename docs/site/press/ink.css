@@ -89,7 +89,7 @@ h3{font-size:clamp(28px,2.55vw,55px)}
 .spread.reverse .copy{order:2}
 .copy,.frame-set,.catalog-stage,.world-info,.kit,.raster>a{min-width:0}
 .copy h2,.copy h3{margin-bottom:clamp(18px,1.55vw,30px)}
-.copy>p,.world-text p,.score p,.margin-note p,.note,.install-grid>div:first-child p,.library-foot p,details p{color:var(--dim);line-height:2}
+.copy>p,.world-text p,.score p,.margin-note p,.note,.install-grid>div:first-child p,.library-note p,details p{color:var(--dim);line-height:2}
 .copy>p+p{margin-top:1em}
 .copy>p{max-width:26em}
 .copy blockquote{color:var(--red);font:400 clamp(19px,1.65vw,32px)/1.75 var(--book);margin-top:1.6em;padding-left:1.1em;position:relative}
@@ -181,7 +181,7 @@ h3{font-size:clamp(28px,2.55vw,55px)}
 .places button[aria-pressed=true]{color:var(--key)}
 .places button::after{display:block;width:100%;height:2px;content:"";background:currentColor;scale:0 1;transition:scale .22s;transform-origin:left}
 .places button[aria-pressed=true]::after{scale:1}
-.library-head,.library-foot,.find{display:flex;align-items:center;gap:1em;justify-content:space-between}
+.library-head,.library-note,.find{display:flex;align-items:center;gap:1em;justify-content:space-between}
 .library-head{margin-bottom:clamp(28px,3.75vw,72px)}
 .find{border-bottom:1px solid currentColor;width:34%;min-width:19em;padding:.5em .3em}
 .find input{width:100%;min-width:0;outline:none;padding:0}
@@ -208,8 +208,9 @@ h3{font-size:clamp(28px,2.55vw,55px)}
 .shelves:has(#empty:not([hidden])) #module-list{display:none}
 .shelves:has(#empty:not([hidden])) .spines{display:none}
 .shelves:has(#empty:not([hidden])) #empty{grid-column:1/-1}
-.library-foot{border-top:1px solid var(--faint);padding-block:2.7em;margin-top:4vw;gap:2.4em}
-.library-foot .handles{flex-shrink:0}
+.library-note{border-top:1px solid var(--faint);padding-block:clamp(22px,2.4vw,40px);gap:1.4em 2.4em}
+.library-note p{max-width:48em;text-wrap:pretty}
+.library-note .handles{flex-shrink:0}
 details{border-top:1px solid var(--faint)}
 details:last-of-type{border-bottom:1px solid var(--faint)}
 details summary{display:flex;min-height:3.8em;align-items:center;list-style:none;gap:1em;justify-content:space-between}
@@ -302,7 +303,7 @@ dialog::backdrop{background:#100f13ec}
  .spread.reverse{grid-template-columns:59% 36%}
  .copy blockquote{font-size:18px;margin-top:1em}
  .copy .handles{margin-top:1.4em}
- .copy>p,.note,.handles,.tabs,.margin-note p,.margin-note a,.margin-note span,.score p,.library-foot,.world-text p{font-size:14px}
+ .copy>p,.note,.handles,.tabs,.margin-note p,.margin-note a,.margin-note span,.score p,.library-note,.world-text p{font-size:14px}
  .reader{grid-template-columns:28% 66%}.reels button{font-size:14px;padding:.6em 0}
  .margin-note{grid-template-columns:15% 58% 19%;gap:4%}
  .raster{grid-template-columns:37% 59%;gap:4%;padding-top:6vw;margin-bottom:6vw}
@@ -373,7 +374,7 @@ dialog::backdrop{background:#100f13ec}
  .world-text{min-height:0;margin-top:25px}
  .world-text p{min-height:0;margin:.75em 0 1em}
  .atlas{margin-inline:calc(-1 * var(--side))}
- .library-head,.library-foot{align-items:stretch;flex-direction:column}
+ .library-head,.library-note{align-items:stretch;flex-direction:column}
  .find{min-width:0;width:100%}
  .shelves{display:block}
  .spines{display:grid;grid-template-columns:1fr 1fr;gap:0 1.5em;margin-bottom:2em}
@@ -383,7 +384,7 @@ dialog::backdrop{background:#100f13ec}
  .spines button[aria-pressed=true]{border-color:var(--key)}
  .module-card-intro{font-size:14px}
  .module-card-info h3{width:100%;font-size:26px}
- .library-foot{gap:1em;margin-top:2.5em;padding-block:2em}
+ .library-note{gap:1em;padding-block:1.8em}
  #install h2{font-size:54px}
  .install-grid .bubbles{width:57px;margin-bottom:18px}
  .install-grid>div:first-child p{max-width:27em;margin:.6em 0 1.25em}
@@ -440,7 +441,8 @@ dialog::backdrop{background:#100f13ec}
 .pages button{position:absolute;display:block;pointer-events:auto;cursor:zoom-in;transition:background .22s}
 .pages button:is(:hover,:focus-visible){background:#fff7cc45}
 .pages button:focus-visible{outline:none;background:#ffe49b69}
-.paper-link{color:var(--key);display:flex;align-items:center;gap:.6em;line-height:2;font-size:.9em;margin-top:.7em}
+.world-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.35em 1.5em;margin-top:.7em}
+.paper-link{color:var(--key);display:flex;align-items:center;gap:.6em;line-height:2;font-size:.9em}
 .paper-link span{font:400 .84em var(--num);color:var(--dim)}
 .paper-link svg{height:1em;width:1em}
 .paper-link:hover{text-decoration:underline;text-underline-offset:4px}

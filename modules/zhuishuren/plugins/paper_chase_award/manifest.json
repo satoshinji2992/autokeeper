@@ -1,0 +1,32 @@
+{
+  "id": "paper_chase_award",
+  "name": "追书人 · 临时疯狂",
+  "description": "结团时，曾陷入临时疯狂的幸存调查员获得 5 点克苏鲁神话。",
+  "api_version": 1,
+  "version": "0.1.0",
+  "rules": ["sanity_effect"],
+  "hooks": ["ending"],
+  "capabilities": ["skill"],
+  "tests": [
+    {
+      "name": "按理智检定结果记录临时疯狂",
+      "event": {
+        "hook": "rule", "rule": "sanity_effect",
+        "input": {"who": "a", "loss": 6, "san": 60, "san_start_of_day": 60, "int_passed": true},
+        "core": {
+          "after": 54, "permanent": false, "indefinite": false, "int_check": false,
+          "temporary": true, "relapse": false, "duration_dice": "1D10"
+        }
+      },
+      "expected_state": {"a": true},
+      "expected_effects": []
+    },
+    {
+      "name": "只给曾临时疯狂的幸存者",
+      "event": {"hook": "ending", "ending": "unsolved", "lore": "克苏鲁神话", "survivors": ["a", "b"]},
+      "state": {"a": true, "c": true},
+      "expected_state": {"a": true, "c": true},
+      "expected_effects": [{"kind": "skill", "who": "a", "key": "克苏鲁神话", "amount": 5}]
+    }
+  ]
+}

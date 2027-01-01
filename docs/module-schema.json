@@ -1056,9 +1056,20 @@
      "description": "实际受结局影响的调查员的离场状态",
      "title": "Outcome Condition"
     },
+    "outcome_scope": {
+     "default": "all",
+     "description": "退场范围：全桌、触发结局的行动者、该遭遇中未脱离的调查员",
+     "enum": [
+      "all",
+      "actor",
+      "encounter"
+     ],
+     "title": "Outcome Scope",
+     "type": "string"
+    },
     "outcome_where": {
      "default": "",
-     "description": "状态作用地点 id（含内部房间），留空则作用于整桌；按终局提交时的位置判定",
+     "description": "仅影响终局提交时处于此地点（含内部房间）的范围内成员",
      "title": "Outcome Where",
      "type": "string"
     }
@@ -3441,7 +3452,7 @@
      "items": {
       "type": "string"
      },
-     "maxItems": 11,
+     "maxItems": 14,
      "title": "Rules",
      "type": "array"
     },

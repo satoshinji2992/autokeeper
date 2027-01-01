@@ -42,12 +42,6 @@
   white-space: nowrap;
   font: 700 clamp(16px, 2cqw, 23px)/1 var(--th-text);
 }
-#thread .th-title small {
-  margin-left: 1.4em;
-  font: 12px/1 system-ui,sans-serif;
-  letter-spacing: .1em;
-  color: var(--th-green);
-}
 #thread .th-tools button, #thread .th-foot button { gap: 6px; min-height: 42px; white-space: nowrap; }
 #thread .th-tools svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.6; }
 #thread .th-tools button:not(:disabled):hover, #thread .th-foot button:hover { color: var(--th-red); }
@@ -179,7 +173,6 @@
   #thread .th-field::before { background-size: 62% auto; }
   #thread .th-sheet { width: var(--small); }
   #thread .th-caption { gap: .4em; }
-  #thread .th-title small {display:none}
   #thread .th-tools { min-height: 46px; font-size:13px; gap: 12px; }
   #thread .th-tools button { gap:4px; }
   #thread .th-foot { flex-wrap: wrap; gap: 0 8px; padding-block:8px 0; font-size:12px; }

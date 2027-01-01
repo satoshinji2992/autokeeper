@@ -176,7 +176,7 @@ endings:
 - id: e_abandoned
   title: 抛下小镇
   condition: flag:abandoned_town
-  text: 你们开出镇界，后视镜里的斯托威尔依旧灯火如常。那架望远镜还在镇西的温室里，每晚都有新人被领去看它。
+  text: 你们开出镇界。车子拐过弯，斯托威尔最后一盏路灯也从后视镜里消失了。
   sanity_loss: 1D6
   reward: 抛弃镇民逃离：理智 -1D6
 - id: e_town_lost

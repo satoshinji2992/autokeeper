@@ -163,6 +163,8 @@ endings:
       是否把叔叔的真相告诉他，由你决定。
     reward: 托马斯支付 10 美元（损坏过贵重物品则减 5 美元）；曾陷入临时性疯狂，克苏鲁神话 +5%；为用过的技能做成长检定
   - id: vanished
+    outcome_condition: 失踪
+    outcome_scope: encounter
     title: 人间蒸发
     condition: flag:taken_by_ghouls
     text: |
@@ -170,6 +172,8 @@ endings:
       你被带回食尸鬼的地下洞穴，从此人间蒸发。
     reward: 无（调查员失踪）
   - id: below
+    outcome_condition: 失踪
+    outcome_scope: actor
     title: 地下的图书馆
     condition: flag:followed_douglas
     text: |

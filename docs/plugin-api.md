@@ -19,8 +19,8 @@
 
 - `event.hook`：`start`（本插件首次启用）、`turn`（行动和耗时结算后）、`visit`（到达地点）、`action`（守秘人在定案里调用已声明动作，Settlement.plugins）。`event.action`/`event.arguments` 用于 action；turn 带 `action` 的行动摘要字典。
 - `event` 和 `ctx` 都是字典，下文的 `ctx.state` 在代码里写成 `ctx["state"]`，首次取 `initial`。可读 `turn`、`minutes`、`location`、`flags`、`clues`、`previous_version`。`investigators` 列出调查员的 id、location、characteristics、hp、san、inventory、conditions 等，不含整份背景。
-- `ctx.acting` 给出本次行动者 id；`ctx.encounter` 是进行中的遭遇，包含 id、round、source_event 和 participants（id、kind、side、presence），当前没有遭遇时为 null。
-- `ending` 在终局状态落实后触发一次。`event.ending` 是结局 id，`event.flags` 是全桌标记，`event.survivors` 列出未退场的调查员 id。此时可以更新自身状态、用 `api.roll` 掷骰，效果限给未退场者恢复理智，每条指定一人，如 `{"kind":"regain","who":"alice","key":"san","amount":2}`。禁止 `api.check` 和面板。条件奖励须附测试，固定奖惩写在结局数据里，同一笔只写一次。
+- `ctx.acting` 给出本次行动者 id；`ctx.encounter` 是进行中的遭遇，包含 id、mode、round、source_event 和 participants（id、kind、side、presence），当前没有遭遇时为 null。
+- `ending` 在终局状态落实后触发一次。`event.ending` 是结局 id，`event.flags` 是全桌标记，`event.survivors` 列出未退场的调查员 id。此时可以更新自身状态、用 `api.roll` 掷骰，效果限给未退场者恢复理智或增加本规则体系的神话知识（`skill`，`key` 取 `event.lore`），每条指定一人，如 `{"kind":"regain","who":"alice","key":"san","amount":2}`。禁止 `api.check` 和面板。条件奖励须附测试，固定奖惩写在结局数据里，同一笔只写一次。
 - 声明 `serves` 的规则包可在非 `rule` 钩子中调用 `api.canonical(name)`。它只查本包公开的技能和属性，返回规范名，未知项或缺少专攻时返回空串。查询不读取人物卡，不掷骰。
 - `api.roll("2D10") -> [3, 8]` 返回每颗骰值；支持 1–20 颗 D1–D999，由房主骰子服务实际掷骰。需要 `dice` 能力。
 - `api.check(who, "体质", "常规", bonus=0) -> {passed, value, target, text}` 使用宿主统一检定接口，需要 `dice`。who 为调查员 id，难度可为常规、困难、极难，bonus 为 -2 至 2 的奖惩骰。不能提供自定目标值、来源或受众；插件检定默认不勾技能成长。
@@ -133,6 +133,9 @@ def handle(event, ctx, api):
 - `check_terms`：入 target、difficulty（常规/困难/极难）、bonus（奖惩骰数）、who、skill；出 target、bonus、needed、thresholds。
 - `can_push`：入 skill、passed、pushed、level、who；出 can_push。
 - `luck_needed`：入同上加 value、target、threshold（掷骰时该难度的门槛）、difficulty、luck；出 need（转成功要花的点数，不能为 null）、affordable。
+- `opposed` 比较 `a` 和 `b` 两份检定记录，各含 level、value、target、passed。返回 winner（a、b 或 tie）。
+- `shot_damage` 在射击命中后读取 who、level、impale_needs、human 和 weapon。返回 mode（normal 普通伤害、extreme 极难伤害、none 交给伤势判定）和正整数 multiplier，按实际掷出的伤害乘算。命中的等级随 weapon.level 传给伤势判定。
+- `first_aid` 读取 passed、level 和伤者当前 hp。返回 amount（回复点数，大失败可用负数表示反伤）和 wake（能否唤醒昏迷者）。需要骰点时按下文申请。
 - `sanity_terms` 在真正掷理智骰前调用一次。输入 `who`、`kind`、`success` 和 `failure`，返回 `bonus`（−2 到 2）及 `minimum`（按损失骰式下限结算）。直接扣除和查看已有骰点不触发。
 - `sanity_effect`：入 who、loss、kind（模组、守秘人或插件在写这次理智损失时说的“是哪一类事”，如 暴力、无助、非自然，没写是 `""`）、passed（理智检定过了没有：true/false，没有检定的损失是 null）、success_loss、failure_loss（检定过了、没过各损失的骰式）、san、san_start_of_day、san_lost_today、underlying、int_passed、level（理智检定的等级，没有检定时没有这个键）；出 after、permanent、indefinite、int_check、temporary、relapse、duration_dice。需要先掷智力时 `int_check` 为真，带着结果会再问一次。理智检定的 `roll` 事件另带 `sanity_kind`（同上）。
 - `wound_assess`、`wound_apply`：入出为伤害与身体的字典；入里的 `weapon` 是打出这一下的武器 `{"name","damage"（伤害骰式）,"impale"（是否贯穿）,"firearm","facts"}`，`facts` 是模组里这一条攻击写的 `facts`（`{键: 数字/文字/真假}`）原样给你；不知道武器的伤害（守秘人裁定、插件自己的伤害）是 `{}`。`derive_sheet`：入 sheet、characteristics、age、skills、lore（本体系禁忌知识的当前数值）、who；出 hp_max、mp_max、san、san_max、damage_bonus、build、move。`ending_gains` 输出 `improve` 技能名列表。默认 `serves.advancement="checks"` 对符合条件的成功打勾，结团掷成长检定，通过后再掷 1D10。`"awards"` 由体系包自行记录成长，须提供 `ending_gains` 和 `improvement`。结团直接结算，`roll` 和 `gain_roll` 均为空，规则包可按需返回 `dice`。`improvement` 读 who、skill、before、roll、gain_roll，返回 improves、gain。
