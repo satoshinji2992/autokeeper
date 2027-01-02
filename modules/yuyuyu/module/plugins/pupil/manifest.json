@@ -1,0 +1,79 @@
+{
+  "id": "pupil",
+  "name": "小学生",
+  "description": "家庭信用单列。特长和玩具由玩家自己决定。只有在给过保护或挽救的机会且玩具确实永久失去时，才结算丢失。",
+  "public": "用 /特长 技能名 选定一项非职业技能，多一颗奖励骰。/玩具 为下一次理智检定寻求支持，再输一次取消。成功恢复 1D6 理智并解除不定性疯狂，失败将失去这份支持。",
+  "version": "1.0.0",
+  "creation": {
+    "age": {"low": 10, "adjust": false},
+    "caps": {"each": {"力量": 50, "体型": 50, "教育": 50}, "rest": 70},
+    "luck": "best_of_two",
+    "only": true,
+    "occupations": [{
+      "name": "小学生",
+      "points": ["教育×4"],
+      "credit": [0, 49],
+      "skills": [
+        "侦查", "聆听", "母语",
+        {"pick": 1, "of": ["魅惑", "话术", "说服"]},
+        {"pick": 2, "of": ["图书馆使用", "计算机使用", "心理学", "博物学", "艺术与手艺(任一)", "科学(任一)", "历史", "外语(任一)"]}
+      ]
+    }],
+    "skill_caps": {"occupation": 70, "interest": 55},
+    "barred_skills": ["会计", "法律", "医学", "精神分析", "汽车驾驶", "驾驶", "操作重型机械", "射击"],
+    "credit_label": "家庭信用评级",
+    "independent_credit": true,
+    "connection_label": "关键玩具",
+    "connection_required": true
+  },
+  "hooks": ["command", "roll", "action"],
+  "rules": ["check_terms", "sanity_terms"],
+  "capabilities": ["show", "dice", "regain", "sanity"],
+  "commands": [
+    {"name": "特长", "description": "填写一项非职业技能名，选定后本局不能更换。"},
+    {"name": "玩具", "description": "下一次理智检定使用关键玩具，再输一次取消。"}
+  ],
+  "actions": [
+    {"name": "lost_toy", "description": "本拍行动者挽救关键玩具失败，已经永久丢失。仅调用一次，不要另掷理智。"}
+  ],
+  "tests": [
+    {
+      "name": "选定非职业特长",
+      "event": {"hook": "command", "who": "a", "command": "特长", "text": "攀爬"},
+      "context": {"investigators": [{"id": "a", "skills": ["攀爬", "聆听"], "occupation_skills": ["聆听"]}]},
+      "expected_state": {"a": {"skill": "攀爬"}},
+      "expected_effects": [{"kind":"show", "to":["a"], "frames":[{"text":"本局进行攀爬检定时，多一颗奖励骰。"}]}]
+    },
+    {
+      "name": "特长奖励骰",
+      "state": {"a": {"skill":"攀爬"}},
+      "event": {
+        "hook": "rule", "rule": "check_terms",
+        "input": {"who": "a", "target": 55, "bonus": 0, "skill": "攀爬", "difficulty": "常规"},
+        "core": {"target": 55, "bonus": 0, "needed": 2, "thresholds": {"常规": 55, "困难": 27, "极难": 11}}
+      },
+      "expected_rule": {"bonus": 1}
+    },
+    {
+      "name": "下次理智检定才使用",
+      "state": {"a": {"ready":true}},
+      "event": {"hook":"rule","rule":"sanity_terms","input":{"who":"a","kind":"","success":"1","failure":"1D6"},"core":{"minimum":false,"bonus":0}},
+      "expected_state": {"a": {"using":true}},
+      "expected_rule": {"bonus":1}
+    },
+    {
+      "name": "玩具失去安慰作用",
+      "state": {"a": {"using":true}},
+      "event": {"hook":"roll", "purpose":"sanity", "who":"a", "passed":false},
+      "expected_state": {"a": {"lost":true}},
+      "expected_effects": [{"kind":"show", "to":["a"], "frames":[{"text":"玩具依然属于你，却再也无法给你当初的安慰。"}]}]
+    },
+    {
+      "name": "失物",
+      "event": {"hook":"action", "action":"lost_toy"},
+      "context": {"acting":"a", "investigators":[{"id":"a", "connection":"木马"}]},
+      "expected_state": {"a":{"lost":true}},
+      "expected_effects": [{"kind":"sanity", "who":"a", "success":"1", "failure":"1D6", "sanity_kind":"lost_toy"}]
+    }
+  ]
+}

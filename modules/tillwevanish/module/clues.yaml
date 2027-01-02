@@ -1,11 +1,10 @@
 items:
-  - {id: i_ppk, name: 配发的瓦尔特 PPK, description: 一把瓦尔特 PPK 手枪，握柄两面刻着奇怪的花纹, where: sd_office, important: true, status: 原文：已激活熔铸之血}
-  - {id: i_dagger, name: 棺里的匕首, description: 一把做工精致的匕首，柄上的花纹与配枪握柄一面的花纹基本一致，有手工雕刻的痕迹, where: cemetery, hidden: true}
-  - {id: i_waldemont_pistol, name: 书桌下的手枪, description: 藏在书桌下方的一把手枪, where: waldemont_room, owner: waldemont, equipment: concealed, hidden: true}
+  - {id: i_dagger, name: 棺里的匕首, description: 一把做工精致的匕首，柄上的花纹与配枪握柄一面的花纹基本一致，有手工雕刻的痕迹, where: cemetery, hidden: true, weapon: {"skill": "格斗(斗殴)", "damage": "1D4+DB", "impale": true}}
+  - {id: i_waldemont_pistol, name: 书桌下的手枪, description: 藏在书桌下方的一把手枪, where: waldemont_room, hidden: true}
   - {id: i_transcript, name: 拉丁语打字转录本与图册, description: 厚厚一沓装订简陋的拉丁语打字稿，没有封面，满是德语批注；另有一本手绘图册，画着装置和符号，每张图都标了页码, where: segli_office, hidden: true}
-  - {id: i_safe_key, name: 保险柜钥匙, description: 一把银行保险柜的钥匙, where: eberhard_room, owner: eberhard, equipment: concealed, hidden: true}
+  - {id: i_safe_key, name: 保险柜钥匙, description: 一把银行保险柜的钥匙, where: eberhard_room, hidden: true}
   - {id: i_tome, name: 马克西米利安的炼金指南, description: 一本 15 世纪的拉丁文古书, where: bank, hidden: true}
-  - {id: i_ppk_demo, name: 保险柜里的瓦尔特 PPK, description: 一把瓦尔特 PPK，握柄花纹和配枪一模一样，但手工雕刻痕迹明显, where: bank, hidden: true}
+  - {id: i_ppk_demo, name: 保险柜里的瓦尔特 PPK, description: 一把瓦尔特 PPK，握柄花纹和配枪一模一样，但手工雕刻痕迹明显, where: bank, hidden: true, weapon: {"skill": "射击(手枪)", "damage": "1D8", "firearm": true, "impale": true, "capacity": 8, "loaded": 8, "range": 15, "shots": 1, "volley": 3, "malfunction": 99, "mechanism": "auto", "loading": "magazine"}}
   - {id: i_axe, name: 艾伯哈德的斧子, description: 一把沉重的斧子, where: lab, owner: eberhard, hidden: true}
 
 clues:

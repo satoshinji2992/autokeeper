@@ -1,46 +1,62 @@
-PLACES = ['ruan_home', 'huang_home', 'library', 'music_square', 'night_market', 'shipowei', 'drain_tunnel']
+"""Private exposure counters and a shared environmental deadline."""
+
+SITES = ("ruan_home", "huang_home", "library", "music_square", "night_market", "shipowei", "drain_tunnel", "player_home")
+METHODS = {"pry": "力量", "clear": "敏捷", "patch": "智力"}
+
+
+def contact(result, ctx, who, api):
+    for card in ctx["investigators"]:
+        if card["id"] == who and who in ctx["members"] and card["location"] == ctx["location"]:
+            break
+    else:
+        return
+    if api.check(who, "体质")["passed"]:
+        return
+    levels = result["state"].setdefault("levels", {})
+    if not levels:
+        result["effects"].append({"kind": "flag", "key": "pc_transforming"})
+    levels[who] = levels.get(who, 0) + 1
+    signs = {1: "手背刚擦干，又渗出一层水。", 3: "潮声里好像有人在叫你。"}
+    if levels[who] in signs:
+        result["effects"].append({"kind": "show", "to": [who], "frames": [{"text": signs[levels[who]]}]})
+    result["keeper"] = "已有征兆的调查员：" + "、".join(levels)[:80] + "。抵达闸门才发生邀请。"
+
+
+def gate(result, ctx, args, api):
+    state = result["state"]
+    method = args.get("method")
+    if ctx["location"] != "drain_gate" or "gate_sealed" in ctx["flags"] or method not in ("pry", "clear", "patch"):
+        return
+    who = ctx["acting"]
+    attempt = [ctx["turn"], who]
+    if state.get("attempt") == attempt or who not in ctx["members"]:
+        return
+    state["attempt"] = attempt
+    effects = result["effects"]
+    if api.check(who, METHODS[method])["passed"]:
+        effects.append({"kind": "flag", "key": "gate_sealed"})
+        return
+    fails = state.get("gate_fails", 0) + 1
+    state["gate_fails"] = fails
+    effects.append({"kind": "delay", "minutes": 60})
+    if args.get("patrol") is True and fails % 3 == 0 and api.roll("1D3")[0] == 1:
+        effects.append({"kind": "flag", "key": "gate_patrol"})
+
 
 def handle(event, ctx, api):
-    state = dict(ctx['state'])
-    seen = list(state.get('seen', []))
-    levels = dict(state.get('levels', {}))
-    fails = state.get('gate_fails', 0)
-    effects = []
-    hook = event.get('hook')
-    if hook == 'visit':
-        loc = ctx.get('location')
-        if loc in PLACES and loc not in seen:
-            seen.append(loc)
-            if len(seen) >= 2 and not state.get('ready', False):
-                state['ready'] = True
-                effects.append({'kind': 'flag', 'key': 'outbreak_ready'})
-    elif hook == 'action':
-        args = event.get('arguments') or {}
-        name = event.get('action')
-        if name == 'contact_water':
-            who = args.get('who') or ctx.get('acting')
-            ids = [p.get('id') for p in ctx.get('investigators', [])]
-            if who in ids:
-                result = api.check(who, '体质', '常规')
-                if not result['passed']:
-                    level = levels.get(who, 0) + 1
-                    levels[who] = level
-                    if level == 1:
-                        effects.append({'kind': 'condition', 'who': who, 'key': '皮肤湿润', 'amount': 1})
-                        if not state.get('transforming', False):
-                            state['transforming'] = True
-                            effects.append({'kind': 'flag', 'key': 'pc_transforming'})
-                    if level == 3:
-                        effects.append({'kind': 'condition', 'who': who, 'key': '听见大海的呼唤', 'amount': 1})
-                        effects.append({'kind': 'hint', 'text': '这名调查员开始隐约听见大海的呼唤。'})
-        elif name == 'gate_fail':
-            fails = fails + 1
-            effects.append({'kind': 'hint', 'text': '这次封堵没有成功，又额外耗去了一小时。'})
-            if args.get('patrol') == True and fails % 3 == 0:
-                roll = api.roll('1D3')
-                if roll[0] == 1:
-                    effects.append({'kind': 'hint', 'text': '通道深处，一只巡逻的深潜者朝闸门口过来了。'})
-    state['seen'] = seen
-    state['levels'] = levels
-    state['gate_fails'] = fails
-    return {'state': state, 'effects': effects}
+    state = ctx["state"]
+    result = {"state": state, "effects": []}
+    if event["hook"] == "visit":
+        site = event["location"]
+        seen = state.setdefault("seen", [])
+        if site in SITES and site not in seen:
+            seen.append(site)
+            if len(seen) == 2:
+                result["effects"].append({"kind": "flag", "key": "outbreak_ready"})
+    elif event["hook"] == "action":
+        args = event.get("arguments", {})
+        if event["action"] == "contact_water":
+            contact(result, ctx, args.get("who", ctx["acting"]), api)
+        elif event["action"] == "gate_attempt":
+            gate(result, ctx, args, api)
+    return result

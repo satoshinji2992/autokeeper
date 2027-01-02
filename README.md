@@ -36,14 +36,6 @@
 </details>
 
 <details>
-<summary>2008 年（现代）</summary>
-
-- [《失灵》](modules/shiling/README.md) · 1 人 · 约 3–5 次团（原作未写时长，按篇幅估计）
-  <br><img src="modules/shiling/cover.webp" width="224" alt="">
-
-</details>
-
-<details>
 <summary>2009 年夏（原作融合 00 年代与 10 年代的时代风貌）</summary>
 
 - [《鱼！鱼！鱼！》](modules/yuyuyu/README.md) · 2-4 人（原文未写人数） · 约 4-6 小时（原文未写，按各地点时长估算）
@@ -56,6 +48,19 @@
 
 - [《鲅鱼？鲅鱼！》](modules/bayu/README.md) · 2-5 人 · 3-5 小时（线上文字团）
   <br><img src="modules/bayu/cover.webp" width="224" alt="">
+
+</details>
+
+</details>
+
+<details open>
+<summary>DeltaGreen</summary>
+
+<details>
+<summary>现代（2008 年 2 月）</summary>
+
+- [《失灵》](modules/shiling/README.md) · 1 人 · 多次跑团
+  <br><img src="modules/shiling/cover.webp" width="224" alt="">
 
 </details>
 

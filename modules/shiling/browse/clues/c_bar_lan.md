@@ -1,17 +1,17 @@
-# 酒吧网络里的另一台电脑
+# 酒吧局域网
 
 [返回《失灵》](../../README.md) · 主持资料，含剧透
 
 ```yaml
 id: c_bar_lan
-title: 酒吧网络里的另一台电脑
-text: 另有一台电脑连在酒吧的局域网上。
-where: bar
-feature: 前台电脑
+title: 酒吧局域网
+text: 还有另一台计算机接在酒吧的网络上。
+where: alarm_bar
+feature: 前台电脑查局域网
 check:
-  skill: 计算机使用
+  skill: 计算机科学
 requires:
-- c_bar_ledger
+- c_bar_pc
 points_to:
 - k_broadcast
 ```

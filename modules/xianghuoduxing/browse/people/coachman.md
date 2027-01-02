@@ -20,5 +20,9 @@ stats:
   生命: 9
 called: 举提灯的车夫
 attacks:
-- 格斗(斗殴)（短棍）30%，伤害 1D6
+- skill: 格斗(斗殴)
+  damage: 1D6
+  name: 短棍
+  value: 30
+  natural: false
 ```

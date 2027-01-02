@@ -52,7 +52,7 @@ npcs:
     自然学(海洋/鱼类): 50
     移动: 8
   attacks:
-  - 格斗(斗殴) 40%，伤害 1D3+DB
+    - {name: 徒手, skill: 格斗(斗殴), value: 40, damage: 1D3+DB, natural: true}
   looks:
   - when: flag:zhang_overboard
     change: 浪头里浮起一颗湿漉漉的脑袋，嘴巴大张，直勾勾地盯着船上
@@ -195,8 +195,9 @@ creatures:
     闪避: 25
     移动: 8
     游泳: 75
+  combat: {armor: 2, db: +1D4}
   attacks:
-  - 格斗(斗殴) 45%，伤害 1D4+DB
-  - 抓取/拖拽 50%，伤害 0
+    - {name: 扑打, skill: 格斗(斗殴), value: 45, damage: 1D4+DB, natural: true}
+    - {name: 抓取/拖拽, skill: 格斗(斗殴), value: 50, damage: '0', natural: true}
   notes: 护甲 2；伤害加值 +1D4；水下敏捷为 75。抓取成功后，下一轮尝试以力量对抗把目标拖入水中。登船的一只只要受到超过 5 点伤害就跳回海中。点燃渔具铺送的香、或把驾驶室的木雕小像扔下海，周围的海和尚迟疑、停止行动
     1 轮（每种方式各一次）。逃生时按调查员人数由守秘人定 1-3 只爬上甲板，海里还有更多。

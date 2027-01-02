@@ -26,5 +26,9 @@ stats:
   生命: 12
 called: 系深色围裙的大胡子
 attacks:
-- 格斗(斗殴) 35%，伤害 1D3+1D4
+- skill: 格斗(斗殴)
+  damage: 1D3+1D4
+  name: 徒手
+  value: 35
+  natural: true
 ```

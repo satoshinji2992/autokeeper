@@ -5,14 +5,13 @@
 ```yaml
 id: c_project08
 title: 项目08
-text: 文件夹里是两个程序：一个发钓鱼邮件收集 IP，一个利用 IP 在对方设备上留后门。执行报告显示目标邮箱 zeno@paradox.com，已执行一次。根目录有一个纯文本文件，里面是一串 IP；简单调查即可知道这个
-  IP 属于辛普敦大厦。
+text: 文件夹里是两段程序：一是用钓鱼邮件收集 IP，二是借 IP 留下后门。执行报告写着目标邮箱 zeno@paradox.com，已执行一次。根目录一个名叫「IP」的纯文本里记着 IP 地址，稍加调查就知道它属于辛普敦大厦。
 where: adamson_bedroom
-feature: 电脑
+feature: 电脑里的「项目08」文件夹
 core: true
 requires:
-- c_adamson_pc
+- c_computer
 points_to:
-- k_agent_self
 - k_bar
+- k_feb12
 ```

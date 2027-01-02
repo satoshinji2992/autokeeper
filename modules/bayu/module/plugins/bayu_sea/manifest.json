@@ -29,11 +29,11 @@
     },
     {
       "name": "cut_rope",
-      "description": "逃生时（net_cast 之后）调查员用锋利工具割一处网绳。arguments：who 调查员 id；rope 为 左舷挂钩、右舷挂钩、船尾固定栓 之一；bonus 0-2（合理的行为给奖励骰）。"
+      "description": "逃生时（net_cast 之后）调查员用锋利工具割一处网绳。arguments：who 调查员 id；rope 为 左舷挂钩、右舷挂钩、船尾固定栓 之一；bonus -2 到 2（含晕船惩罚与合理行为奖励的净值）。"
     },
     {
       "name": "start_engine",
-      "description": "至少两处网绳割断后，调查员在驾驶室尝试启动引擎。arguments：who 调查员 id；skill 技能名，默认 驾驶(小型船舶)，无此技能可用守秘人认可的相关知识类技能；bonus -2 到 2。 同一轮最多尝试两次，引擎检定由插件执行。"
+      "description": "至少两处网绳割断后，调查员在驾驶室尝试启动引擎。甲板拖网战斗中，若本轮冲进驾驶室并启动，填 to=boat_cabin；追逐须先抵达。arguments：who 调查员 id；skill 技能名，默认 驾驶(小型船舶)，无此技能可用守秘人认可的相关知识类技能；bonus -2 到 2。 同一轮最多尝试两次，引擎检定由插件执行。"
     },
     {
       "name": "calm",
@@ -53,7 +53,8 @@
     "statue": false,
     "escaped": false,
     "engine_round": "",
-    "round_tries": 0
+    "round_tries": 0,
+    "recovered": []
   },
   "tests": [
     {
@@ -290,7 +291,10 @@
       "dice": [],
       "checks": [],
       "expected_state": {
-        "seasick": []
+        "seasick": [],
+        "recovered": [
+          "lin_xiao"
+        ]
       },
       "expected_effects": [
         {
@@ -767,6 +771,74 @@
         "escaped": false
       },
       "expected_effects": [],
+      "expected_panels": null
+    },
+    {
+      "name": "甲板拖网战斗中冲到驾驶室启动",
+      "event": {
+        "hook": "action",
+        "action": "start_engine",
+        "arguments": {
+          "who": "zhao_haifeng",
+          "to": "boat_cabin"
+        }
+      },
+      "state": {
+        "seasick": [],
+        "rested": [],
+        "cut": [
+          "左舷挂钩",
+          "船尾固定栓"
+        ],
+        "engine_tries": 1,
+        "incense": false,
+        "statue": false,
+        "escaped": false
+      },
+      "context": {
+        "investigators": [
+          {
+            "id": "zhao_haifeng",
+            "location": "boat_deck"
+          }
+        ],
+        "flags": {
+          "net_cast": true
+        },
+        "acting": "zhao_haifeng",
+        "encounter": {
+          "id": "net",
+          "round": 3,
+          "source_event": "e_net",
+          "mode": "fight",
+          "participants": [
+            {
+              "id": "zhao_haifeng",
+              "presence": "in"
+            }
+          ]
+        }
+      },
+      "dice": [],
+      "checks": [
+        false,
+        true
+      ],
+      "expected_state": {
+        "engine_tries": 3,
+        "escaped": true,
+        "round_tries": 2
+      },
+      "expected_effects": [
+        {
+          "kind": "note",
+          "text": "引擎轰鸣起来，螺旋桨绞断了剩下的网绳。"
+        },
+        {
+          "kind": "flag",
+          "key": "escaped_reef"
+        }
+      ],
       "expected_panels": null
     }
   ]

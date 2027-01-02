@@ -242,6 +242,7 @@ locations:
   aliases:
   - 鱼市
   - 夜市仔
+  art: night_market
   public: true
   scene_root: true
   outdoors: true
@@ -653,157 +654,238 @@ interior_reviews:
     source: c7d55fc850b99bf211dcb5d40cb27b6e8b3e513f6cffb9d790470a4a3f5ea74e
     reason: 现有平面图已经有石坡尾工地和老张的看守室，看守室里放着沙袋、水泥袋和老张。坞底、北侧石台阶、东岸坍塌的驳岸和箱涵入口围挡都是露天工地的一部分，原文给的是进入方法和检定（敏捷、潜行、攀爬），已作为可调查项和通往
       drain_tunnel 的现有通路保留。原文没写别的室内空间，现有平面图已经覆盖。
-
 geography:
   title: 石头屿
   subtitle: 闽南沿海 · 2009
   minutes_across: 33
   places:
   - place: shipowei
-    at: [0.13, 0.12]
+    at:
+    - 0.13
+    - 0.12
     glyph: other
   - place: drain_tunnel
-    at: [0.24, 0.19]
+    at:
+    - 0.24
+    - 0.19
     glyph: other
   - place: ruan_home
-    at: [0.81, 0.16]
+    at:
+    - 0.81
+    - 0.16
     glyph: house
   - place: music_square
-    at: [0.46, 0.32]
+    at:
+    - 0.46
+    - 0.32
     glyph: street
   - place: huang_home
-    at: [0.82, 0.44]
+    at:
+    - 0.82
+    - 0.44
     glyph: house
   - place: night_market
-    at: [0.19, 0.53]
+    at:
+    - 0.19
+    - 0.53
     glyph: street
   - place: library
-    at: [0.48, 0.66]
+    at:
+    - 0.48
+    - 0.66
     glyph: public
   - place: ocean_park
-    at: [0.52, 0.89]
+    at:
+    - 0.52
+    - 0.89
     glyph: ruin
   - place: player_home
-    at: [0.13, 0.85]
+    at:
+    - 0.13
+    - 0.85
     glyph: house
   ways:
   - id: shipowei_night_market
     kind: main
     points:
-    - [0.13, 0.13]
-    - [0.07, 0.2]
-    - [0.06, 0.32]
-    - [0.1, 0.44]
-    - [0.18, 0.51]
+    - - 0.13
+      - 0.13
+    - - 0.07
+      - 0.2
+    - - 0.06
+      - 0.32
+    - - 0.1
+      - 0.44
+    - - 0.18
+      - 0.51
     passage: shipowei__night_market
   - id: drain_opening
     kind: path
     points:
-    - [0.15, 0.13]
-    - [0.19, 0.17]
-    - [0.23, 0.19]
+    - - 0.15
+      - 0.13
+    - - 0.19
+      - 0.17
+    - - 0.23
+      - 0.19
     passage: shipowei__drain_tunnel
   - id: night_market_music_square
     kind: main
     points:
-    - [0.2, 0.51]
-    - [0.24, 0.42]
-    - [0.32, 0.35]
-    - [0.44, 0.32]
+    - - 0.2
+      - 0.51
+    - - 0.24
+      - 0.42
+    - - 0.32
+      - 0.35
+    - - 0.44
+      - 0.32
     passage: night_market__music_square
   - id: night_market_library
     kind: lane
     points:
-    - [0.2, 0.56]
-    - [0.22, 0.62]
-    - [0.3, 0.66]
-    - [0.45, 0.66]
+    - - 0.2
+      - 0.56
+    - - 0.22
+      - 0.62
+    - - 0.3
+      - 0.66
+    - - 0.45
+      - 0.66
     passage: night_market__library
   - id: music_square_library
     kind: lane
     points:
-    - [0.44, 0.35]
-    - [0.38, 0.45]
-    - [0.37, 0.55]
-    - [0.42, 0.63]
-    - [0.47, 0.65]
+    - - 0.44
+      - 0.35
+    - - 0.38
+      - 0.45
+    - - 0.37
+      - 0.55
+    - - 0.42
+      - 0.63
+    - - 0.47
+      - 0.65
     passage: music_square__library
   - id: music_square_ruan_home
     kind: lane
     points:
-    - [0.5, 0.31]
-    - [0.54, 0.22]
-    - [0.62, 0.17]
-    - [0.79, 0.16]
+    - - 0.5
+      - 0.31
+    - - 0.54
+      - 0.22
+    - - 0.62
+      - 0.17
+    - - 0.79
+      - 0.16
     passage: music_square__ruan_home
   - id: ruan_home_huang_home
     kind: lane
     points:
-    - [0.83, 0.19]
-    - [0.87, 0.28]
-    - [0.86, 0.37]
-    - [0.83, 0.43]
+    - - 0.83
+      - 0.19
+    - - 0.87
+      - 0.28
+    - - 0.86
+      - 0.37
+    - - 0.83
+      - 0.43
     passage: ruan_home__huang_home
   - id: library_huang_home
     kind: lane
     points:
-    - [0.49, 0.64]
-    - [0.5, 0.55]
-    - [0.58, 0.48]
-    - [0.8, 0.45]
+    - - 0.49
+      - 0.64
+    - - 0.5
+      - 0.55
+    - - 0.58
+      - 0.48
+    - - 0.8
+      - 0.45
     passage: library__huang_home
   - id: huang_home_ocean_park
     kind: lane
     points:
-    - [0.84, 0.47]
-    - [0.86, 0.6]
-    - [0.81, 0.75]
-    - [0.7, 0.86]
-    - [0.55, 0.89]
+    - - 0.84
+      - 0.47
+    - - 0.86
+      - 0.6
+    - - 0.81
+      - 0.75
+    - - 0.7
+      - 0.86
+    - - 0.55
+      - 0.89
     passage: huang_home__ocean_park
   - id: library_ocean_park
     kind: lane
     points:
-    - [0.47, 0.68]
-    - [0.39, 0.76]
-    - [0.37, 0.84]
-    - [0.49, 0.89]
+    - - 0.47
+      - 0.68
+    - - 0.39
+      - 0.76
+    - - 0.37
+      - 0.84
+    - - 0.49
+      - 0.89
     passage: library__ocean_park
   - id: player_home_library
     kind: lane
     points:
-    - [0.46, 0.67]
-    - [0.38, 0.7]
-    - [0.25, 0.76]
-    - [0.14, 0.84]
+    - - 0.46
+      - 0.67
+    - - 0.38
+      - 0.7
+    - - 0.25
+      - 0.76
+    - - 0.14
+      - 0.84
     passage: player_home__library
   regions:
   - kind: water
     shape:
-    - [0.02, 0.04]
-    - [0.27, 0.03]
-    - [0.31, 0.14]
-    - [0.27, 0.23]
-    - [0.14, 0.24]
-    - [0.03, 0.18]
+    - - 0.02
+      - 0.04
+    - - 0.27
+      - 0.03
+    - - 0.31
+      - 0.14
+    - - 0.27
+      - 0.23
+    - - 0.14
+      - 0.24
+    - - 0.03
+      - 0.18
     near: shipowei
   houses:
   - along: night_market_music_square
-    span: [0.05, 0.8]
+    span:
+    - 0.05
+    - 0.8
     density: dense
   - along: shipowei_night_market
-    span: [0.5, 0.95]
+    span:
+    - 0.5
+    - 0.95
     density: dense
   - along: music_square_ruan_home
-    span: [0.4, 0.95]
+    span:
+    - 0.4
+    - 0.95
     density: dense
   - along: ruan_home_huang_home
-    span: [0.1, 0.9]
+    span:
+    - 0.1
+    - 0.9
     density: dense
   - along: library_huang_home
-    span: [0.3, 0.9]
+    span:
+    - 0.3
+    - 0.9
   - along: player_home_library
-    span: [0.3, 0.9]
+    span:
+    - 0.3
+    - 0.9
   basis: 地点位置和路的走向照原书地图「我们常去的地方」，原图近似正方形，按比例换算到宽图上。排水通道按原文放在石坡尾坞底排洪箱涵旁。有电脑的伙伴家原图没有，按通路只连少儿图书馆推算，放在图书馆西南。
 plans:
 - building: shipowei
@@ -819,30 +901,128 @@ plans:
     AutoKeeper 补充。
   layout:
     rooms:
-    - {place: shipowei, x: 10, y: 10, w: 40, h: 30}
-    - {place: shipowei_guardroom, x: 50, y: 34, w: 3, h: 3}
+    - place: shipowei
+      x: 10
+      y: 10
+      w: 40
+      h: 30
+    - place: shipowei_guardroom
+      x: 50
+      y: 34
+      w: 3
+      h: 3
     doors:
-    - {passage: shipowei__night_market, at: [14, 40], width: 2, main: true}
-    - {passage: shipowei__drain_tunnel, at: [44, 40], width: 2}
-    - {passage: shipowei__guardroom, at: [50, 35.5]}
+    - passage: shipowei__night_market
+      at:
+      - 14
+      - 40
+      width: 2
+      main: true
+    - passage: shipowei__drain_tunnel
+      at:
+      - 44
+      - 40
+      width: 2
+    - passage: shipowei__guardroom
+      at:
+      - 50
+      - 35.5
     windows:
-    - {room: shipowei_guardroom, at: [51.5, 34]}
+    - room: shipowei_guardroom
+      at:
+      - 51.5
+      - 34
     fixtures:
-    - {room: shipowei, feature: 警戒线, label: 警戒线, sketch: mark, x: 16, y: 37.5, w: 26, h: 0.5}
-    - {room: shipowei, feature: 排洪箱涵入口的围挡, label: 箱涵入口围挡, x: 41.5, y: 33, w: 5, h: 1.5}
-    - {room: shipowei, feature: 北侧石台阶, label: 北侧石台阶, sketch: path, x: 26, y: 10.5, w: 3, h: 5}
-    - {room: shipowei, feature: 东岸坍塌的驳岸, label: 坍塌的驳岸, sketch: area, x: 47, y: 18, w: 2.5, h: 10}
-    - {room: shipowei, feature: 坞底淤泥, label: 坞底淤泥, sketch: area, x: 20, y: 18, w: 20, h: 12}
-    - {room: shipowei, feature: 散落的撬棍和钢筋, label: 撬棍和钢筋, sketch: clutter, x: 12, y: 28, w: 4, h: 2}
-    - {room: shipowei, feature: 旁街的杂货铺和理发店, label: 杂货铺理发店, sketch: area, outside: true, x: 14, y: 7.5,
-      w: 8, h: 2}
-    - {room: shipowei_guardroom, feature: 水泥袋, label: 水泥袋, sketch: boxes, x: 51, y: 36, w: 1.4, h: 0.8}
-    - {room: shipowei_guardroom, feature: 沙袋, label: 沙袋, sketch: boxes, x: 52.2, y: 34.6, w: 0.7, h: 1.2}
-    - {room: shipowei_guardroom, feature: 看守室的窗口, label: 窗口, sketch: window, x: 51, y: 34.1, w: 1, h: 0.3}
+    - room: shipowei
+      feature: 警戒线
+      label: 警戒线
+      sketch: mark
+      x: 16
+      y: 37.5
+      w: 26
+      h: 0.5
+    - room: shipowei
+      feature: 排洪箱涵入口的围挡
+      label: 箱涵入口围挡
+      x: 41.5
+      y: 33
+      w: 5
+      h: 1.5
+    - room: shipowei
+      feature: 北侧石台阶
+      label: 北侧石台阶
+      sketch: path
+      x: 26
+      y: 10.5
+      w: 3
+      h: 5
+    - room: shipowei
+      feature: 东岸坍塌的驳岸
+      label: 坍塌的驳岸
+      sketch: area
+      x: 47
+      y: 18
+      w: 2.5
+      h: 10
+    - room: shipowei
+      feature: 坞底淤泥
+      label: 坞底淤泥
+      sketch: area
+      x: 20
+      y: 18
+      w: 20
+      h: 12
+    - room: shipowei
+      feature: 散落的撬棍和钢筋
+      label: 撬棍和钢筋
+      sketch: clutter
+      x: 12
+      y: 28
+      w: 4
+      h: 2
+    - room: shipowei
+      feature: 旁街的杂货铺和理发店
+      label: 杂货铺理发店
+      sketch: area
+      outside: true
+      x: 14
+      y: 7.5
+      w: 8
+      h: 2
+    - room: shipowei_guardroom
+      feature: 水泥袋
+      label: 水泥袋
+      sketch: boxes
+      x: 51
+      y: 36
+      w: 1.4
+      h: 0.8
+    - room: shipowei_guardroom
+      feature: 沙袋
+      label: 沙袋
+      sketch: boxes
+      x: 52.2
+      y: 34.6
+      w: 0.7
+      h: 1.2
+    - room: shipowei_guardroom
+      feature: 看守室的窗口
+      label: 窗口
+      sketch: window
+      x: 51
+      y: 34.1
+      w: 1
+      h: 0.3
     sides:
-    - {side: n, faces: 老街杂货铺和理发店}
-    - {side: s, faces: 去夜市的路, way: shipowei_night_market}
-    - {side: e, faces: 东岸与排水口小路, way: drain_opening}
-    - {side: w, faces: 老城区旧街}
+    - side: n
+      faces: 老街杂货铺和理发店
+    - side: s
+      faces: 去夜市的路
+      way: shipowei_night_market
+    - side: e
+      faces: 东岸与排水口小路
+      way: drain_opening
+    - side: w
+      faces: 老城区旧街
     basis: 原书没有平面图，照原文描述：石坡尾是露天清淤工地（北侧石台阶、东岸坍塌驳岸、坞底淤泥、排洪箱涵入口），来路在西南、排水口在东南，按全镇地图定方位；看守室的位置、大小和门窗是 AutoKeeper
       补的，放在工地东南角外，窗朝北对着东岸，门开向工地。

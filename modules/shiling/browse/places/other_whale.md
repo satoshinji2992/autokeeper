@@ -5,22 +5,22 @@
 ```yaml
 id: other_whale
 name: 彼岸·鲸鱼堡垒
-read_aloud: 格林伍德宅邸的位置上卧着一座巨大的鲸鱼堡垒。窗户是鲸鱼的眼睛，门廊是一张张开的嘴，内部是湿滑粘腻的细胞墙。一条铁轨穿过鲸尾，一直连到天际。
-keeper: 进入时听到外面的汽笛声，剧院停在铁轨上（可由此登上剧院）。
+read_aloud: 一头巨鲸化成的堡垒。门廊是张开的嘴，窗户是鲸的眼睛，墙壁是湿滑的细胞组织。一条铁轨穿过鲸尾，伸向天际。
+keeper: 彼岸里的格林伍德宅邸。进入时听到火车汽笛，剧院正停在铁轨上，可以登车。
 features:
-- 张开的嘴
-- 细胞墙
+- 鲸嘴门廊
+- 鲸眼窗
 - 鲸尾的铁轨
 art: other_whale
-within: other_side
+within: the_other
 outdoors: false
 ground: building
 views:
-- key: whale_mouth
-  label: 鲸鱼堡垒的嘴
+- key: whale_fortress_tail
+  label: 鲸鱼堡垒
   features:
-  - 张开的嘴
+  - 鲸嘴门廊
+  - 鲸眼窗
   - 鲸尾的铁轨
-  - 细胞墙
-  prompt: 一座巨大的鲸鱼堡垒，窗户是一只只鲸鱼的眼睛，门廊是一张张开的嘴，嘴里是湿滑粘腻的细胞墙；一条铁轨穿过鲸尾，一直连到天际。
+  prompt: 一头巨鲸化成的堡垒，张开的鲸嘴是门廊，鲸眼是窗户，墙面是湿滑的细胞组织，一条铁轨穿过鲸尾伸向天际
 ```

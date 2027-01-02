@@ -30,7 +30,7 @@ clues:
 - c_may_troy
 gates:
   c_may_life:
-    skill: 取悦
+    skill: 魅惑
 location: ledbetter_house
 portrait: may
 important: true

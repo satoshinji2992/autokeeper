@@ -40,7 +40,7 @@ events:
   - id: e_sirens
     title: 警笛
     when: flag:gate_closed & !flag:taken_to_station
-    where: cora_house
+    where: cora_basement
     read_aloud: 科拉的尸体倒了下去，那怪异的蓝光从地下室里消失了。你们还没弄清发生了什么，远处就传来了警笛声，越来越近。
     text: 警察赶到，问一些很难回答的问题。说服是唯一能让警官相信调查员没犯下这些暴行的社交技能，但他们仍会被带去警局问话（守秘人设 taken_to_station）。侦查成功会发现警察的制服看起来奇怪地陌生。
     present:

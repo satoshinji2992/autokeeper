@@ -12,7 +12,6 @@ voice: 小声，怯生生
 goal: 有人陪她玩，等妈妈好起来
 knows:
 - 父亲死了，妈妈病倒了
-location: manor
 portrait: daughter
 called: 黑裙子的小女孩
 ```

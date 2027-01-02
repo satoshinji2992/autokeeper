@@ -50,6 +50,15 @@ stats:
 important: true
 called: 画眼线的瘦高青年
 attacks:
-- 格斗(斗殴) 80%，伤害 1D3+DB
-- 格斗(斧) 80%，伤害 1D8+2+DB
+- skill: 格斗(斗殴)
+  damage: 1D3+DB
+  name: 徒手
+  value: 80
+  natural: true
+- skill: 格斗(斧)
+  damage: 1D8+2+DB
+  impale: true
+  name: 斧
+  value: 80
+  natural: false
 ```

@@ -5,19 +5,19 @@
 ```yaml
 id: other_home
 name: 彼岸·特工的家
-read_aloud: 家比记忆里更像你想象中的样子。家人其乐融融，伴侣轻吻了你一下，一边收拾行李一边问：“我们什么时候前往那里？”
-keeper: 再会亚当森的敲门声从这里引入彼岸（见事件）。
+read_aloud: 家比记忆中更好，一切都恰到好处。家人其乐融融，伴侣轻吻你，正收拾着行李：「我们什么时候前往那里？」语气里满是激动。
+keeper: 「再会亚当森」在这里发生（事件 e_adamson_other）。
 features:
-- 门口
-- 收拾中的行李
+- 收拾好的行李
+- 家门
 art: other_home
-within: other_side
+within: the_other
 outdoors: false
 ground: building
 views:
 - key: other_home_luggage
-  label: 收拾中的行李
+  label: 收拾好的行李
   features:
-  - 收拾中的行李
-  prompt: 温馨明亮的家中，客厅地上摊开几只行李箱，衣物叠了一半，像一家人正准备出远门。
+  - 收拾好的行李
+  prompt: 温馨整洁的家，门边摆着收拾到一半的行李箱，衣物叠得整整齐齐，暖色灯光
 ```

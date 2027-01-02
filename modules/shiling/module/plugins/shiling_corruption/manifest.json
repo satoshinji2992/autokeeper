@@ -1,0 +1,1059 @@
+{
+  "id": "shiling_corruption",
+  "name": "腐化值",
+  "description": "按《失灵》原文记录特工的个体腐化（不公开），加上环境腐化与夜晚时间腐化得出有效腐化值，维护幻象阈值标记 corr_N（有效腐化≥N）和 self_25/self_50（个体腐化>25/>50）。",
+  "api_version": 1,
+  "version": "0.2.0",
+  "hooks": [
+    "start",
+    "turn",
+    "visit",
+    "action",
+    "clue",
+    "ending",
+    "answer"
+  ],
+  "capabilities": [
+    "flag",
+    "delay",
+    "sanity",
+    "skill",
+    "dice",
+    "regain",
+    "prompt"
+  ],
+  "actions": [
+    {
+      "name": "adjust",
+      "description": "原文写明个体腐化增减而插件未自动记录时调用（事件、心想事成 +2、识别幻象成功 -2 / 失败 +2、传递黄衣之王、药物临时 -5 等）。arguments: {amount: 整数 -20 到 20, why: 文字}"
+    },
+    {
+      "name": "read_kiy",
+      "before_time": true,
+      "description": "特工决定完整阅读红皮无名小书时调用。须已找到且原件在场，或本人正携带原件。先问玩家自选哪一项艺术专攻，arguments.art 只填专攻名，不写“艺术”及括号。阅读另计 60 分钟，普通耗时不要再算这段时间。中断不算读完。"
+    }
+  ],
+  "commands": [],
+  "flags": {
+    "corr_4": "有效腐化值 ≥4",
+    "corr_7": "有效腐化值 ≥7",
+    "corr_10": "有效腐化值 ≥10",
+    "corr_15": "有效腐化值 ≥15",
+    "corr_16": "有效腐化值 ≥16",
+    "corr_17": "有效腐化值 ≥17",
+    "corr_20": "有效腐化值 ≥20",
+    "corr_21": "有效腐化值 ≥21",
+    "corr_25": "有效腐化值 ≥25",
+    "corr_30": "有效腐化值 ≥30",
+    "corr_35": "有效腐化值 ≥35",
+    "corr_40": "有效腐化值 ≥40",
+    "self_25": "个体腐化值 >25",
+    "self_50": "个体腐化值 >50"
+  },
+  "initial": {
+    "self": 1,
+    "days": 0,
+    "seen": [],
+    "on": []
+  },
+  "tracks": [],
+  "rules": [],
+  "rules_text": "个体腐化初始 1；调查中每过一天 +3；第一次目击黄印 +4；第一次进入剧院 +6；进入闹钟酒吧、地窖、格林伍德宅邸各 +1。有效腐化 = 个体 + 环境（亚当森住所 3、皮特办公室 3、闹钟酒吧与地窖 5、格林伍德宅邸 10、吉姆的卧室 15、剧院与彼岸 30）+ 夜晚 10（18:00–06:00，剧院与彼岸不加）。\n原文第 37 页。发现红皮无名小书 c_kiy_book 或拿走原件 king_in_yellow 不计阅读。read_kiy 完成时，所选艺术专攻和非自然知识各增长 5，理智损失 1D4+2，个体腐化增加 8。只结算一次。\n原文第 55 页。单人尾声由插件结算，勿手动重复发放。广播中断 broadcast_cut 奖励 1D6，特工阻止演出 end_stopped 奖励 2D6。每项用同一笔骰恢复理智并减去等量个体腐化。找到原书而未读另减 1D8 个体腐化。",
+  "serves": null,
+  "tests": [
+    {
+      "name": "开局午夜在家",
+      "event": {
+        "hook": "start"
+      },
+      "state": {
+        "self": 1,
+        "days": 0,
+        "seen": [],
+        "on": []
+      },
+      "context": {
+        "location": "agent_home",
+        "minutes": 0
+      },
+      "dice": [],
+      "checks": [],
+      "expected_state": {
+        "self": 1,
+        "eff": 11
+      },
+      "expected_effects": [
+        {
+          "kind": "flag",
+          "key": "corr_4"
+        },
+        {
+          "kind": "flag",
+          "key": "corr_7"
+        },
+        {
+          "kind": "flag",
+          "key": "corr_10"
+        }
+      ],
+      "expected_panels": null,
+      "expected_rule": null,
+      "expected_dice": null
+    },
+    {
+      "name": "白天第一次进酒吧",
+      "event": {
+        "hook": "visit"
+      },
+      "state": {
+        "self": 1,
+        "days": 0,
+        "seen": [],
+        "on": []
+      },
+      "context": {
+        "location": "alarm_bar",
+        "minutes": 600
+      },
+      "dice": [],
+      "checks": [],
+      "expected_state": {
+        "self": 2,
+        "eff": 7
+      },
+      "expected_effects": [
+        {
+          "kind": "flag",
+          "key": "corr_4"
+        },
+        {
+          "kind": "flag",
+          "key": "corr_7"
+        }
+      ],
+      "expected_panels": null,
+      "expected_rule": null,
+      "expected_dice": null
+    },
+    {
+      "name": "第一次看见黄印",
+      "event": {
+        "hook": "clue",
+        "clue": "c_invitation",
+        "title": "第二张纸条：邀请函"
+      },
+      "state": {
+        "self": 1,
+        "days": 0,
+        "seen": [],
+        "on": [
+          "corr_4"
+        ]
+      },
+      "context": {
+        "location": "adamson_bedroom",
+        "minutes": 600
+      },
+      "dice": [],
+      "checks": [],
+      "expected_state": {
+        "self": 5,
+        "eff": 8
+      },
+      "expected_effects": [
+        {
+          "kind": "flag",
+          "key": "corr_7"
+        }
+      ],
+      "expected_panels": null,
+      "expected_rule": null,
+      "expected_dice": null
+    },
+    {
+      "name": "药物临时降低腐化",
+      "event": {
+        "hook": "action",
+        "action": "adjust",
+        "arguments": {
+          "amount": -5,
+          "why": "精神抑制类药物"
+        }
+      },
+      "state": {
+        "self": 10,
+        "days": 0,
+        "seen": [],
+        "on": [
+          "corr_4",
+          "corr_7",
+          "corr_10"
+        ]
+      },
+      "context": {
+        "location": "agent_home",
+        "minutes": 600
+      },
+      "dice": [],
+      "checks": [],
+      "expected_state": {
+        "self": 5,
+        "eff": 5
+      },
+      "expected_effects": [
+        {
+          "kind": "flag",
+          "key": "corr_7",
+          "on": false
+        },
+        {
+          "kind": "flag",
+          "key": "corr_10",
+          "on": false
+        }
+      ],
+      "expected_panels": null,
+      "expected_rule": null,
+      "expected_dice": null
+    },
+    {
+      "name": "超出范围的调整被忽略",
+      "event": {
+        "hook": "action",
+        "action": "adjust",
+        "arguments": {
+          "amount": 50,
+          "why": "错误"
+        }
+      },
+      "state": {
+        "self": 5,
+        "days": 0,
+        "seen": [],
+        "on": [
+          "corr_4"
+        ]
+      },
+      "context": {
+        "location": "agent_home",
+        "minutes": 600
+      },
+      "dice": [],
+      "checks": [],
+      "expected_state": {
+        "self": 5,
+        "eff": 5
+      },
+      "expected_effects": [],
+      "expected_panels": null,
+      "expected_rule": null,
+      "expected_dice": null
+    },
+    {
+      "name": "过了一天",
+      "event": {
+        "hook": "turn"
+      },
+      "state": {
+        "self": 1,
+        "days": 0,
+        "seen": [],
+        "on": []
+      },
+      "context": {
+        "location": "agent_home",
+        "minutes": 2040
+      },
+      "dice": [],
+      "checks": [],
+      "expected_state": {
+        "self": 4,
+        "days": 1,
+        "eff": 4
+      },
+      "expected_effects": [
+        {
+          "kind": "flag",
+          "key": "corr_4"
+        }
+      ],
+      "expected_panels": null,
+      "expected_rule": null,
+      "expected_dice": null
+    },
+    {
+      "name": "第一次进剧院",
+      "event": {
+        "hook": "visit"
+      },
+      "state": {
+        "self": 20,
+        "days": 0,
+        "seen": [],
+        "on": [
+          "corr_4",
+          "corr_7",
+          "corr_10",
+          "corr_15",
+          "corr_16",
+          "corr_17",
+          "corr_20"
+        ]
+      },
+      "context": {
+        "location": "teatro_corridor",
+        "minutes": 1380
+      },
+      "dice": [],
+      "checks": [],
+      "expected_state": {
+        "self": 26,
+        "eff": 56
+      },
+      "expected_effects": [
+        {
+          "kind": "flag",
+          "key": "corr_21"
+        },
+        {
+          "kind": "flag",
+          "key": "corr_25"
+        },
+        {
+          "kind": "flag",
+          "key": "corr_30"
+        },
+        {
+          "kind": "flag",
+          "key": "corr_35"
+        },
+        {
+          "kind": "flag",
+          "key": "corr_40"
+        },
+        {
+          "kind": "flag",
+          "key": "self_25"
+        }
+      ],
+      "expected_panels": null,
+      "expected_rule": null,
+      "expected_dice": null
+    },
+    {
+      "name": "找到原书，未读不涨腐化",
+      "event": {
+        "hook": "clue",
+        "clue": "c_kiy_book"
+      },
+      "context": {
+        "turn": 8,
+        "minutes": 600,
+        "location": "agent_home",
+        "acting": "agent",
+        "items": {
+          "king_in_yellow": "agent"
+        },
+        "clues": [
+          "c_kiy_book"
+        ]
+      },
+      "state": {
+        "self": 1
+      },
+      "expected_state": {
+        "self": 1,
+        "seen": []
+      },
+      "expected_effects": [],
+      "dice": []
+    },
+    {
+      "name": "已找到且书在吉姆房内，可当场阅读",
+      "event": {
+        "hook": "action",
+        "action": "read_kiy",
+        "timed": true,
+        "arguments": {
+          "art": "绘画"
+        }
+      },
+      "context": {
+        "turn": 8,
+        "minutes": 600,
+        "location": "jim_room",
+        "acting": "agent",
+        "items": {
+          "king_in_yellow": "jim_room"
+        },
+        "clues": [
+          "c_kiy_book"
+        ]
+      },
+      "state": {},
+      "expected_state": {
+        "reading": {
+          "who": "agent",
+          "turn": 8,
+          "start": 600,
+          "art": "绘画"
+        }
+      },
+      "expected_effects": [
+        {
+          "kind": "delay",
+          "minutes": 60
+        }
+      ],
+      "dice": []
+    },
+    {
+      "name": "带走原件后在家阅读",
+      "event": {
+        "hook": "action",
+        "action": "read_kiy",
+        "timed": true,
+        "arguments": {
+          "art": "绘画"
+        }
+      },
+      "context": {
+        "turn": 8,
+        "minutes": 600,
+        "location": "agent_home",
+        "acting": "agent",
+        "items": {
+          "king_in_yellow": "agent"
+        },
+        "clues": [
+          "c_kiy_book"
+        ]
+      },
+      "state": {},
+      "expected_state": {
+        "reading": {
+          "who": "agent",
+          "turn": 8,
+          "start": 600,
+          "art": "绘画"
+        }
+      },
+      "expected_effects": [
+        {
+          "kind": "delay",
+          "minutes": 60
+        }
+      ],
+      "dice": []
+    },
+    {
+      "name": "书已留在别处",
+      "event": {
+        "hook": "action",
+        "action": "read_kiy",
+        "timed": true,
+        "arguments": {
+          "art": "绘画"
+        }
+      },
+      "context": {
+        "turn": 8,
+        "minutes": 600,
+        "location": "agent_home",
+        "acting": "agent",
+        "items": {
+          "king_in_yellow": "jim_room"
+        },
+        "clues": [
+          "c_kiy_book"
+        ]
+      },
+      "state": {},
+      "expected_state": {},
+      "expected_effects": [],
+      "dice": []
+    },
+    {
+      "name": "不能替玩家选择艺术专攻",
+      "event": {
+        "hook": "action",
+        "action": "read_kiy",
+        "timed": true,
+        "arguments": {}
+      },
+      "context": {
+        "turn": 8,
+        "minutes": 600,
+        "location": "agent_home",
+        "acting": "agent",
+        "items": {
+          "king_in_yellow": "agent"
+        },
+        "clues": [
+          "c_kiy_book"
+        ]
+      },
+      "state": {},
+      "expected_state": {},
+      "expected_effects": [],
+      "dice": []
+    },
+    {
+      "name": "读满一小时",
+      "event": {
+        "hook": "turn"
+      },
+      "context": {
+        "turn": 8,
+        "minutes": 660,
+        "location": "agent_home",
+        "acting": "agent",
+        "items": {
+          "king_in_yellow": "agent"
+        },
+        "clues": [
+          "c_kiy_book"
+        ]
+      },
+      "state": {
+        "reading": {
+          "who": "agent",
+          "turn": 8,
+          "start": 600,
+          "art": "绘画"
+        }
+      },
+      "expected_state": {
+        "self": 9,
+        "book_read": true
+      },
+      "expected_effects": [
+        {
+          "kind": "sanity",
+          "who": "agent",
+          "success": "1D4+2",
+          "failure": "1D4+2",
+          "sanity_kind": "非自然"
+        },
+        {
+          "kind": "skill",
+          "who": "agent",
+          "key": "艺术(绘画)",
+          "amount": 5
+        },
+        {
+          "kind": "skill",
+          "who": "agent",
+          "key": "非自然知识",
+          "amount": 5
+        },
+        {
+          "kind": "flag",
+          "key": "corr_4"
+        },
+        {
+          "kind": "flag",
+          "key": "corr_7"
+        }
+      ],
+      "dice": []
+    },
+    {
+      "name": "差一分钟，中断不生效",
+      "event": {
+        "hook": "turn"
+      },
+      "context": {
+        "turn": 8,
+        "minutes": 659,
+        "location": "agent_home",
+        "acting": "agent",
+        "items": {
+          "king_in_yellow": "agent"
+        },
+        "clues": [
+          "c_kiy_book"
+        ]
+      },
+      "state": {
+        "reading": {
+          "who": "agent",
+          "turn": 8,
+          "start": 600,
+          "art": "绘画"
+        }
+      },
+      "expected_state": {
+        "self": 1
+      },
+      "expected_effects": [],
+      "dice": []
+    },
+    {
+      "name": "下一拍逗留不算读完",
+      "event": {
+        "hook": "turn"
+      },
+      "context": {
+        "turn": 9,
+        "minutes": 721,
+        "location": "agent_home",
+        "acting": "agent",
+        "items": {
+          "king_in_yellow": "agent"
+        },
+        "clues": [
+          "c_kiy_book"
+        ]
+      },
+      "state": {
+        "reading": {
+          "who": "agent",
+          "turn": 8,
+          "start": 600,
+          "art": "绘画"
+        }
+      },
+      "expected_state": {
+        "self": 1
+      },
+      "expected_effects": [],
+      "dice": []
+    },
+    {
+      "name": "原件已交出，中断不生效",
+      "event": {
+        "hook": "turn"
+      },
+      "context": {
+        "turn": 8,
+        "minutes": 660,
+        "location": "agent_home",
+        "acting": "agent",
+        "items": {
+          "king_in_yellow": "friend"
+        },
+        "clues": [
+          "c_kiy_book"
+        ]
+      },
+      "state": {
+        "reading": {
+          "who": "agent",
+          "turn": 8,
+          "start": 600,
+          "art": "绘画"
+        }
+      },
+      "expected_state": {
+        "self": 1
+      },
+      "expected_effects": [],
+      "dice": []
+    },
+    {
+      "name": "重复翻阅不再获益",
+      "event": {
+        "hook": "action",
+        "action": "read_kiy",
+        "timed": true,
+        "arguments": {
+          "art": "绘画"
+        }
+      },
+      "context": {
+        "turn": 8,
+        "minutes": 600,
+        "location": "agent_home",
+        "acting": "agent",
+        "items": {
+          "king_in_yellow": "agent"
+        },
+        "clues": [
+          "c_kiy_book"
+        ]
+      },
+      "state": {
+        "book_read": true
+      },
+      "expected_state": {
+        "book_read": true
+      },
+      "expected_effects": [],
+      "dice": []
+    },
+    {
+      "name": "转播与演出都阻止，找到未读",
+      "event": {
+        "hook": "ending",
+        "ending": "end_stopped",
+        "flags": [
+          "broadcast_cut",
+          "jim_dead"
+        ],
+        "survivors": [
+          "agent"
+        ]
+      },
+      "context": {
+        "minutes": 600,
+        "location": "agent_home",
+        "investigators": [
+          {
+            "id": "agent"
+          }
+        ],
+        "clues": [
+          "c_kiy_book"
+        ]
+      },
+      "state": {
+        "self": 30,
+        "book_read": false
+      },
+      "expected_state": {
+        "self": 11,
+        "settled": {
+          "broadcast": 3,
+          "performance": 8,
+          "unread": 8
+        },
+        "eff": 11
+      },
+      "expected_effects": [
+        {
+          "kind": "regain",
+          "key": "san",
+          "who": "agent",
+          "amount": 11
+        }
+      ],
+      "dice": [
+        3,
+        2,
+        6,
+        8
+      ]
+    },
+    {
+      "name": "只阻止演出，读过不再减",
+      "event": {
+        "hook": "ending",
+        "ending": "end_stopped",
+        "flags": [
+          "jim_dead"
+        ],
+        "survivors": [
+          "agent"
+        ]
+      },
+      "context": {
+        "minutes": 600,
+        "location": "agent_home",
+        "investigators": [
+          {
+            "id": "agent"
+          }
+        ],
+        "clues": [
+          "c_kiy_book"
+        ]
+      },
+      "state": {
+        "self": 30,
+        "book_read": true
+      },
+      "expected_state": {
+        "self": 24,
+        "settled": {
+          "broadcast": 0,
+          "performance": 6,
+          "unread": 0
+        },
+        "eff": 24
+      },
+      "expected_effects": [
+        {
+          "kind": "regain",
+          "key": "san",
+          "who": "agent",
+          "amount": 6
+        }
+      ],
+      "dice": [
+        1,
+        5
+      ]
+    },
+    {
+      "name": "特工只切断转播，DG 镇压",
+      "event": {
+        "hook": "ending",
+        "ending": "end_dg",
+        "flags": [
+          "broadcast_cut",
+          "dg_stopped_rite"
+        ],
+        "survivors": [
+          "agent"
+        ]
+      },
+      "context": {
+        "minutes": 600,
+        "location": "agent_home",
+        "investigators": [
+          {
+            "id": "agent"
+          }
+        ],
+        "clues": []
+      },
+      "state": {
+        "self": 30,
+        "book_read": false
+      },
+      "expected_state": {
+        "self": 24,
+        "settled": {
+          "broadcast": 6,
+          "performance": 0,
+          "unread": 0
+        },
+        "eff": 24
+      },
+      "expected_effects": [
+        {
+          "kind": "regain",
+          "key": "san",
+          "who": "agent",
+          "amount": 6
+        }
+      ],
+      "dice": [
+        6
+      ]
+    },
+    {
+      "name": "转播已停但演出完成",
+      "event": {
+        "hook": "ending",
+        "ending": "end_rite_done",
+        "flags": [
+          "broadcast_cut",
+          "rite_done"
+        ],
+        "survivors": [
+          "agent"
+        ]
+      },
+      "context": {
+        "minutes": 600,
+        "location": "agent_home",
+        "investigators": [
+          {
+            "id": "agent"
+          }
+        ],
+        "clues": []
+      },
+      "state": {
+        "self": 30,
+        "book_read": false
+      },
+      "expected_state": {
+        "self": 25,
+        "settled": {
+          "broadcast": 5,
+          "performance": 0,
+          "unread": 0
+        },
+        "eff": 25
+      },
+      "expected_effects": [
+        {
+          "kind": "regain",
+          "key": "san",
+          "who": "agent",
+          "amount": 5
+        }
+      ],
+      "dice": [
+        5
+      ]
+    },
+    {
+      "name": "只找到原书，没有理智奖励",
+      "event": {
+        "hook": "ending",
+        "ending": "end_rite_done",
+        "flags": [
+          "rite_done"
+        ],
+        "survivors": [
+          "agent"
+        ]
+      },
+      "context": {
+        "minutes": 600,
+        "location": "agent_home",
+        "investigators": [
+          {
+            "id": "agent"
+          }
+        ],
+        "clues": [
+          "c_kiy_book"
+        ]
+      },
+      "state": {
+        "self": 30,
+        "book_read": false
+      },
+      "expected_state": {
+        "self": 23,
+        "settled": {
+          "broadcast": 0,
+          "performance": 0,
+          "unread": 7
+        },
+        "eff": 23
+      },
+      "expected_effects": [],
+      "dice": [
+        7
+      ]
+    },
+    {
+      "name": "没有达成任何奖励条件",
+      "event": {
+        "hook": "ending",
+        "ending": "end_dg",
+        "flags": [
+          "dg_stopped_rite"
+        ],
+        "survivors": [
+          "agent"
+        ]
+      },
+      "context": {
+        "minutes": 600,
+        "location": "agent_home",
+        "investigators": [
+          {
+            "id": "agent"
+          }
+        ],
+        "clues": []
+      },
+      "state": {
+        "self": 30,
+        "book_read": false
+      },
+      "expected_state": {
+        "self": 30,
+        "settled": {
+          "broadcast": 0,
+          "performance": 0,
+          "unread": 0
+        },
+        "eff": 30
+      },
+      "expected_effects": [],
+      "dice": []
+    },
+    {
+      "name": "退场不结算",
+      "event": {
+        "hook": "ending",
+        "ending": "end_stopped",
+        "flags": [
+          "broadcast_cut",
+          "jim_dead"
+        ],
+        "survivors": []
+      },
+      "context": {
+        "minutes": 600,
+        "location": "agent_home",
+        "investigators": [
+          {
+            "id": "agent"
+          }
+        ],
+        "clues": [
+          "c_kiy_book"
+        ]
+      },
+      "state": {
+        "self": 30,
+        "book_read": false
+      },
+      "expected_state": {
+        "self": 30
+      },
+      "expected_effects": [],
+      "dice": []
+    },
+    {
+      "name": "单人稿不能把全桌成果归给仅存一席",
+      "event": {
+        "hook": "ending",
+        "ending": "end_stopped",
+        "flags": [
+          "broadcast_cut",
+          "jim_dead"
+        ],
+        "survivors": [
+          "agent"
+        ]
+      },
+      "context": {
+        "minutes": 600,
+        "location": "agent_home",
+        "investigators": [
+          {
+            "id": "agent"
+          },
+          {
+            "id": "other"
+          }
+        ],
+        "clues": [
+          "c_kiy_book"
+        ]
+      },
+      "state": {
+        "self": 30,
+        "book_read": false
+      },
+      "expected_state": {
+        "self": 30
+      },
+      "expected_effects": [],
+      "dice": []
+    },
+    {
+      "name": "叶片自选艺术",
+      "event": {
+        "hook": "answer",
+        "who": "nora",
+        "prompt": "leaf_art",
+        "value": "素描"
+      },
+      "state": {
+        "self": 9,
+        "seen": [
+          "clue_c_kabachi_pages"
+        ]
+      },
+      "expected_effects": [
+        {
+          "kind": "skill",
+          "who": "nora",
+          "key": "艺术(素描)",
+          "amount": 5
+        }
+      ]
+    }
+  ]
+}

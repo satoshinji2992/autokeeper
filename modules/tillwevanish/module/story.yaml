@@ -112,6 +112,7 @@ events:
     where: lab
     fight: [eberhard]
     sanity: 1/1D6
+    sanity_kind: factory_fire
     read_aloud: 艾伯哈德张开双手，实验室里的空气一下子烧了起来——在场的其他人一个接一个变成火炬。
     stakes:
       - {when: "dead:eberhard", flags: [eberhard_dead, finale_survived], note: 艾伯哈德死了}

@@ -136,6 +136,7 @@ Till We Vanish
 - [module.yaml](module/module.yaml)
 - [people.yaml](module/people.yaml)
 - [places.yaml](module/places.yaml)
+- [plugins](module/plugins)
 - [situation.yaml](module/situation.yaml)
 - [story.yaml](module/story.yaml)
 

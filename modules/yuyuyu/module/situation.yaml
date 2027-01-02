@@ -93,12 +93,16 @@ mechanics:
   plugin: transformation
   runs: 插件
 - name: 闸门失败尝试
-  rules: 每轮失败的封堵尝试额外损失 1 小时；可选每三次失败暗骰 1D3，结果为 1 时遭遇 1 只巡逻深潜者。时间推进由守秘人执行。
+  rules: 每轮失败的封堵尝试额外损失 1 小时；可选每三次失败暗骰 1D3，结果为 1 时遭遇 1 只巡逻深潜者。检定、额外时间和巡逻标记由 gate_attempt 结算。
   why: 原书第 13 页
   plugin: transformation
   runs: 插件
+- name: 小学生的特长和玩具
+  rules: 由本人选择特长及何时使用玩具。彻底丢失前要给挽救机会，确实失去后调用 lost_toy。
+  plugin: pupil
+  runs: 插件
 - name: 小学生调查员规则
-  rules: 关键玩具、一起上、小个子、不被当回事、疯跑、告状风险，见守秘人须知全文。
+  rules: 一起上、小个子、不被当回事、疯跑、告状风险，见守秘人须知全文。
   why: 原书第 15-16 页
   runs: 守秘人
 preparation:

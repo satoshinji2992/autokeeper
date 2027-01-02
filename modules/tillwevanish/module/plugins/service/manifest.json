@@ -1,0 +1,47 @@
+{
+  "id": "service",
+  "version": "1.0.0",
+  "name": "特殊勤务",
+  "description": "仅目击针对人类的极端暴力且无明显超自然因素时，裁定者显式填写 sanity_kind=human_violence。其他惊吓不得归入此类。",
+  "public": "增加 100 点兴趣点，开局扣除 3D10 幸运并领用配枪。目击非神话因素造成的人类极端暴力时，理智只扣相应骰式的最低值。",
+  "creation": {
+    "extra_interest": 100,
+    "issued": {
+      "瓦尔特 PPK 配枪（握柄刻着奇怪的花纹）": {
+        "skill": "射击(手枪)", "damage": "1D8", "firearm": true, "impale": true,
+        "capacity": 8, "loaded": 8, "range": 15, "shots": 1, "volley": 3,
+        "malfunction": 99, "mechanism": "auto", "loading": "magazine"
+      }
+    }
+  },
+  "hooks": ["start"],
+  "rules": ["sanity_terms"],
+  "rules_text": "只有目击极端暴力、对象是人类且并无明显神话因素三项同时满足时，才标 sanity_kind=human_violence。",
+  "capabilities": ["dice", "luck"],
+  "tests": [
+    {
+      "name": "两人的开局扣减各自结算",
+      "event": {"hook":"start"},
+      "context": {"investigators":[{"id":"a"},{"id":"b"}]},
+      "dice": [2,4,6,1,3,5],
+      "expected_state": {"a":12,"b":9},
+      "expected_effects": [{"kind":"luck","who":"a","amount":-12},{"kind":"luck","who":"b","amount":-9}]
+    },
+    {
+      "name": "重新进入不重扣",
+      "event": {"hook":"start"},
+      "context": {"investigators":[{"id":"a"}]},
+      "state": {"a":12},
+      "expected_state": {"a":12}
+    },
+    {
+      "name": "明确归类的暴力",
+      "event": {"hook":"rule","rule":"sanity_terms","input":{"who":"a","kind":"human_violence","success":"1","failure":"1D6"},"core":{"minimum":false,"bonus":0}},
+      "expected_rule": {"minimum":true}
+    },
+    {
+      "name": "超自然冲击照常",
+      "event": {"hook":"rule","rule":"sanity_terms","input":{"who":"a","kind":"supernatural","success":"1","failure":"1D6"},"core":{"minimum":false,"bonus":0}}
+    }
+  ]
+}

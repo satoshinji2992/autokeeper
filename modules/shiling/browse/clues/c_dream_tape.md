@@ -5,10 +5,13 @@
 ```yaml
 id: c_dream_tape
 title: 造梦机的纸带
-text: 纸带以话剧台本的形式，事无巨细地记录了你从开始追踪悖论到最后一次进入剧院之前的全部行动，带着长篇的动作和环境描写。它默认读者知道开局前的一切，涉及更早的黑线行动时不作解释。其中有错误。
-where: theatre_dream
-feature: 造梦机的纸带
+text: 纸带以话剧台本的形式记下了你从开始追踪悖论到最后一次进入剧院前的全部行动（连同错误），默认读者知道前情，不加解释：2 月 8 日开始追踪，11 日用钓鱼程序拿到 IP，12 日夜追进闹钟酒吧。
+where: dream_car
+feature: 造梦机吐出的纸带
 points_to:
-- k_agent_self
+- k_feb12
+- k_bar
 sanity: 0/1
+sanity_kind: 非自然
+art: dream_machine
 ```

@@ -39,6 +39,7 @@ def done(state, effects):
 def handle(event, ctx, api):
     state = dict(ctx.get('state') or {})
     state['seasick'] = list(state.get('seasick') or [])
+    state['recovered'] = list(state.get('recovered') or [])
     state['rested'] = list(state.get('rested') or [])
     state['cut'] = list(state.get('cut') or [])
     state['engine_tries'] = to_int(state.get('engine_tries', 0))
@@ -71,12 +72,14 @@ def handle(event, ctx, api):
     if action == 'rest':
         if not has_flag(ctx, 'at_reef'):
             return done(state, [])
-        if who in state['seasick'] and who not in state['rested']:
+        if (who in state['seasick'] or who in state['recovered']) and who not in state['rested']:
             state['rested'].append(who)
         return done(state, [])
     if action == 'recover':
         if who not in state['seasick']:
             return done(state, [])
+        if who not in state['recovered']:
+            state['recovered'].append(who)
         state['seasick'] = [x for x in state['seasick'] if x != who]
         return done(state, [{'kind': 'condition', 'who': who, 'key': '晕船', 'amount': -1}])
     if action == 'cut_rope':
@@ -85,7 +88,7 @@ def handle(event, ctx, api):
         rope = args.get('rope') or ''
         if rope not in ROPES or rope in state['cut']:
             return done(state, [])
-        bonus = clip(to_int(args.get('bonus', 0)), 0, 2)
+        bonus = clip(to_int(args.get('bonus', 0)), -2, 2)
         result = api.check(who, '敏捷', '常规', bonus=bonus)
         if not result.get('passed'):
             return done(state, [])
@@ -97,9 +100,15 @@ def handle(event, ctx, api):
     if action == 'start_engine':
         if not has_flag(ctx, 'net_cast') or state['escaped'] or len(state['cut']) < 2:
             return done(state, [])
-        if who != ctx.get('acting') or investigators[who].get('location') != 'boat_cabin':
-            return done(state, [])
         encounter = ctx.get('encounter') or {}
+        place = investigators[who].get('location')
+        # 静态甲板战斗里，奔向相邻驾驶室并启动是一次整轮行动。追逐仍须先跑到对应节点。
+        rush = (place == 'boat_deck' and args.get('to') == 'boat_cabin'
+                and encounter.get('mode') == 'fight' and encounter.get('source_event') == 'e_net'
+                and any(p.get('id') == who and p.get('presence') == 'in'
+                        for p in encounter.get('participants', [])))
+        if who != ctx.get('acting') or (place != 'boat_cabin' and not rush):
+            return done(state, [])
         round_key = encounter['id'] + ':' + str(encounter['round']) if encounter else 'turn:' + str(ctx.get('turn'))
         if state['engine_round'] != round_key:
             state['engine_round'] = round_key

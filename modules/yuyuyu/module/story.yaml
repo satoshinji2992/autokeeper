@@ -48,6 +48,7 @@ events:
   chase:
   - deep_ones
   chase_party: 逃
+  chase_start: [1, 4]
   sanity: 0/1D6
   sights:
   - deep_ones
@@ -75,6 +76,12 @@ events:
   text: 调查员在闸门口找到阮施宁。若已有调查员开始转变（flag:pc_transforming），她发出含混不清的呱叫，邀请他们一起离开，回到海中与“家人”一同归去；是否跟随由玩家自己决定。她最后看了他们一眼，便挤过闸门跃入海中。原地留下卡片和纸条（线索
     c_ruan_note、物品 rare_cards）。
   read_aloud: 她穿着阮施宁的衣服。那件浅色的短袖，那条裤子，那些属于人类孩童生活中微不足道的痕迹，依旧完整地覆盖在那个东西的身上。但她的脸，或者说原本应该属于脸的位置，已经被另一种生命取代。她有着鱼一样的头颅，一颗湿润、苍白而又令人作呕的鱼类头颅。巨大的眼睛凝视着你们，眼睛下方是一张宽阔的嘴，薄而苍白的嘴唇向两侧延伸，嘴角垂落着湿润的肉质褶皱，张开时能看见里面排列密集的细小尖齿。它最后看了你们一眼，便挤过闸门，纵身跃入了一直在等她、一直在呼唤她、一直在每一个无人知晓的夜晚从她的梦境底部向上涌动的海水之中。
+- id: e_patrol
+  title: 响动
+  when: flag:gate_patrol & !flag:gate_sealed
+  where: drain_gate
+  fight: [gate_watch]
+  text: 脚步声从通道另一端逼近，只有一名巡逻者。
 - id: e_home_all
   title: 天快亮了
   when: flag:gate_sealed & !flag:pc_taken
@@ -98,6 +105,7 @@ endings:
 - id: sealed_all
   title: 一切都和以前一样
   condition: flag:end_all
+  mythos: 3
   sanity_gain: 1D6
   reward: 每位调查员恢复 1D6 点理智；克苏鲁神话技能 +3；稀有小浣熊卡片可以增加调查员在小学生中的威望
   text: '你们爬出来的时候天已经快亮了。你们回到家的时候，妈妈已经起床了。她说：“昨晚去哪里了？”
@@ -110,6 +118,7 @@ endings:
 - id: sealed_loss
   title: 回家的路上少了一个人
   condition: flag:end_loss
+  mythos: 3
   sanity_gain: 1D3
   reward: 幸存的调查员恢复 1D3 点理智；克苏鲁神话技能 +3
   text: '你们爬出来的时候天已经快亮了。你们回到家的时候，妈妈已经起床了。她说：“昨晚去哪里了？”

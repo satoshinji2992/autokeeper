@@ -21,7 +21,7 @@ secrets:
 clues:
 - c_jolan_ashes
 - c_safe_key
-location: manor
+location: manor_hall
 portrait: meisner
 called: 撑伞张望的老管家
 ```

@@ -5,9 +5,9 @@
 ```yaml
 id: c_edge_song
 title: 遮罩对面的歌声
-text: 遮罩对面传来一个女童反复唱着的歌声。
+text: 遮罩对面，一个女童在重复地唱着同一首歌。
 where: other_edge
-feature: 镜子般的遮罩
+feature: 遮罩
 check:
-  skill: 聆听
+  skill: 警觉
 ```

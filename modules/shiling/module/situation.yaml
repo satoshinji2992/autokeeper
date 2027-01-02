@@ -2,1379 +2,1611 @@
 preparation:
   scenery:
     place:agent_home:
-      fingerprint: b99d3389bed59940621ca32cdefd7547cd871d7d47ce2b5747357063f38fcef4
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:adamson_home:
-      fingerprint: 5a479ee733d70962dd93cf9a39b43572f6783767b8045048cccacca50a742560
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
+      fingerprint: 0f3526d30f5584888c3febbde6c252dfeea05cb1316dcfe0a6a342dbf2891ea5
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 原文写的是住宅室内，家人在卧室熟睡，门廊灯照着路边熄火的轿车；已有的室内、房屋、灯光闪动和这些相符，保留原状
+    place:adamson_house:
+      fingerprint: 33b205ee2aa496c488e74e045cd627dc38c9b9a831cf25f760d6f1d4d9c9e85e
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 两层临街小楼，灰瓦白墙，属于房屋建筑；原文没写天气，保留原状
+    place:adamson_living:
+      fingerprint: dac22590c82f501e18e48f8d44e7e83cf91c1dd50f1789a2eea6457f52072da1
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 一层室内，灯全关着，原文没写天气，保留原状
     place:adamson_bedroom:
-      fingerprint: 8d564badea0cc3f838e7d6414adfee02eccbb773fbf275161747deea3bbd7d97
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
+      fingerprint: db8818a186b6f9cea0844f83641dfd669bf35eb5ac68d6cdd44a600b886e68d4
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 二楼卧室，属于室内，原文没写天气，保留原状
     place:nppd_office:
-      fingerprint: e4c6eda5e4d71af143ba20dfb053018e3d5c85f9d570d483a4fa9c87738b50e3
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:adamson_office:
-      fingerprint: c4f325b6b49c76603b0ba8a42e743e47b534861bd380321b7c838f568bdea941
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:horn_media:
-      fingerprint: f471af42bc36de39d836b7cdaa27284b2706831a0551c91b427f019feae37092
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:peter_office:
-      fingerprint: f37be60145abed592d9bbe8eed63e3229bc4f22b8f760c74d6aa1cda3ff95559
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
+      fingerprint: f31f9b7ed4bea7223b7a86de7e9796281c308a98085086042f3d9895cb5b53ab
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 政府办公室室内，原文没写天气，保留原状
+    place:police_station:
+      fingerprint: 40adffd5815505186452c3631b26df7a432249d55ad753c46013bf84103cb300
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 警署档案室室内，原文没写天气，保留原状
+    place:antler_media:
+      fingerprint: 58f0fc9fbf899f05b4272f650563f01c4a8443399d458d960b3b875d1e605a01
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 新地大厦第九层的公司，属于室内建筑；光带折角要有效腐化超过30才看得见，不算常驻天气，保留原状
+    place:antler_lobby:
+      fingerprint: 4b18dae85c4298b52dc7ecbbe116012818183379cadac374a02981c17a398cdf
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 公司大厅室内，原文没写天气，保留原状
+    place:pete_office:
+      fingerprint: a182a93add3ab26189ce1d459d81409651d5be13898ac8085075fbfdde45fb9d
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 角落办公室室内，原文没写天气，保留原状
     place:central_plaza:
-      fingerprint: caf604b5441ffa40a0d7835c07fff5ba4802dab1c56fcb2a3e7f7847c8f52bb7
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
+      fingerprint: e206a5500a4aa54bff2ab2e110a58ca434e33c688b1c1fc17e9b9a368d388609
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 两条商业街交汇处的露天广场，属于街道；转播时的大雨和光带都要事件或腐化值触发，不算常驻天气，保留原状
     place:plaza_control:
-      fingerprint: 102ed4fbc350ad524431922c0c57d86341923eaac68d43a3328865c5fcf38f10
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:simpton_building:
-      fingerprint: 44b1b9f383ef738107b62fda511b5ee3b9cc01ad42b0573db718bcda0315ef9b
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:bar:
-      fingerprint: 0f506d6ee0128959c35887bf0557da137fb848685d00ecdc5b5fa4edeb9ad7f6
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
+      fingerprint: 8cc4c0d90af307e4f45ba5d5a3d775b35d1dabb6bc4b05167a79510419cb8fbb
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 狭小机房，属于室内，保留原状
+    place:simpson_building:
+      fingerprint: 1def283f0bc670769827c0c38e240f19e06d508eec94847b71dbf7a07564dc51
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 临街通往地下的台阶和积灰橱窗，属于露天街道；霓虹灯要有效腐化高于20才看得见，不算常驻，保留原状
+    place:alarm_bar:
+      fingerprint: 280bc396cd7cadeed5ea288017e64a666c510dcf8055c61951ede2709460ca8e
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 地下酒吧室内，承重柱上的灯透出紫绿柔光；已有的灯光闪动可以代表昏暗的灯光，保留原状
     place:bar_cellar:
-      fingerprint: c41413dc1400f49f4ca9a8c470adfe8f0de63dc1e833246425e142b7c9fe46ad
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:greenwood_mansion:
-      fingerprint: 641e00b25ead3280037538e6b448a737ff8f2db8098a4c0ba7909bb06a2e15c5
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:mansion_storage:
-      fingerprint: c21db514bf3752ace7518dcf7a24b4e93b13b0ebc8c1b444098acdf5ac47e06f
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:mansion_study:
-      fingerprint: 0af7c922092816647d0be7b251c0b6596c01e231cc6392db4eea287559ffdcf7
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:mansion_playroom:
-      fingerprint: a99077bbd7fe62257777095e7417f069bb2ad9764f0adca4826342b29e2c67bf
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:jim_bedroom:
-      fingerprint: e5d3b126ce6b6470e052f46caa2488cd8832ffb7374f26f622d499e8d44bfcbb
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:oakland_pd:
-      fingerprint: 4519b99577e2440c47912dd82ed05c1148fdaf0019ec98337e17a8f13bca932c
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:seaside_park:
-      fingerprint: 03b250f4c908dc6027c21e447abb947fdb25517af1184e7dc7500013c1aa6a37
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:theatre:
-      fingerprint: b2486a0a5bee8840b30f54a9fc5ff57e891f1a7127e365fba5c302065d20e8d7
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:theatre_dining:
-      fingerprint: fbeb41f8c1ac6aa2a42be774e65e2f259aceeb4e6b26fbfb4d6bebc49570eb9b
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:theatre_scar:
-      fingerprint: 338dcd0ba2509cdb67038e968b47992147e2b936cc36ff10c5ffd4de13cc4cde
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:theatre_childhood:
-      fingerprint: 154f80ae430661977ed39d9e43a9895a68641993976da4dcef363d3910572280
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:theatre_crib:
-      fingerprint: b5c21ab743fbf8d4f4843f8657a6b68536f5fa74f2378f4f412c0060148e54d0
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:theatre_dream:
-      fingerprint: 03184a583c09dddc5646cbce78539eca5b6752abf489344b767b50a93b2d4f86
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:theatre_king:
-      fingerprint: 08a2c77e92b8ee00b657059d43255052d94493fe5b49e8fc22823a6c2134ff3b
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:theatre_pleasure:
-      fingerprint: a4c83966ec8347494dffe175892558dcfc15cd291df70ff9c3cf52a43ae6ca1a
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:other_side:
-      fingerprint: fab509e0ebbfc6f8b53c592805e083e25bf21fd9c312428dc46b5c9e85546d76
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
+      fingerprint: d100af72aebddd9f0bff42f02d4ef5b4472261277ed96378dd2d26796987f8a1
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 地窖属于地下室内，原文没写天气，保留原状
+    place:greenwood_house:
+      fingerprint: 2b1e23c55a1f4bca3dd8a6d87a8d03ee9b531f60bd803e9fd01bea53497cfea2
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 三层宅邸，门窗紧闭，属于房屋建筑，原文没写天气，保留原状
+    place:gw_ground:
+      fingerprint: cadf790b407f6201a72c9d6ea2ea6095209c7835f5fa166ed2d5ff62ff38cefd
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 宅邸一层室内，保留原状
+    place:gw_storage:
+      fingerprint: 7990a253df1785e22b04b8675ef10be0946bf6e9d2d05264f7acd6b321e53007
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 封闭的储物间，属于室内，保留原状
+    place:gw_upstairs:
+      fingerprint: 33e75a48500bd45b9813c43dad1da5a10232bf993d66c58021b851a84d3d95ce
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 二楼走廊室内，保留原状
+    place:gw_study:
+      fingerprint: 50489519b5dcf37671083975c03ddf4d702f4b93b151059175cd09194d643f0d
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 书房室内，保留原状
+    place:gw_playroom:
+      fingerprint: 9d7212602202bcecfa045a72821ecb6f46e24a27697cafe5d8f7aba066b13582
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 娱乐室室内，保留原状
+    place:jim_room:
+      fingerprint: b54ac0329039d0f41947c1c6120a78411db1cda79e1c9f33b095757c3adf3bd7
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 顶楼卧室室内；鲸鱼灯影只在开灯时出现，原文没写天气，保留原状
+    place:waterfront_park:
+      fingerprint: 2868e8b87933cdf82035ad05067b9ed0562c7690d27f1b20f58fabb467349c33
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 东部市区边缘的露天公园，前身是水上公园，有水景设施和喷泉，地面算水边；原文没写天气，保留原状
+    place:teatro:
+      fingerprint: f65932367a252b963be69b4899ca5fdc7719226c246433bfaa72f9cc3cf8011b
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 湖底的蒸汽火车，车厢内属于室内；窗外有蒸汽般的物质，已有的雾气可以保留
+    place:teatro_corridor:
+      fingerprint: b3f42301719c58f76b5dae0ff902cd2b35783192cc2ddcc92bfdb7be8bb5d40a
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 车厢走廊室内，保留原状
+    place:dining_car:
+      fingerprint: 9a9a0b602644cdbd9ea424ab057d47e3110b421ce90490fb6d9113a319b13074
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 餐车室内，保留原状
+    place:cabbage_car:
+      fingerprint: 8e1e404cafec2265aaa37ae77020704c213ff2508bea78be5fb9262abdc69b79
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 车厢室内，保留原状
+    place:joy_car:
+      fingerprint: 99330a136a38ebfbd5b7ea6782bbb2a60d0929de0078a9a256c1715718952a9e
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 布置成娱乐室的车厢，属于室内，保留原状
+    place:dream_car:
+      fingerprint: 9f8eac4bdab3ff041ad2bca25d43f6b439f845cf0bc85d0aba34ea1e20f4d92b
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 车厢室内，保留原状
+    place:fading_scar:
+      fingerprint: 4e468fc8bef300d8409580d37522239f2c9f321eb939a219c55152f9e451c0a6
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 海床上露天的废弃工业园区，爆炸停在半空，开头梦里有绿色火焰；已有的露天、水边、余烬与此相符，保留原状
+    place:jim_childhood:
+      fingerprint: f7b7dc84e6a06de26acc36e8212a4d202986e8732e9e96dbdfee5081cf28c70d
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 狭小卧室室内，有月光但原文没写天气，保留原状
+    place:crib_car:
+      fingerprint: 69e40975815674a30e1608fa5c9dba0a8b5f347766a73f6ba0d70c1bd01cd89b
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 光秃秃的车厢室内，保留原状
+    place:the_other:
+      fingerprint: 4a46c8f22619bb0c712ecbb8a7ce3e5333b4f3fdff1b5faf49d045a388354c8d
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 浸没在湖底的露天城市，地面算水边，保留原状
+    place:other_street:
+      fingerprint: 151f5901fed5f218ebb2c164da9dba8a8822388978fdb6594df3302ec64427c5
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 彼岸的露天街道，原文没写雨雪，保留原状
     place:other_home:
-      fingerprint: 62195daa3f2c6f48b10d5af8ee9e1cec8415d873ea8cff0f162f969f3a7d00df
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:other_tower:
-      fingerprint: f69b83805ced70fdd95f4996f56ba87b9013fcb3d7149732861a1e48efdf1741
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
+      fingerprint: 6d40f86e95fc56716f57248464f51ea1c8e74773f06eb2eb75b5a295f622d509
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 家中室内，保留原状
+    place:other_skyscraper:
+      fingerprint: c60adc5adc8c299d4c47c443820b58855478ca4ab8c9cfeaf887b472cf947692
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 露天的楼顶酒会，在建筑上方，保留原状
     place:other_whale:
-      fingerprint: 56c3bbc9a919a5a9527474d11e7929e43e922a94ddfd2a62e25a7a85b2f84afe
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:other_station:
-      fingerprint: 5d8f51490b2d6af6ca22b18db6c2dda8bb0e46e54b47ea9c7679373193211591
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
+      fingerprint: ed441228a63516145baa19421c7d00a6f91347310d25801c04fdc180f0eae45d
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 鲸鱼化成的堡垒，内部属于室内，保留原状
+    place:other_platform:
+      fingerprint: dfcf4d393dd4fcc39a844e91da2914cb48e8be082a8f96c2f6b1ee0fad30aae0
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 富丽堂皇的车站站台，有顶棚，算室内建筑，保留原状
     place:other_edge:
-      fingerprint: 997fa9d65bc926d893b5349b3569f3c98ae3f785d426e32345e022a8db9f4e55
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:home_bedroom:
-      fingerprint: e6005dc245a7863d4c5c0cb4b497be6e2d01651165b65000cc1013661a0cdcf0
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    place:home_study:
-      fingerprint: bc28ba2087b37bf5ee75b227d4df129c0f0758e579ed932dc995ecc94fe37ec5
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
+      fingerprint: f726790a4ba873335f24b573c56ebd63f1d0cfd9cbd950ab91f6355ce778e7bb
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 露天的海底沟壑边缘，地面算水边，保留原状
+    handout:h_terminal:
+      fingerprint: 5449a7b12e24bfd32d4b3e49aee26a58e1b131e6c9224acf6f4f74cc3649bb4e
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 这是一张照片的背面，按说明卡画，保留原状
+    handout:h_park_map:
+      fingerprint: 1de77896e93182dbcb3a348435491b7d8a8c0db174e1da1ca8ae82926cca258d
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 这是一张地图，按说明卡画，保留原状
     place:bar_office:
-      fingerprint: 13ed69d9d5229910c2973b1b6ebb471194f1df4396e14c81d04691b8d5320e4b
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
+      fingerprint: cae86ba8140d66e5e664c1bbe537b02aff99f00905e0964e5b5013c1e177240c
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
       reason: 已核对露天、地面与原作天气
-    place:bar_restroom:
-      fingerprint: bd63c3e1122ba90dd272f180d716f1483f37d82426c9b854286e0477068477d4
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
+    place:nppd_adamson_office:
+      fingerprint: bc84313fafd51ffa29476ad650a85378f8a30906583906c5c1f5b43df3f90d4a
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
       reason: 已核对露天、地面与原作天气
-    place:mansion_master_bedroom:
-      fingerprint: b4f547d5bf8d0d166fca627689cb5fe689b7abc0b31d130ae71a21cf7d3e8eb5
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对露天、地面与原作天气
-    handout:h_oakland_map:
-      fingerprint: dc8d85f26df7875e942036ae07e2a1c7ca3dd951b373400cec372107263dd817
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对材料呈现方式
-    handout:h_oakland_map_marked:
-      fingerprint: 2b301a7dcbcdb905f9af65eff7e494e3e61c321fafc9071a6c8ce30ee44dcb1b
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对材料呈现方式
     handout:h_invitation:
-      fingerprint: 9d6b510fc6934a710c2d40c0f45c6fb189b510a07c823d46f7cd18d9a047ddf2
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对材料呈现方式
-    handout:h_adamson_house:
-      fingerprint: de9630b8471d00d1cd6489f2187a63016ea659e59eecd65ab0afcf3ca5587948
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对材料呈现方式
-    handout:h_bar_plan:
-      fingerprint: 6900d69bd0feb443508e870e16eedc9c7023e04bd762f7bc92b9f0e2af300a3e
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对材料呈现方式
-    handout:h_mansion_plan:
-      fingerprint: 04cf29e7438780f2e01ec1ed80643dd3b9bbab151884fd3f582f7699ec4f592a
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对材料呈现方式
-    handout:h_mariano_photo:
-      fingerprint: e41157a9d678ba0c61ebaa068d94e4124af2440fafd690e35bcedbd54a17437d
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 已核对材料呈现方式
-    handout:h_dream_machine:
-      fingerprint: d228ecb5398dd3b958cee7c0db48fb5824c9a9d3a6bb608745aa878983f61617
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
+      fingerprint: fb531f32a9568e0cf5879a6bb91d8c640e13bfc125a0a4ba5a500b2c8bfb8546
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
       reason: 已核对材料呈现方式
   variants:
-    adamson_home:
-      fingerprint: 4cd7c8dc0445f48b3c5140774b3a533d7388075bf9b5b95597aea14b67046320
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 原文只有随腐化值出现的幻象（光带、绘本）和可选的温妮来访，前者取决于腐化值不是某人在场，后者是人物本身，不画进背景
-    adamson_bedroom:
-      fingerprint: 5f5f5fce530dcfec7d1d7fe769a8452ec3ca572ecd7810d801aa7fc064c10c7c
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 椅子上的亚当森是人物幻象，由小像显示；邀请函、尸体消失等取决于腐化值，不属于来来去去的布景
-    nppd_office:
-      fingerprint: 34fff0730debb569df4f8d38b2e647e75e1471dd9a9e11054f91b760ba509551
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 原文只写日常办公场景，没有时有时无的画面变化
-    adamson_office:
-      fingerprint: a74475db3e1dd96b52f8ff30c66c358eae0ccc44179e3a6c974a124710165ce6
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: “音容宛在”是腐化阈值幻象中的人物，不是布景差分
-    horn_media:
-      fingerprint: 88c510883c8ec53b047dcd10bc2a46baa91955e6998f55c48cd52b57112b3e0f
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 光带折角取决于腐化值，原文没有某人在场或时段带来的画面变化
-    peter_office:
-      fingerprint: 493b79e5523479f52ea213b8c708df05cb51f40522e4d9b5c0a851d5de9207b7
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 落地窗变门取决于腐化阈值；原文没有随时段出现的布景
-    simpton_building:
-      fingerprint: 581e15bc7fc535066d5b1ff06535639cc83580ce369c6f6a3b668cc89abd82bf
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 霓虹灯和营业的门面取决于腐化值是否超过 20，when 语法表达不了，强行用时段写会和原作不符
-    bar_cellar:
-      fingerprint: 098b013cdeb0ed38f3ca096ca3ce1e310502c627b6d72bd46ab9edf695b89574
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 午夜变成列车车厢取决于腐化值达到 30，属于进入剧院，不属于按人物或时段出现的布景
-    mansion_storage:
-      fingerprint: 028a574e628a3892fcaed15eb469b7f6d7e406b7c47e338aa12535459e79fb86
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 钉死的门、污渍都是固定状态，撬开木条是永久改变，不写
-    mansion_study:
-      fingerprint: c0920abde66af0a88de1442d89a28fb5be2faeb95491370c3e13174f36a6463e
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 原文只有可选的人物幻象（国王与吉姆、巴特），画面主体是人物，不画进背景
-    jim_bedroom:
-      fingerprint: d8c39f22b7b41e639098f842eb0102319155b007adf39b9ad59698d7556189bb
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 窗外变门取决于腐化阈值；原文没有按时段出现的布景
-    oakland_pd:
-      fingerprint: c7d6234fd195d159e88608ae5545795b8ed494d9fff5076a40771afd97fb16bd
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: AutoKeeper 补充的档案室，原文没有时有时无的画面
-    theatre:
-      fingerprint: 77edb1ca9c65e7fe61848b3c967f254e013d3a99bde5e045c252cb0568a1bc76
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 剧院内景稳定不变，原文写明它始终自洽宁静；轨道越来越不规则是随剧情推进的永久变化
-    theatre_dining:
-      fingerprint: 72ca9862ba08e41c8e861fab90d8ccc53fb26fe2df249ddf37c1b455f87f7ebf
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 餐车里可遇到的人物由小像显示，布景没有变化
-    theatre_scar:
-      fingerprint: 3fb349572d911d130644076ab9ef772ab9a5148d712486873a3736f9a98fcdaf
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 整个场景被定格，原文没有来来去去的布景
-    theatre_childhood:
-      fingerprint: a2068bf853e3b93ab7400e8334a5cf59bf40e1c3e43ba9474d513b2a8e56693f
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 场景是固定的回忆画面，没有差分依据
-    theatre_crib:
-      fingerprint: 206acb1a2d3ede9babed14cd57bdea2376f224cd39849fe2852bb8e0a8e35f67
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 婴儿床与尸体是固定陈设，没有来来去去的布景
-    theatre_dream:
-      fingerprint: 9e9f3889deea9d0e3073aa47286ef1671b42664a8de637122f3859e20a1ba1be
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 造梦机运行时的变化是使用动作的结果，交易后机器也不在这里，原文没写按状态变化的布景
-    theatre_king:
-      fingerprint: db3fa4d270a3de8b371d101f393d0d347709ba212bfa275952cc98b334b2127b
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 国王车厢是固定陈设；国王死后的纸片是永久变化
-    theatre_pleasure:
-      fingerprint: f3b887e178d845babafcc030cdd7db1cd9d309a5f8defd54a35315ddf220e6a3
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 车厢基础图已是仪式场面，仪式中的人物由小像显示
-    other_side:
-      fingerprint: 8c8790d2a6f0e26d9413b7e2136f32c64a97074c18ad4ece77d640baabb3de49
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 铜管声响起时行人驻足是声音和人物反应，原文没写画面上多出什么布景
-    other_home:
-      fingerprint: 2379eb639c76e2b96de4efc18179b406f9c9c3ea300ca6e21c9329682b5dfcc9
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 亚当森来访是人物本身，礼盒随人物出现，不另画背景
-    other_tower:
-      fingerprint: 7077b01f48c816d8a0ef79a50e7c08bfa1fdea226710eb2d2c821b256302dea9
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 楼顶碰杯的人群一直在场，基础图已包含
-    other_whale:
-      fingerprint: 6d2bf603a9c7da42619c61eb6ba99762a46ecf343dbf6ccbec53b15af9e6865b
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 进入时剧院停在铁轨上，基础图已有铁轨，原文没写可以靠某人在场判断的差分
-    other_edge:
-      fingerprint: b78d81c20f8eb5d843c9812f8ed78d5e4cec58c44e9e014097e7a4c155526c06
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 灰袍人群一直在场，基础图已包含
-    home_bedroom:
-      fingerprint: b7523f0c965d3076c28c9a16b77e6adc82dac6b5f01a5d06ca5de7be7a6d75b0
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 丈夫在床上已写进基础画面，原文没有别的时有时无的布景
-    home_study:
-      fingerprint: af60ca46c934d6ee110a1eef7ef33e7d653eafc7f9597e34e1f33595493cad34
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 只有一台工作电脑，原文没有画面变化
-    bar_office:
-      fingerprint: 15521368694ce4dbbe6c76494607395f5f2e7992d8bfcd4314e481f2186d5d16
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: AutoKeeper 补充的小房间，原文没有布景变化
-    bar_restroom:
-      fingerprint: 2b441c9c048640f9f605cceba94332081e71efefbabeef4d421dd2cc69743d9c
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 幻听是声音，不是画面变化
-    mansion_master_bedroom:
-      fingerprint: 6bf537b7fb71b00179167da44376e30fdf733372897b97753ae16114ec52309b
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 主卧的床两周没用过，原文没有时有时无的布景
     agent_home:
-      fingerprint: 106d3b587ae41072af9d5cf9b9c110eec03c1a39b94cc2f9aad657877846a807
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: e_kandi_arrives
-    central_plaza:
-      fingerprint: 316f29dd27fb537a1ae416eb07601d0931c6800933c3f7362d5e44e4055e606e
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: central_plaza
+      fingerprint: 830142adf988ba182aea22a1e2053e1ec182487795a22fa4284433f83d7d8a01
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 门外熄火的轿车已画在原图描述里（开场即在），原作没写其他来去的景物；车开走后无法用差分去除，保留原状
+    adamson_house:
+      fingerprint: 3f5d917ec66ed55ec3c73922e82014fc59cd5adfaf27f7292b804ca4bf987571
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 外观原作只写固定建筑与屋后旧秋千；天空光带折角取决于腐化值而非人物到场，且属幻象常驻，不写差分
+    adamson_living:
+      fingerprint: 17ada7994635060f308088ced09a1cd4be6acfe213cada69b1638273c121238c
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 书堆被看成绘本是腐化阈值幻象，不是来去的景物；原作无其他时有时无的东西
+    adamson_bedroom:
+      fingerprint: 145efffd7723ced2a9c06f2f0e82e4851b74f17e722cc8b9808816b7e4feeded
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 椅子上的亚当森是人物（小像显示），尸体消失与材料变图画属剧情变样；无适用差分
+    nppd_office:
+      fingerprint: be70ed3349319e1109fd41c7a2895d688ceab0d7ff8e393dbe5fdc4ebc1ea731
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 原作只写平静日常的办公室，没有来去的车辆、人群或灯光
+    police_station:
+      fingerprint: 083841acfcfde832c9e3b0814822d78e3b0a53ad1d688626c8e73467c4759031
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: AutoKeeper 补充场景，原作未单独描写，没有依据
+    antler_media:
+      fingerprint: c6dcc703292298ba1434ac22eee6aeabb9782cd44ec5df0d0500c1993ccbd3e2
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 外观只写新地大厦第九层；光带折角取决于腐化值，不按人物状态出现
+    antler_lobby:
+      fingerprint: 7fa6eb258d152e7c11d0fd7a991514a3066eafd3169197cc84f601f5274076db
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 奥斯丁接电话是人物出场，由小像显示；无其他来去景物
+    pete_office:
+      fingerprint: 79a1f729a5f50740190e85766d8696ceb79c157374ac6621fa0fd2c248f14c42
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 倒地磁带、消失的电脑是固定现状；落地窗变推拉门是阈值幻象，不是来去之物
     plaza_control:
-      fingerprint: 76b0ceb24fda57000532518c70acb0b0f1657ef791515a720e4ad0f65238481d
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: e_peter_plaza_check
-    bar:
-      fingerprint: bdf1dc75b8f965f7466a02e01229f42173b25199d05effad4a6f135359a67d98
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: bar
-    greenwood_mansion:
-      fingerprint: 539e9c2636e1a5b525e6151a85017f2149100bc3d4b356a92d97bca287bc3269
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: greenwood_mansion
-    mansion_playroom:
-      fingerprint: 94a09e35aa85240f52c7d1e9bdbd26c8d8792d9205d2461002370f86265002a1
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: mansion_playroom
-    seaside_park:
-      fingerprint: a3112fcafa5582f0f4f90ce8c54c41fcd8a7580a2213a06a6de5b4baf4f3ae65
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: e_finale
-    other_station:
-      fingerprint: a2d0e0756fdb115fdab2ccfe39f73f2faf32616a63477d342992c2e942d0cdd0
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: dante
+      fingerprint: be2a0ae74cd8802a12b69d23511d25c891e5fd913183f5e9e5431180547815b6
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 皮特当天来做最后检查，原作没写画面上多出什么设备，不补
+    simpson_building:
+      fingerprint: cf81a94c19cd86767743be56a0bfda6c11514621863a1ea708ac11fd5767cc72
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 玩具店/霓虹酒吧的两种外观由腐化值决定，属认知变化而非人物到场；夜间窗上人影无人进入，难以用人物状态表达，不写
+    bar_cellar:
+      fingerprint: fedcaa545bab3c6e0dcc16b5071c5b9f1128db60e3ac1926dbfe55414ea94886
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 皮特每天下午进地窖检查，但手提电脑是藏起的线索，画出来会剧透；无其他来去景物
+    gw_ground:
+      fingerprint: 4d039be546c30824485284ced97a693234c26e10002202b60267baf649fe4a95
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 血迹、腐败食物均为固定现状，原作没写来去的景物
+    gw_storage:
+      fingerprint: 7d67b4e0f174551f520c4461a82c263ebc9514af74b3ca277aa556dcc9e974cd
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 空荡储物间与污渍固定；连剧院属阈值幻象
+    gw_upstairs:
+      fingerprint: a5c95584b15299d9888af97062d1e1b8dd4bc06d8e0467c2ada7ba9c7e67a0e9
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 原作只写久未使用的卧室走廊，无来去景物
+    gw_study:
+      fingerprint: 449d1bbb820874434ea2688cc6056bd9e2a1397d5405cedd3a239deb3ee36c1e
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 可选幻象（卷心菜国王、巴特跳窗）是人物与瞬时幻象，不画进背景
+    gw_playroom:
+      fingerprint: 9e75bb72e59fa978d46cdd5b224922cf94646dd77c1f9045b223d66963a4530e
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 午夜仪式是人物在场的活动，原作未写画面上多出的物件；外部灯光已写在 greenwood_house 差分
+    jim_room:
+      fingerprint: 3921b2c7c5ca69f55ae30d78c1f3ee08fa18594ca71ef314a308683d410b31b1
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 夜里作为悖论进出的通道，但原作没写画面上多出什么；窗外的门是阈值幻象
+    greenwood_house:
+      fingerprint: 2298a1d8fc56f3ab48b93a266fd2691be15322e3e1fae93f74d8d325dcce7b07
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 已写午夜亮灯差分
+    teatro:
+      fingerprint: 55bcaf117365fb7db1a3dc3daad8cb453854e66ea5622b19bcb85e8512f82b48
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 父级容器，原作只写永远行驶的火车，无来去景物
+    teatro_corridor:
+      fingerprint: 9c818bfcd619ece216793cab49d251df2a9653dcc2a9534ff19c409ff55ab09a
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 往来乘客是常态，原作没写时有时无的景物
+    dining_car:
+      fingerprint: 8f1c75363c0a3a132453bfa1079169b409cb211cd468433044226b93856925e2
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 侍者与乘客常在，无来去景物
+    cabbage_car:
+      fingerprint: a9a2d37e2e25321671d9f1d85da3e09fb5f720cadf8c39c2da99dd9685b40008
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 国王是人物，车厢陈设固定
+    joy_car:
+      fingerprint: a1d5dce2594d61af2ed0997c7be17d6c431a72fd54083f707f1b63a8f79c3e1d
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 仪式与参与者均为人物，画面陈设固定如娱乐室
+    dream_car:
+      fingerprint: 429198c9c2be597dbc9cb98a689cf2b0e99d39269dfeb26b2d33074a433b5002
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 造梦机陈设固定，原作无来去之物
+    fading_scar:
+      fingerprint: e1651b25fb2a075fecd9255e7a57a905f2daed7b7a74f5b0dc89e22157fc5ecd
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 定格的爆炸现场固定不变；救护车笛声是声音，结束即离开
+    jim_childhood:
+      fingerprint: 14b29a41b8904d8fa6d7c90534dcde59d3d716d4b48a946d3fd2fb72eaf2160d
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 一次性视角场景，陈设固定
+    crib_car:
+      fingerprint: 08a7c1581292b6507d7905acef7d6ae43eb7d521dad6a213e363a62fa119bc60
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 婴儿床与尸体固定
+    the_other:
+      fingerprint: 8645bc4483f7461b22a645880788ec9014e1520f45f50c37904576ecc5f0e54c
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 父级容器，永远是夜，无来去景物
+    other_street:
+      fingerprint: c48b4d48b966255768e3135a35a0dca950dbcb284f7422ac5ccc1facd881f1e6
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 铜管声奏乐时行人驻足高喊是声音与人群反应，原作没写画面另有物件；保持原图
+    other_home:
+      fingerprint: 91849e12109b2939289c616649a79401fc1a452ef4bd416cd51e7cdb2a0e6d33
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 亚当森登门是人物出场，由小像显示；行李已在原图描述中
+    other_skyscraper:
+      fingerprint: 8e9435ce6b4981cacbbcabcc029b7ea09a7fdd2f73446c23a4280395e01df7d7
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 酒会常在，巴特是人物；无来去景物
+    other_whale:
+      fingerprint: 08d58a830272b19849dc0788f47fe06eb882c527fb3c37222b96340ff5927599
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 剧院停在铁轨上是进入时即发生的固定描写，原作未写时有时无
+    other_platform:
+      fingerprint: 17e848d2ba82f33b179c4104b276f2fc0a8e9fda73128b04922c9ae0a2a6794a
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 但丁交易后收摊离开属一次性移除，差分只能加不能减；原图已含小木桌
+    other_edge:
+      fingerprint: 8872929a5f69c37c5ddf466958986ffafc3494dc1e75632921569267c09738b6
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 灰袍人与铜管常在，固定场景
+    bar_office:
+      fingerprint: b3e07b1badd17be751e952ceec9f4a69a5cf3c02669c626866a340c883f30131
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 补充场景，原作未写来去景物
+    nppd_adamson_office:
+      fingerprint: eba57a9deba8dee717161ce146d12da2e671c9321f8ab7beda0f53fe347702c3
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 椅子上的「亚当森」是阈值幻象与人物，不画进背景；陈设固定
+    central_plaza:
+      fingerprint: 187e3bd029ad464eb4f6d4f60b28bdb0564aab9361cbc7c507e90b941a2eed1b
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: central_plaza
+    waterfront_park:
+      fingerprint: 7a68aebf90344bd385604dad74a6393d3220261eec557b9da3c8129c03adf325
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: e_performance
+    alarm_bar:
+      fingerprint: da915dfb6e9a5f6dbc5cc859ac1eae2dc8a07cf76d25f7404c809c8f7d8810ce
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: alarm_bar
   closeups:
     nppd_office:
-      fingerprint: 9e48a93c6db43c57ce6804d0c1fbe2347eb1c4cabf6797c1955142320019cfc4
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 大厅与伯莎办公室是普通政府办公场景，原作无值得单独近看的物件；亚当森办公室已在 adamson_office 做特写。
-    oakland_pd:
-      fingerprint: f3b76a82556f036017427793b530c2b02716a2ac1395fbe7b0d00749b306ec38
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 卷宗内容要说服检定后才看到，柜台与铁柜无特别可看之处，原作未描写可单独呈现的实物。
-    theatre_pleasure:
-      fingerprint: 4401a0d8fdf77bdd9a1f7ba8afaf5f6183b7041cedc3b38f6091d35d24ae4e59
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 场景主体是三人赤裸交媾与血腥仪式，主场景描述已足够，不宜再做露骨近景；台球桌近景已在 mansion_playroom 呈现。
-    bar_office:
-      fingerprint: e51ba03720818d3d6bceaf6802e1333f756456e9b1e7762446bb6dd01fb70a68
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 原作只写约瑟芬在这里展示伤口，房间本身无描写；单据堆无线索，不值得单独特写。
+      fingerprint: fbc4c8680031fec6ce1229042449b88cadff0f2d5947289845f961961cf26a3b
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 原文只写安静的政府办公室与伯莎的办公桌，没有值得单独看的物件；亚当森的办公室已在 nppd_adamson_office 另作特写
+    gw_upstairs:
+      fingerprint: 67f68e053ba9d1f4aaa2395ffd4e58f39546a258eb59fc2d46569ecf0c181903
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 原文只写积灰的主卧床和久未使用的客卧，没有独特可看之物，保留原状
+    joy_car:
+      fingerprint: ad756832781b1aaedb429b51a60b3f497e9d94e78af0c95a05dfb4a4f74fd673
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 车厢里能看的就是正在进行的血腥性仪式，这一幕本身就是事件和线索 c_joy_ritual 的内容，也不适合做成静态特写，保留原状
     agent_home:
-      fingerprint: fe012efec5e0575bd0ee60448025d58a47f7062bef89d4bc768bd677973002e0
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: agent_home；开场敲门声
-    adamson_home:
-      fingerprint: 61c67adfd547fc64e61cf2a74dc5c50d94870042f2a5df978f268f8df6c862ee
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: adamson_home；原文 p15 书目
+      fingerprint: f988b4d9efe2a7041d6bb41644a91f142cd89df8444a58d904f67a26ddf8038b
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: agent_home、c_briefing
+    adamson_living:
+      fingerprint: fe06d38af1c399ecb38fc205dad53c5ec0cc2f403ba900f2be42e53be2b8782c
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: adamson_living、c_warpneck
     adamson_bedroom:
-      fingerprint: bcb91e55e55d2cca1080a86ba87a055f625fa0b4361a01ad96e208a42710d346
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: adamson_bedroom；c_adamson_note1、c_invitation
-    adamson_office:
-      fingerprint: 38459f9649c7368f2cf02d63315b8fb0d000446770d316b3f9a09490a85bf2f4
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: adamson_office；c_adamson_office
-    horn_media:
-      fingerprint: e621350e69266a35eb28fad0bce87a24e43065be4146bbee6e206c211e71eac5
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: horn_media；c_photo_wall
-    peter_office:
-      fingerprint: 47062d1979cff712c3ab9414ad401830d53df2f80d1b4597e7e913c3da8d8f7a
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: peter_office；c_drawer_photos_a、c_drawer_photos_b
+      fingerprint: a1726e22aedef2311bcccdfefddab183f17ec003eee3386393cdcc608c155594
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: adamson_bedroom、c_note1、c_invitation
+    police_station:
+      fingerprint: 06066b17e5f9f6bab4f9cb41525d236a6444f7a77eefc0bb663863c387b5020c
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: police_station、c_case_jim、c_case_mariano
+    antler_lobby:
+      fingerprint: 8670150ab99310e7ae54858500b8c733089e82f3c3839a629e5688199097c273
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: antler_lobby
+    pete_office:
+      fingerprint: cff226a59bd6f20188ae6fc2547fc44770c9710a6b1d8278c9d3e745a1837e8b
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: pete_office
     central_plaza:
-      fingerprint: 4172d52c761e494bbd45b7d77f4af8dd67ba5d6603126835f95ee6e268b4e2f7
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
+      fingerprint: 991b09d6ae3b9b6a4099768e9f0f5ba519c2ed4fe61336791e731b917da4efd7
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
       reason: central_plaza
     plaza_control:
-      fingerprint: b9f73d997f66c1b20cfc8974a644e6513b122b432594846e971a31c3c4cd59e2
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: plaza_control；c_control_link
-    simpton_building:
-      fingerprint: 24720bfd616db8b09212a231841fcc6c0ddaf60a2c1a37028011a99d1cf5da2f
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: simpton_building；BAR NOT FOUND
-    bar:
-      fingerprint: b5b088a0c83fd09761a239efa84c0ac73759e164fec4c52af1aebe998c9503c4
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: bar；c_bar_blood
+      fingerprint: 511b1553429102fbb26b384c7e261eda9d726a2f0d8e60ff5af95f7fc14b04f3
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: plaza_control
+    simpson_building:
+      fingerprint: 2758e41572a950bbe2ed3a288e2c5dc0f5b1fd1a0088d5f9656ec3da154554d8
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: simpson_building、c_bar_glyph
+    alarm_bar:
+      fingerprint: 15a08fb9a9b9e7d0cf4bd20b24f13539b04c1d9385130f4c428b7d89a4c626d4
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: alarm_bar
     bar_cellar:
-      fingerprint: 7ffc00d4c594accd95e2f3103960736541704ac0739c46dbe7cbd63ef60d7a73
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: bar_cellar；c_peter_laptop
-    greenwood_mansion:
-      fingerprint: 4c04b301e8499812181496e5aea89cde97532708ed7fac450d446864471ea491
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: greenwood_mansion；c_mansion_rooms
-    mansion_storage:
-      fingerprint: d0bdf6d4b93cb5ec3e52f0bb3453d38192ba348d0b209e1a820310ddc16bed0c
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: mansion_storage；c_storage_stain
-    mansion_study:
-      fingerprint: 8340db611bee86d9f0ea431cc22cfb60a6af725f4edceb29388e98bd175a5dee
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: mansion_study
-    mansion_playroom:
-      fingerprint: 1b3a571a828173bc4c6883a76dd5efbe9c367e8ba4c9af4e734dc11c0a2e6d72
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: mansion_playroom；c_playroom_table
-    jim_bedroom:
-      fingerprint: dc2c4e1809e1b9eb5947f3b78dc5113663d3a9040b66ef006bf03f044cc1dc54
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: jim_bedroom；c_family_photo、c_paper_balls
-    seaside_park:
-      fingerprint: 9e7832283cfb941f535082cc42680e51861ed688945677cafd477af74ecb8490
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: seaside_park；c_seaside_gate
-    theatre:
-      fingerprint: 37bde8bd21f3d01119a9d4c08784c062fb7c97fb120c7a3fb10e59f64d56d08a
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: theatre
-    theatre_dining:
-      fingerprint: a967197dacec23616e07226167a73d35692b771867b337ef89ac8683edd4be19
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: theatre_dining
-    theatre_scar:
-      fingerprint: ade15368fd54a16bb6ac9761062b1c421df669f165a5b7825d3723449d6226e3
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: theatre_scar
-    theatre_childhood:
-      fingerprint: 83b1d54c6025c72ef93faf6d2f40222fbb5d5959d65b09c7c374e9f9417cfed5
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: theatre_childhood；duff_doll
-    theatre_crib:
-      fingerprint: 4f52ddd57e3f8c330c7a687654808adedb21743189b596de143e074486c68035
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: theatre_crib
-    theatre_dream:
-      fingerprint: 5f0892023c63faec682eb827460ebefd441ecb456f6a4065d9031be0e4184d46
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: theatre_dream
-    theatre_king:
-      fingerprint: fbaa53c7e964714dbea7b245df59275e216cd1efad172a8a223deb466d24a06f
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: theatre_king；cabbage_king
-    other_side:
-      fingerprint: 226e916f4fe4d2bf76f39a930e37c585a36b04e9ff857d2ac565b0d513ec7ace
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: other_side
+      fingerprint: 82ba6aa53d8dbe9e6b3dac89000379582b9f2083a3e7118698f31f5a7bfec68f
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: bar_cellar、c_cellar_laptop
+    gw_ground:
+      fingerprint: eb06051b988aa8f2a9265ab1a722c9a45e2713b5843e59cb2d3daa896afd3432
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: gw_ground
+    gw_storage:
+      fingerprint: 2b487ce3d611dcf80ec480fb42e5eb81b5a71b5599f8d8dbe0f8afbc2344d42f
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: gw_storage、c_storage_stain
+    gw_study:
+      fingerprint: 9248fb08e4afc4c4af33c730b6f6f74f5a1044b691fb525d899c0c6c20700c6d
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: gw_study
+    gw_playroom:
+      fingerprint: a2b4e0ce9422fc15e6a520f30554037d70845e32d0518a3e32db78d3705b243d
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: gw_playroom、c_playroom_table
+    jim_room:
+      fingerprint: 987ba9d49b847ee8a62e45cf38fd34c230c5524e3440d48983eec8ea45079e18
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: jim_room、c_family_photo
+    waterfront_park:
+      fingerprint: 2aec6eae72565376c9ae8a24a86c5d43aaf3c15ebce83283baad6500663e39e4
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: waterfront_park
+    teatro_corridor:
+      fingerprint: 6fc156992d10f7c143ba8b9b026fe594aed578501fdc632e6bb429601cfb1370
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: teatro_corridor
+    dining_car:
+      fingerprint: ab8bb0a470a4b55a9a05584fa4b360b122066cd9282db521ec6bace9a2173d33
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: dining_car
+    cabbage_car:
+      fingerprint: 6987ca528222ea5181fe3e64bf06722dd6adae11adc4446652e5cb0f7e74d006
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: cabbage_car
+    dream_car:
+      fingerprint: d47aa4d197812dd5330a6499e135f086063cd515045e9f306e39f24434a17b58
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: dream_car、c_dream_tape
+    fading_scar:
+      fingerprint: bc488804451004bd8d5f6615aaa7e4dbe5d5c5af1ca07c6ea04acf9271a87c09
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: fading_scar
+    jim_childhood:
+      fingerprint: b759dc5601029385ad0bf1ef1c5dc8955a2fe7a652850e9ea3f94b2721ba412c
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: jim_childhood
+    crib_car:
+      fingerprint: 1b0bb1ba52e091fec9f522ce19b8b7798947ca07d5e32aa7a37a218f638a4428
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: crib_car
+    other_street:
+      fingerprint: 584f2cb880ce25a59857ef500a5b729eaf3f1ce6bdf548db70bc70c3542ca04e
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: other_street
     other_home:
-      fingerprint: 76a41b87d31907ed26f4a986770c301dd4174d33ef7b3b486f9110b7dfcb4224
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
+      fingerprint: 8117688375bc6a9dcb9d4c1c7199186241ff0a610cea6d02834344d5b9280d0c
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
       reason: other_home
-    other_tower:
-      fingerprint: 51151b759321059efdb81862b21a3d089dbc73bede3b8cb2cfadbaa7c0239c5f
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: other_tower
+    other_skyscraper:
+      fingerprint: 92816626ecd4871339a67b5a930a26b898527425efc33992851cbb389345555e
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: other_skyscraper
     other_whale:
-      fingerprint: d8a0311edb85b499c6bb409b1242640e9e94c40d9de01bf1ed168d3614f03629
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
+      fingerprint: 3479acaa0c065674303214c4f778a97dcb5af004f01236be49714ed5a1238048
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
       reason: other_whale
-    other_station:
-      fingerprint: 92098e923af1003a5ebb52f8509329d7cc88366ba5be7cb4c9dd28294f7ed4f4
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: other_station；dante
+    other_platform:
+      fingerprint: 1a37d78e831f626a024d061ba37783e131f94c162d3ec7aacc11cb8d124c0c45
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: other_platform
     other_edge:
-      fingerprint: 154d8ff61a86d15c58695ca724e3daebb3f70337fbfe8e6e00f3469fbe6f99f9
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
+      fingerprint: 955f827e12dddd1ad4174ce2228b07dccaf231453dcb9ca1e11e1b65ab3e140e
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
       reason: other_edge
-    home_bedroom:
-      fingerprint: fd81c0311b60c597be4b8ffb8b7862332ad539584b14f006c528d6b58484f75d
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: home_bedroom；开场
-    home_study:
-      fingerprint: c28df8cd8618ad6f5628fa51c8c715627bc92fea87c3aa7f274e9a52277b4db1
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: home_study
-    bar_restroom:
-      fingerprint: b00c675046e94c16c5f59ac27df41e22484d6fcc7baf965d4431399129cd3e69
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: bar_restroom
-    mansion_master_bedroom:
-      fingerprint: 3d0fb1812c7269be7fba7c8a813cd0c5a83986d9c7859180b7816094a1bab3d5
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: mansion_master_bedroom；c_mansion_rooms
+    bar_office:
+      fingerprint: 09a29ff336a04dbff96417b28f0dafeba759376e388ba7e03f1833eb8c470ecf
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: bar_office
+    nppd_adamson_office:
+      fingerprint: 42fb2217080c83ca362c6fbed5a2fdc75dd8eb19ef17b5b9e93891ec32b84bd8
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: nppd_adamson_office、c_adamson_office
   present:
-    e_kandi_arrives:
-      fingerprint: e22fe3db217d94a4bc5e4c7b0a1a7d9ce30d6ad0b210cbf13cca5f05cc47d30c
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 原作 p11：晚上 12 点联络人坎蒂敲门，请特工到门口车里当面交代任务后驱车离开。开局时特工就在 agent_home，所以坎蒂一定当面出场。
-    e_first_theatre:
-      fingerprint: 35b6af34d1c0022f8d543be7e60b95a4a5c0f876fb71ab4f9c2e08bb16f4aca1
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 这条事件只写特工第一次进入剧院时的走廊景象和 SAN/腐化结算，原作没写有指定 NPC 当场出现。乘客是背景人物，不算 NPC。
-    e_cellar_trapped:
-      fingerprint: 2e26ae08b81ed288b5617506d40998af076ceffdbecbe2f1e4d0bf6161d2b8f5
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 原作 p25：悖论是在特工进去之后偷偷锁门，不在她眼前。约瑟芬和吉姆要到午夜才来，只有特工那时还没逃出才见得到，属于要看调查员在不在场的情况，按要求不写。
+    e_first_teatro:
+      fingerprint: 2ff0233b3c1ce2336c9f1582582be1b2a00afad7443e09f895697480c4c837c5
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 只写特工第一次踏进剧院走廊及理智、腐化后果；往来乘客是无名乘客，不是 NPC；悖论成员、亚当森等要特工另去车厢才遇到，不算本事件当场出场。
+    e_cellar_trap:
+      fingerprint: 8b847797548bff32c5fadec0b219edf4fce6a74f11a5dbdc955767a3e29222f1
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 原文：悖论发现后偷偷锁门，把特工晾在地窖直到午夜。锁门的人没有当面出现；求救的路人、市警不是 NPC；约瑟芬对营救人员的说辞只在叫来营救后才会有，不在特工眼前。
+    e_cellar_midnight:
+      fingerprint: 2b57a9fa28892f4c3286eabf7300ecf2f38690cce4dce6b76f064204272cd7f6
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 原文第25页「事件：被困在地窖」：「到了午夜，约瑟芬和吉姆会来拜访特工，特工可以在此时夺门而出。吉姆……会呼唤出粗壮的蛇将特工绊倒」，所以约瑟芬和吉姆当场出现在特工面前，吉姆还亲自出手。原文没写皮特来地窖（锁门的人没有点名，原文只说「悖论」偷偷锁门），也没写达夫在场，所以不列。
     e_feb12:
-      fingerprint: c4c8dc3d1052cee1dc5ae35967bfc4ac56dc643f099371a8492c63b8efdf40f0
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 二月十二日之夜重演预演现场：约瑟芬和服务生清空酒吧中央，吉姆（和达夫）从铁门进入舞池当场跳舞。前史写皮特用藏起的摄像机录下全程，完整录像里他多次出镜调整角度。三人都在特工所在的现场。达夫不是
-        NPC 列表里的角色（duff_doll 是那只狮子玩偶），所以不写。
-    e_pleasure:
-      fingerprint: f4d080d87405a77f3dc3d83548fe24fd8798e6e6876620740993adb837003818
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 原作通往愉悦之路：约瑟芬和吉姆在台球桌上当场举行仪式，皮特在旁递工具，三人都在车厢里。仪式结束后亚当森“不知从哪冒出来”，拽着特工往门外跑，同样当面出现。
+      fingerprint: b298178bae6c3ee306b2e0d99f76db9c8f19c84c3db38e307098485f21b291b4
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 二月十二日之夜的预演：约瑟芬和服务生清空中央并组织演出；吉姆和达夫主舞（「吉姆尖叫、达夫低频嗡嗡」），特工此时腐化≥35，看得见达夫；皮特用摄像机录下全程（前史：皮特录制预演）。马蒂亚原文明写没去
+        2 月 12 日的现场。
+    e_winged:
+      fingerprint: 360cd4eb5024da6732a401f5b0040fc141caee27596c4d5631d565daa73a52fb
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 有翼仆从是在同一场预演迈向高潮时飞出的，吉姆、达夫仍在舞池领舞，约瑟芬在场组织，皮特的摄像机记下全程；有翼仆从是怪物，不写。
     e_adamson_other:
-      fingerprint: dc710d9ca345117c9027ffb896f6bfdfe6a8f83af6ac8a849b3a9de3170dff45
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 原作 p50 再会亚当森：亚当森站在门口，亲手交出卡片和礼盒，拥抱后告别。
-    e_peter_plaza_check:
-      fingerprint: bdc3ca3d8899b7e3f3f180f0fae6c85540d3f95296763f3c3b8583b7c371adcf
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 皮特在中央广场做最后检查，触发条件只有时间，没有要求特工在场。特工只有正好在广场才见得到他，属于要看调查员在不在场的情况，不写。
+      fingerprint: bc09ab768591b35353c964fa36adbe26af5f0fb2b988cd6f28c4e7a22f2f9aaa
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 原文第50页「再会亚当森」：亚当森拿着小礼盒和卡片站在门口，交给特工，拥抱后告别。
+    e_pete_final_check:
+      fingerprint: 9a83821532004ed02389cfa12d97a3c6459f326c1f22e18a2d4c54bdf68fcb78
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 原文第20页：正式演出当天白天，皮特会亲自到中控室做最后检查；这件事本身就是皮特到场。
     e_paradox_arrive:
-      fingerprint: e8f2e6a2eaad56f9769638c8a79af04ba54a681b3a6f83b635ae47380de9c2a4
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 原作 p50：悖论 8 点抵达海滨公园，触发条件只有时间。特工要亲自赶到现场才见得到吉姆和酒吧顾客，属于看调查员在不在场的情况，不写。
-    e_finale:
-      fingerprint: 00eb432a532ee09b69cee6b05c9f9d44ef8d126432ea0c4097ccd5e1b2acd013
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 原文 p50：“悖论”晚 8 点抵达海滨公园、8 点 18 分开演；p52：“吉姆只身一人位于舞池的中央”，三人都在现场（打算 peter_to_park、jo_to_park、jim_to_park
-        也是 D4 20:00 到海滨公园）。p52 又写，除约瑟芬和皮特外，特工在酒吧见过的顾客都会出现，可是马蒂亚、托马斯、巴特在不在要看特工见没见过他们（马蒂亚还要看特工帮没帮过她），不是一定在场，所以没写。达夫是演出中从吉姆身上的黑线凝成的，不是狮子玩偶
-        duff_doll，也没有单独的 NPC id，所以没写。灰袍人和旁观群众不是 NPC，也没写。
+      fingerprint: ae64ce5246a0137a05ab8fbba868e2ba4518417a22ddde56ae06d0e565bae02d
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 原文第50页：「『悖论』会在晚8点就抵达这里」，悖论就是吉姆、约瑟芬、皮特三人；附录小说里，约瑟芬和皮特（缠在三脚架里）都在公园现场。达夫在腐蚀空间外依附在吉姆身上，演出中才逐渐成形。
+    e_performance:
+      fingerprint: 8e5aabbb85bb9ee58afe66d25d72088fb09bd108b2c50fc220a60dbd82d4e8e9
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 原文第52页：吉姆只身站在舞池中央，直播摄像机记录一切（皮特负责拍摄）；「除了约瑟芬和皮特」是说他们不在顾客观众之列，附录小说中两人都在现场。酒吧里的顾客要看特工见过谁才出场，不列；达夫在演出过程中才从吉姆身上逐渐凝结成形，开场时不单独出场。
     e_plaza_broadcast:
-      fingerprint: 1bda926547d983f5660d9e8d6702493d22e619ba21b898555087735475ffff3b
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 巨幕切换由时间触发。管理人员和人群都不是 NPC，演出画面只是在屏幕上转播，不算当面出现。
-    e_unkillable_short:
-      fingerprint: 6aef6e1153751c7b256900c6529abd81220580525d5734875e4a57112de83317
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 这只是时限状态变化（吉姆从此无法被击杀），本身没有 NPC 当面出场的描写，而且由时间触发，不要求特工在场。
-    e_unkillable_long:
-      fingerprint: 6587cc61257e5054a2b7757acb95d4660b75a5e65b088d46827eb7c62e3ca3f7
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 转播已断时的时限状态变化，同上，没有 NPC 当面出场。
-    e_ritual_complete_short:
-      fingerprint: 115314debb5ae0ee5963f7585e5b22282f8c74fca4b308df89b22401c0d11f7c
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 演出落幕只写现场之人从世界的认知中被抹除，属于结果叙述，由时间触发，没有 NPC 当面出场。
-    e_ritual_complete_long:
-      fingerprint: 5658d6573fee443dde96d79f489fe90ea73cf6785df1f3afb8d2d7e52f8378fc
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 延长后的演出落幕，结果叙述，同上，没有 NPC 当面出场。
+      fingerprint: 0059a16e2efe7b859768d7b6ac8b0c08d8762106da6052509c7db7b9f9a4f7ec
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 原文：广场上的管理人员一边按节奏敲着电话按键，一边慌乱地给皮特打电话，说服或行政检定成功就为特工开中控室的门。皮特只是被打电话的对象，人不在广场。
+    e_rite_done:
+      fingerprint: 4023a38cdb1ef586ae6408d35d19989b04851b4bc1b862af765e6efb1558d66d
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 只是演出满 2 小时完成、转入结局的时间节点，没有指定地点，也没写 NPC 当面做什么；公园里的人此前已随演出事件出场。
+    e_rite_done_long:
+      fingerprint: f78fa55d222967043d77aacb12e999b06d382b8fba9628f531bd7fdd63d5e0b9
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 同上，转播中断后演出满 4 小时完成、转入结局的时间节点，没写 NPC 当面出场。
   npcs:
-    kandi:
-      fingerprint: 784f26b7db068ce346ee77f35f92fbb51d4c6f80e3e4fb69a28bcbd7996cc5d8
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 称呼、目标、性格、说话方式、所知都已齐全，内容出自原作 p11–12“幻象：停机行动”“特工坎蒂”和附录C“联系三角洲”，没有空着的字段，保留原状。
+    candy_vision:
+      fingerprint: dcd2ce4f22bbe7a87946f1c415e40b5df9ba35fc00b460f4f1ab1f07da7ddcb7
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 称呼、目标、性格、说话方式、所知都已齐全，保留原状
+    candy:
+      fingerprint: 7cdff5e1ad3dc0f5445f0f3f725e14bad088b52e2da646209bf60ffe33da6e2a
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 已有全部字段，按要求保留原状，不改动。想要：发展人类文明、不让奥克兰发展成大规模非自然事件（附录第61页）。性格：谨慎到偏执（第12页）。说话：措辞模棱两可。未通名短称呼：电话里的主管。知道：黑线行动资料（含亚当森已死）、一次行动换一次联络方式、不贸然打开发给他的信息（第61页、附录C）。
     adamson:
-      fingerprint: 89bb3c0b3fa6f54e372985ff7456b60ff81c9b7cb255a276603ad63a4fd17f44
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: called（椅子上的憔悴男人）、personality、voice、goal、knows 五项都已写好，内容与原作 p9 重要角色、p15 幻象“他仍在这里”、剧院“迷途羔羊”相符（知道特工来意、“寻求选择的意义就是选择本身”、胡话里的关键词、悄悄透露两段遗忘的过去）。没有空着的字段，保留原状。
-    winnie:
-      fingerprint: 6d2fe348d4d3cf8b8ea0d9bc073975e946835d07913679f310f971c0101981b7
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 各字段都已齐全，出自原作 p13、p16“可选：让特工撞见温妮”。原作对她的着墨仅此而已，不另添案情。
-    bertha:
-      fingerprint: dbab47cd4c07c37853d7d1dd23daadd8ef64add2e5a50feda916ee0e5ab057df
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 各字段都已齐全，出自原作 p18“伯莎·史密斯”和“如果特工也在第九区工作”。调任时间前后矛盾，已在 knows 中照录。
-    former_chief:
-      fingerprint: 3bed8cebbc1ec7b9fc1bbb05d282383a9666efc612d3312ce2b597b73dc09987
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 资料里这几项都已经有了：短称呼“电话那头的男人”、性格（守口如瓶）、说话方式、想要什么，以及知道的事（特工就是来收拾亚当森东西的人；交接时说过特工可能受了精神冲击），出自原文 p18“联络前任负责人”和“如果特工也在第九区工作”。原作没写他知道别的，不再添加，保留原状。
-    austin:
-      fingerprint: 3b884bb03df7c95eaadebc1e4b9959bc345c5a35c8957c350f027ad4fceddae1
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 各字段都已齐全，出自原作 p19“奥斯丁·罗德里格”“一件小怪事”和 p20“中控室”（钥匙与密码）；保留原状。
-    peter:
-      fingerprint: fd939509926a1c00c7bee6ed579a70856a25979f90c75e015076d33f2928b633
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 资料里这几项都已经有了：短称呼“戴贝雷帽、抖腿的中年男人”、性格、说话方式（偶尔敲桌面）、想要什么，以及知道的事（正式演出时间；劫持程序和电脑在地窖；亲手录制、剪辑并上传预告片），出自原文
-        p6、p17、p20、p25、p27。没有空着的字段，保留原状。
-    josephine:
-      fingerprint: 8a1e158564bac692125d96ba2022a185886edec0a99823b414ba76798284f08f
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 各字段都已齐全，出自原作 p5–6 前史和 p26“约瑟芬·莱特”；保留原状。
-    jim:
-      fingerprint: c11edc872158db452a72ad5ebf18cb38cbc865a27108377a9818f4ea9853e164
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: called（戴牛仔帽的围巾男子）、personality、voice、goal、knows 五项都已写好，依据原作 p9、p28：夜里独坐吧台、措辞奇怪、两个例外的承认、谈卡尔克萨、绕开目的的反问、对
-        SI 影片的回应。原作没有写他还知道别的事，不另添案情，保留原状。
-    mathia:
-      fingerprint: fbc2a43ba626e0fd718204a091e9416e91b417fa0ef94b8182ff73d159fae764
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 各字段都已齐全，出自原作 p29“马蒂亚·哈尔斯”和《失灵》段落；保留原状。
-    thomas:
-      fingerprint: 999058427cf91c379db1a4db435146c9e22273aabac5bf5d28835e36a1e72b78
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 各字段都已齐全，出自原作 p30“托马斯·汤姆森”“托马斯的末世论”；保留原状。
+      fingerprint: 4f0cacb5eefd0443730696d9c40f131d410a31b8c870fe77828e35124b593a0b
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 各字段齐全，保留原状
     bart:
-      fingerprint: e231608f7f9c25854536fde69f29d67e1bd890cebbbac8a356b5e64b4f51e8ab
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 资料里这几项都已经有了：短称呼“戴细框眼镜的短发男人”、性格、说话方式、想要什么，以及分三种情形写的知道的事（现实电话里的巴特、酒吧里另一个现实的巴特、彼岸摩天大楼上的巴特），出自原文
-        p12“叙诡：特工的家人与队友”和 p30“巴特·伯格曼”。没有空着的字段，保留原状。
+      fingerprint: b8619d081ed37044784e12f89256363a066f45258cd4aa207e527c143f735ac7
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 已有全部字段，按要求保留原状，不改动。想要、性格、说话、短称呼都已写好。知道：已调离奥克兰，对新的不幸一无所知（第12页）；另一现实的巴特在执行「停机行动」，追踪特工A（酒吧人物部分）。原作没有更多他知道的事可补。
+    bertha:
+      fingerprint: bd025fa3e3dd5631624087637acd565bd45cff5c2e901220e2c699d89da616b1
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 各字段齐全，取自原文第18页，保留原状
+    prev_chief:
+      fingerprint: fc9a29b78dc7ca03dfb9e4ca44895faf989e14ef39a170d5ad05a4d1e7043dc9
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 只补了说话方式（依据第18页：受高层叮嘱守口如瓶，追问会起疑挂断）；其余字段已有
+    austin:
+      fingerprint: 8398ddb2ab27d8cc52e6454e1dd227a403ce97786cb08baa182f0727ab7f94c3
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 各字段齐全，取自原文第19页，保留原状
+    josephine:
+      fingerprint: 666cc0026e342d9324355299c1309e0f496260dfb27d6677060655d58b0984af
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 各字段齐全，取自原文第26页，保留原状
+    pete:
+      fingerprint: b55a1ee1a274e6a2cbf48a178b3a45197622a1ac049306fc96573ee056372ad0
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 已有全部字段，按要求保留原状，不改动。想要「吉姆！吉姆！吉姆！」、神经质又谨慎自大的性格、简短回话加抖腿、短称呼「戴贝雷帽裹毛毯的男人」都已写好。知道：正式演出时间、广场劫持程序、每天下午两点进地窖检查（第27页、第20页、第25页）。原作没有更多他知道的事可补。
+    jim:
+      fingerprint: f4cc4cad21c8837668fb080d43b9bd76c7908d27afbb322cf02b7d991db50c7b
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 各字段齐全，保留原状
+    duff:
+      fingerprint: 91c9e4f842c9988dc2d0d4dd2a3f86e8ef399bb3bf838ecc22a12d6db9f68bb4
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 只补了说话方式（原文：达夫毫无反应；预演中低频嗡嗡）。所知一项原文附录A只写了它的性质和能力（呼应剧院众人思想、腐蚀空间中有绝对权限），没写它知道什么，不编造，保持空缺
     duff_doll:
-      fingerprint: 3be0e1b4a05c20256d3a4162f79ba653900512d061186f3e0f65114c9af4ee61
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 各字段都已齐全，内容来自剧院事件“吉姆的幼年”（整理资料已写明达夫的称谓、对话与递出绘本）；没有缺项，保留原状。
-    mariano_corpse:
-      fingerprint: c69981243eed11db6fc289522838de654a6fbe7d7a50d3341757f239f0e7eb4e
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 各字段都已齐全，内容来自剧院事件“婴儿床”（整理资料已写明尸体的交流内容与请求）；没有缺项，保留原状。
-    cabbage_king:
-      fingerprint: 2310e98ba159c204d4379e9870740963af25cfeae3637d8361a7bc80532dde6d
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 各字段都已齐全，内容来自剧院事件“国王的车厢”和 NPC 卷心菜国王的资料；没有缺项，保留原状。
+      fingerprint: e2e50a1e855d888459d67dae4a3dc0d8418672a4d8c5a05b0f81c91c9379c356
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 各字段齐全，取自原文第43页，保留原状
+    mattia:
+      fingerprint: 6427237b95a248da74b17d9cc289f7c6568550cf27f7ba7d124c7ffd26aecac1
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 各字段齐全，保留原状
+    thomas:
+      fingerprint: 4cd1ba5be43dd5bb85a998c56b6903a6ddb415fc1ddd5ee2996c0120928f8025
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 各字段齐全，保留原状
+    kabachi:
+      fingerprint: 853d64fae91df6df72f3820598ac79178a40e26a72b1534d5b781f0c606ea9d9
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 各字段齐全，保留原状
     dante:
-      fingerprint: 84e36fde5559caf76a45f46666063004d4758c0d39d57c40097cd0d876282e74
-      source: 6bdaa822d9c74d659091602e14626554155a7819df9c7c78ff5e31a20b63ecc5
-      reason: 各字段都已齐全，内容来自彼岸“光辉的站台”和 NPC 但丁的资料（邀请函、清单、造梦机交易）；没有缺项，保留原状。
+      fingerprint: 1662926c563bda3b04f6d26eff0bd2b30e0695cc23382ab3e5d04360dc7a057e
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 各字段齐全，保留原状
+    winnie:
+      fingerprint: 591f050682ea28912bcf1d46a204f5edd81379db3f9011bec46639e36130a4e7
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 只补了说话方式（依据第16页：对摊牌惊人地包容，「这不是你的错」）；其余已有
+    tourist:
+      fingerprint: 5ee54d4ce1ac860e902087a63abe4e26b5da60299f77ac9e6f3afaf39bd983b9
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 只补了说话方式（依据第17页：等1D6+2小时回复，按50美元一项收费，经邮件发照片）；其余已有
+    plaza_manager:
+      fingerprint: 0644be1eeb419703082609412113bc5f0903b9c43850ab7d1b38e1fb36bd2a3b
+      source: b0b03e3c8c04e612f2541ee24e932f6a7bf29726ac87b82c2cf7537df73bd1a7
+      reason: 只补了说话方式（依据第20页：阻止改广告以免合约损失；演出当晚慌乱地按节奏敲电话按键打给皮特）；其余已有
 relations:
-- a: kandi
-  b: players
-  kind: 监管/潜在处决者
-  value: 10
-  why: 幻象中他把“停机行动”交给特工；现实中他按原则不贸然打开任何发给他的信息，特工主动暴露非自然事件被他得知时，他会毫不犹豫地带伙伴歼灭特工
-- a: adamson
-  b: players
-  kind: 战友/诱饵
-  value: 60
-  why: 他是特工记忆中救过她的上司与同伴，也是保护屏障；同时是黄衣之王的诱饵，鼓励特工唤回记忆，后期用性或好奇心引诱她
-- a: bart
-  b: adamson
-  kind: 战友情谊
-  value: 80
-  why: 原小队成员，与亚当森情谊深厚；电话里向“曾经的队友”致敬
-- a: bart
-  b: players
-  kind: 旧同事/戒备
-  value: 10
-  why: 电话里的巴特是友好的前同事；酒吧里的巴特来自另一个现实，正在追踪与特工同代号的特工A，不轻易暴露身份，特工给出惊人一致的证据才会交换信息
-- a: winnie
-  b: players
-  kind: 熟识/托付
-  value: 60
-  why: 诺拉和温妮很熟；温妮搬走时把房子托特工照看并交了钥匙，见面时包容地说“这不是你的错”
-- a: winnie
-  b: adamson
-  kind: 妻子
-  value: 80
-  why: 亚当森的妻子，他牺牲后搬离奥克兰
-- a: adamson
-  b: winnie
-  kind: 丈夫
-  value: 70
-  why: 胡话里会提到“温妮”
-- a: bertha
-  b: players
-  kind: 尊敬/回避
-  value: 40
-  why: 特工在第九区工作时：特工是老员工，受她尊敬；但上级让她不要随意回答亚当森相关的问题，所以她会回避
-- a: former_chief
-  b: players
-  kind: 知情/守口
-  value: 10
-  why: 交接时提醒过要照顾受了冲击的特工，也知道是她收拾的亚当森遗物；被追问多了会起疑并挂断
-- a: austin
-  b: peter
-  kind: 雇佣/担忧
-  value: 30
-  why: 老板为员工自豪，但皮特旷工、怠慢顾客，招来了投诉，他又怒又担心
-- a: austin
-  b: players
-  kind: 客气
-  value: 20
-  why: 奉行“顾客至上”；特工亮出官方身份后他就配合，开放办公室、交出钥匙
-- a: peter
+- a: josephine
   b: jim
-  kind: 信徒/技术顾问
+  kind: 母子兼情人、崇拜
   value: 95
-  why: 被邀为仪式见证者，见到达夫、读完《黄衣之王》后彻底成了信徒——“吉姆！吉姆！吉姆！”
-- a: peter
+  why: 她把吉姆当救世主，等了他十年，相信「他」会带她去理想之地；无条件支持他的计划，每夜在他的鞭打中得到快感
+- a: jim
   b: josephine
-  kind: 前情人/嫉妒
+  kind: 母子兼情人、仪式伙伴
+  value: 70
+  why: 归来后与母亲保持乱伦和性虐关系，毫不介意；他说自己施加或感受疼痛时「回到了一致」
+- a: pete
+  b: jim
+  kind: 狂热追随、技术顾问
+  value: 90
+  why: 尾随这对母子穿过剧院、见到达夫以后成了信徒，人生动机写的就是「吉姆！吉姆！吉姆！」，为他搭网站、劫持广场电子屏
+- a: jim
+  b: pete
+  kind: 同伴
+  value: 55
+  why: 没有介意皮特跟踪，邀他做仪式见证者，让他负责技术和转播
+- a: pete
+  b: josephine
+  kind: 前情人，带着嫉妒
+  value: 40
+  why: 他曾是约瑟芬的情人之一；吉姆把她夺走后，他只能白天和她交欢，因嫉妒去偷窥宅邸里的夜间仪式；现在在仪式上为两人递工具
+- a: josephine
+  b: pete
+  kind: 前情人、同伙
+  value: 35
+  why: 皮特曾是她的情人之一，最近街坊看到跟她回家的固定男人就是皮特；她支持皮特的计划，但对细节知之甚少
+- a: jim
+  b: duff
+  kind: 兄弟、造物
+  value: 90
+  why: 达夫是吉姆在剧院里造出的理想兄弟，他认为达夫是完美的生命，能引发真正的神迹
+- a: duff
+  b: jim
+  kind: 依附、偏向
+  value: 50
+  why: 吉姆控制不了达夫，它呼应剧院里所有人的想法，但更偏向吉姆；在腐蚀空间以外它依附在吉姆身上
+- a: duff_doll
+  b: jim
+  kind: 童年玩伴
   value: 60
-  why: 吉姆回来后，他只能在白天与她交欢；出于嫉妒跟踪偷窥她的夜晚
-- a: peter
+  why: 它陪着吉姆度过童年，目睹了他童年的悲剧，想让吉姆的绘本被画完
+- a: kabachi
+  b: jim
+  kind: 杀父案的同伙，不熟
+  value: 15
+  why: 马里亚诺被杀那晚是他捆住了马里亚诺，但他和吉姆并不熟
+- a: jim
+  b: players
+  kind: 宽厚的劝诱者
+  value: 40
+  why: 他以温和的态度对待特工，像亲眼见过一样知道特工生活里的幸事和不幸，想劝特工放弃阻挠、一起建成永恒幸福的彼岸；遭到攻击也不反抗
+- a: josephine
+  b: players
+  kind: 调情、错认的情人
+  value: 40
+  why: 白天她把特工当成几天前的情人，动手动脚；她不承认自己是悖论成员；被成功引诱时会说要把特工介绍给吉姆
+- a: pete
   b: players
   kind: 戒备
-  value: -20
-  why: 他撒谎隐瞒身份，起疑后也不会动手，但夜里会把特工的存在告诉吉姆；可以当特工与吉姆之间的中介，特工有攻击性时他就拒绝再提供信息
-- a: josephine
-  b: jim
-  kind: 母亲/情人/救世主崇拜
-  value: 100
-  why: 她把吉姆当救世主，无条件支持他的计划，每夜从他的鞭子里得到快感
-- a: josephine
-  b: peter
-  kind: 前情人
-  value: 30
-  why: 皮特是她众多情人之一，现在只在白天相会
-- a: josephine
+  value: -30
+  why: 他不想搭理人，被问起网站就撒谎；身份被确凿证据揭穿后承认，但只透露演出时间；不会主动攻击，夜里会把特工的存在告诉吉姆；特工如果不表现攻击性，他可以帮忙引见吉姆
+- a: adamson
   b: players
-  kind: 调情/隐瞒
-  value: 20
-  why: 白天对特工动手动脚地调情，对悖论的事说谎；被引诱后想“把你介绍给吉姆看看”
-- a: josephine
-  b: mariano_corpse
-  kind: 亡夫/包庇真凶
-  value: -40
-  why: 婚姻长年苦闷压抑；马里亚诺死后她立刻知道是吉姆干的，并协助警方草草结了案
-- a: jim
-  b: josephine
-  kind: 母子/仪式伴侣
-  value: 60
-  why: 每夜与她举行性虐的“爱之仪式”，说这让他“回到了一致”
-- a: jim
-  b: peter
-  kind: 盟友
+  kind: 诱饵、暧昧的旧友
   value: 50
-  why: 不介意皮特跟踪，邀他做仪式见证者，后来让他当技术顾问
-- a: jim
-  b: players
-  kind: 邀请/劝说
+  why: 他是黄衣之王借亚当森形象设下的陷阱，平静地配合特工的「任务」，后来用性或好奇心引诱特工唤回记忆；在彼岸他只是送邀请函的「朋友」
+- a: adamson
+  b: winnie
+  kind: 夫妻
+  value: 60
+  why: 温妮是他的妻子，他的胡话里会出现「温妮」
+- a: winnie
+  b: adamson
+  kind: 妻子，已经放下
   value: 40
-  why: 对特工温和宽厚，从不生气；列举她的不幸，问她能否构建永远幸福的生活，终幕劝她放弃阻挠
-- a: jim
-  b: mariano_corpse
-  kind: 弑父
-  value: -80
-  why: 1995年借剧院进入书房，让喀巴奇·劳捆住父亲后枪杀了他
-- a: jim
-  b: cabbage_king
-  kind: 崇拜
+  why: 她想放下过去，问起亚当森时说他应该在做自己真正喜欢的事
+- a: winnie
+  b: players
+  kind: 托付、包容
   value: 60
-  why: 谈卡尔克萨时，毫不掩饰对旅途中遇到的喀巴奇·劳国王等人的崇拜
-- a: cabbage_king
-  b: jim
-  kind: 旧同伙/不熟
-  why: 马里亚诺谋杀案中是吉姆的同伙，但和他不熟
-- a: cabbage_king
+  why: 她搬离奥克兰时把钥匙交给特工、托特工照看房子；特工向她摊牌时，她说「这不是你的错」
+- a: bart
   b: players
-  kind: 视回答而定
-  why: 见面就问特工是否认为自己在一本书里：答“是”就友好，答“否”就突然攻击
-- a: mariano_corpse
-  b: jim
-  kind: 怜悯/怀疑
-  value: 50
-  why: 蕴藏着吉姆对自己追求的怀疑，带着强烈感情希望吉姆和约瑟芬得到解脱
-- a: mariano_corpse
+  kind: 前队友，重情义
+  value: 70
+  why: 黑线行动里的老队友，后来调去旧金山，不知道特工新近的不幸；另一个现实的巴特在追查与特工同代号的特工A，要有惊人一致的证据才肯交换信息
+- a: bart
+  b: adamson
+  kind: 已故的队友
+  value: 60
+  why: 他在电话里向「曾经的队友」致敬，说亚当森早该进坟墓
+- a: candy
   b: players
-  kind: 求助
-  value: 50
-  why: 请求特工阻止仪式，并告诉她要在子宫之外切除脐带
-- a: mathia
-  b: jim
-  kind: 仰慕
-  value: 50
-  why: 2月8日夜那位年轻客人认可了她的才华，她被这个学识丰富的年轻人震撼，此后灵感大发
-- a: mathia
+  kind: 谨慎的主管，随时可能变成清除者
+  why: 如果听说特工在执行「他」布置的任务，他不否认，模棱两可地指导，同时派人监视：「如果有必要，除掉他。」特工主动暴露非自然并被他得知时，他会带伙伴出马歼灭特工；特工带证据申请权限，行政检定成功就能从他那里要到资料
+- a: candy_vision
   b: players
-  kind: 好奇/潜在援手
+  kind: 下达任务的上级（幻象）
+  value: 20
+  why: 他把「处理亚当森」的停机行动交给特工后就开车离开；问起邮件真伪，他保证邮件的「真实性」
+- a: bertha
+  b: players
+  kind: 敬重、受托照顾
+  value: 40
+  why: 如果特工也是第九区的人：前任交代过特工受了精神冲击需要照顾，她也尊敬老员工；她注意到特工从 9 号起没按要求出勤，但不主动提；问起亚当森她就回避，追问具体时间会起疑
+- a: bertha
+  b: adamson
+  kind: 惋惜、被要求守口
+  value: 20
+  why: 她被告知亚当森在一次联合调查中牺牲，并收到不要随意回答的指令
+- a: prev_chief
+  b: players
+  kind: 守口如瓶
+  why: 他认得特工就是来收拾亚当森东西的人；受过叮嘱，绕开亚当森的事，被追问得紧就起疑，甚至挂断电话
+- a: austin
+  b: pete
+  kind: 雇佣、担忧
+  value: 45
+  why: 他以员工为豪，嘴上骂皮特失踪、误了客户，但亮出官方身份要进皮特办公室时，他掩饰不住担忧
+- a: pete
+  b: austin
+  kind: 雇佣，已经疏离
+  value: -10
+  why: 皮特忘了事业，一两个月来心不在焉，这两天不来上班，客户的需求也不处理
+- a: austin
+  b: players
+  kind: 客气配合
+  value: 20
+  why: 他顾客至上，乐意聊天；以私人空间为由婉拒特工进皮特的办公室，但出示警方等官方身份就同意；看到官方材料也会交出中控室钥匙
+- a: plaza_manager
+  b: players
+  kind: 照章办事
+  value: -10
+  why: 他怕违反和鹿角的合约要赔钱：出示材料会带特工进中控室，但旁站阻止改广告；除非官方勒令，很难说服他关屏；演出当晚说服或行政检定成功就为特工开门
+- a: mattia
+  b: jim
+  kind: 钦佩带来灵感的人
+  value: 50
+  why: 2 月 8 日夜里，这位学识丰富的年轻客人认可了她的才华，她因此动笔写《失灵》；白天她记不清对方，夜里能想起他的样貌，吉姆在场时会为特工指认
+- a: jim
+  b: mattia
+  kind: 随手点拨
+  value: 25
+  why: 他认可马蒂亚的才华，建议她使用从脑海浮现的神秘符号，等于在她身上埋下了黄衣之王的种子
+- a: mattia
+  b: players
+  kind: 好奇的潜在援手
   value: 30
-  why: 出于好奇会帮特工分散店员注意力，特工遇险时会伸手；得到她信任后，她甚至可能在最后一夜协助阻止演出
+  why: 出于好奇她愿意帮些小忙；简单的警告反而激起她的好奇；特工遇险时她会伸出援手；取得她的信任后，她甚至能在最后一夜协助特工
+- a: kabachi
+  b: players
+  kind: 居高临下，取决于回答
+  why: 他见面就问「你是否认为自己在一本书中」：答是就友好，答否就突然攻击
 - a: dante
   b: players
   kind: 交易对象
   value: 30
-  why: 清单上有特工的名字；他想用造梦机换特工的血和一段回忆，以取回邀请函
-- a: duff_doll
+  why: 特工的名字在他的清单上，把造梦机卖给名单上的人，他就能拿回邀请函
+- a: tourist
   b: players
-  kind: 搞怪/托付
-  value: 20
-  why: 把特工当成“格林伍德十世”，递给她未完成的《瓦普内克剧院》
+  kind: 见钱办事
+  why: 先收 50 美元才给位置，再付 50 美元才发照片
 ties:
-- id: tie_adamson_rescuer
-  hook: 亚当森是曾在一次非自然事件中救下特工、把她带进三角洲同一小组的上司兼战友（原作诺拉设定）；自建调查员可换成调查员背景里那位“救过自己、引自己入行的人”，但他已在黑线行动中牺牲这一点不变。
+- id: tie_adamson_bond
+  hook: 亚当森是特工在 DG 小组里合作过数次的队友和挚友，原作建议两人可以互为 DG 重要关系；这层情分正是黄衣之王借他的形象下诱饵的原因，他已死于黑线行动这一真相不因此提前揭开。
   npc: adamson
   fits:
   - 重要之人
-  - 职业
-- id: tie_winnie_friend
-  hook: 温妮是特工的旧友，原作写诺拉和她很熟、喜欢她烤的小甜饼；亚当森死后她搬离奥克兰，临走把林登街房子的钥匙托付给了特工（特工不记得这件事）。
-  npc: winnie
-  fits:
-  - 重要之人
-- id: tie_adamson_house
-  hook: 林登街 2441 号是特工常去考克斯夫妇家做客的地方，后来又被她当作安全屋；包里那把考克斯家的钥匙就是这段关系留下的东西。
-  place: adamson_home
-  fits:
-  - 意义非凡之地
-  - 宝贵之物
 - id: tie_bart_teammate
-  hook: 巴特是黑线行动中和特工一起撤离、一起中毒昏迷的原小队队友，事后调离奥克兰；他的电话号码特工应当还留着。
+  hook: 巴特是黑线行动三人组里的另一人，和特工一起被毒气熏倒后获救，一两个月前调往旧金山；他的电话号码特工本来就有，可以作为在家打电话的对象（c_bart_call 照原条件给出）。
   npc: bart
   fits:
   - 重要之人
   - 职业
-- id: tie_kandi_handler
-  hook: 坎蒂是特工在绿色三角洲的联络主管，特工熟悉他的习惯（每次行动换一种联络方式，从不在明亮或信号好的地方见面），这正是午夜来访让她觉得不对劲的依据。
-  npc: kandi
-  fits:
-  - 职业
-- id: tie_bertha_boss
-  hook: 特工的公开身份若也在 NPPD 第九区（预设诺拉即是），伯莎就是一月初调来的新上司，敬重她这个老员工，也知道她 9 号起没按要求出勤但不会主动提。
-  npc: bertha
-  fits:
-  - 职业
-- id: tie_blackline_site
-  hook: 奥克兰郊区那座炸塌的废弃化工厂是亚当森死去、特工被救出的地方；它在剧院里以“渐淡的伤疤”重现，背景里的创伤之地可以直接对上这里。
-  place: theatre_scar
-  fits:
-  - 意义非凡之地
-- id: tie_seaside_family
-  hook: （补全，原作没写）海滨公园是奥克兰新一代家庭喜欢去的地方，调查员一家可能常在周末带孩子来这里散步；这只给地点加一层私人分量，不决定终演那晚家人在不在场。
-  place: seaside_park
-  fits:
-  - 意义非凡之地
-  - 重要之人
-- id: tie_dream_capsules
-  hook: 造梦机旁箩筐里的胶囊多半标着特工重要之人的名字（原作），但丁的清单上也有特工和她在意的人；调查员背景里最重要的那个人可以写在其中一枚胶囊上。
-  place: theatre_dream
+- id: tie_winnie_keys
+  hook: 温妮搬离奥克兰时把林登街 2441 号的钥匙交给特工、托他照看房子，特工却不记得这件事；若背景里两家是世交，可以加重她在后期露面时那份包容的分量（原作建议她在后期出现）。
+  npc: winnie
   fits:
   - 重要之人
-- id: tie_jim_happiness
-  hook: 吉姆问起目的时会举出特工生活里的幸事和这几天的不幸，最后问“我们是否可以构建一个永远幸福的生活？”；调查员背景里的信念（比如守护家人的幸福）可以作为他挑战的对象。
-  npc: jim
+  - 宝贵之物
+- id: tie_safehouse
+  hook: 失忆前特工一直把亚当森住所当作自己的安全屋，二楼那张挡住窗户的床就是他自己挪的；被问起时只答「温妮搬离时托你照看」，故意露一个破绽。
+  place: adamson_house
   fits:
+  - 意义非凡之地
+- id: tie_card_college
+  hook: 客厅书堆里有《纸牌大学（第二卷）》，原作说特工家里或许有第一卷；可以写成两人互借着读的一套书，让特工在书堆前停下来（书被看成《瓦普内克剧院》仍须有效腐化 >25）。
+  place: adamson_living
+  fits:
+  - 宝贵之物
   - 思想与信念
-- id: tie_other_home
-  hook: 彼岸里特工的家比记忆中更像她想象中的样子，不幸和矛盾都没有了；调查员背景里的家和家人可以照这个样子在那里出现。
+- id: tie_candy_handler
+  hook: 坎蒂是特工在 DG 的主管，以谨慎到偏执闻名，一次行动换一次联络方式；特工对他的了解让深夜登门的幻象坎蒂显得可信，也留下了可以察觉的不合常理之处（真坎蒂从不在亮处碰头，可简报本身可以不自洽）。
+  npc: candy
+  fits:
+  - 职业
+  - 思想与信念
+- id: tie_nppd_colleague
+  hook: 若特工本人在 NPPD 第九区任职（原作给的可选身份），这里就是他和亚当森共事的办公室：前任负责人交代过特工受了精神冲击需要照顾，伯莎尊敬他这样的老员工，也注意到他从 9 号起没按要求出勤，但不会主动提起；调查亚当森的办公室仍须伯莎许可。
+  place: nppd_office
+  fits:
+  - 职业
+  - 意义非凡之地
+- id: tie_prev_chief_voice
+  hook: 若特工是第九区的人，已调走的前任负责人就是他的老上司，认得他的声音——正是特工本人来收拾过亚当森的东西；对方只会说原作写的那句话，追问紧了就起疑、挂电话。
+  npc: prev_chief
+  fits:
+  - 职业
+  - 重要之人
+- id: tie_home_family
+  hook: 特工的家人就睡在卧室里，是附录 C 那些生活压力最先落到的人：会被深夜出门吵醒、看见他对着空气比划，见得多了就偷偷联系心理医生，手指关节也可能敲出那种节奏（按突发事件的原条件使用）。
+  place: agent_home
+  fits:
+  - 重要之人
+  - 意义非凡之地
+- id: tie_waterpark_childhood
+  hook: 补全：若特工从小在奥克兰长大，他可能在 1995 年关停以前跟家人去过夜间水上公园，对改成海滨公园后的现在也有印象；这份回忆只用来渲染气氛，不能代替团圆照、字母游戏的智力（困难）检定或光带地图来确定演出地点。
+  place: waterfront_park
+  fits:
+  - 意义非凡之地
+- id: tie_plaza_evenings
+  hook: 补全：特工或他的家人有晚上去中央广场看小型歌舞演出的习惯，这样 2 月 18 日晚的转播威胁就落在他熟悉的人身上；在那之前广场一切正常，不提前给出转播的信息。
+  place: central_plaza
+  fits:
+  - 意义非凡之地
+  - 重要之人
+- id: tie_other_family
+  hook: 进入彼岸后，特工的重要之人会出现在「去除了不幸与矛盾」的家里——伴侣收拾着行李，激动地问什么时候出发，正好和现实中日渐崩坏的家庭形成对照。
   place: other_home
   fits:
-  - 意义非凡之地
   - 重要之人
-- id: tie_pd_contact
-  hook: 原作写特工可以说服奥克兰市警或“自己熟悉的相关部门”帮忙辨认照片里的人，所以执法背景的调查员可以在警署档案室有个熟人；有熟人也照样要过原作的说服检定，等的时间也照旧。
-  place: oakland_pd
+- id: tie_dante_list
+  hook: 但丁的清单上除了特工的名字，还有特工的重要之人的名字（原作明示），造梦机车厢箩筐里的透明小盒也多半标着这些人；守秘人可以从调查员背景里挑一位重要之人填进去。
+  npc: dante
   fits:
-  - 职业
-- id: tie_horn_media_client
-  hook: （补全，原作没写）广告、传媒或商圈管理背景的调查员可能和鹿角传媒打过交道，认识奥斯丁；看皮特办公室要出示官方身份、拿中控室钥匙要过说服检定，这两条门槛照原作不变。
-  npc: austin
+  - 重要之人
+- id: tie_masked_dead
+  hook: 若特工的背景里有已经去世的亲人或战友，彼岸边缘灰袍人的面具下可以是他们的脸（原作写面具下有熟悉的面孔，甚至有逝去的亲人）。
+  place: other_edge
   fits:
-  - 职业
-- id: tie_mathia_reader
-  hook: （补全，原作没写）爱读或写恐怖小说的调查员可能在本地写作圈里听说过这位旅居奥克兰、还没成名的荷兰作家；借这层关系更容易和她搭上话，但看《失灵》仍要等到夜里，并过原作的交涉检定。
-  npc: mathia
-  fits:
-  - 思想与信念
-  - 职业
+  - 重要之人
 mechanics:
 - name: 腐化值
-  rules: 腐化值＝个体＋环境＋时间，对玩家不可见；到原作所说的“末期”（如抵达海滨公园、e_paradox_arrive 时）才明示，并设 corruption_revealed。个体初值 1；调查本案每过一天
-    +3；第一次目击黄印 +4；第一次向他人传递黄衣之王 +2，之后每次 +1；第一次进入剧院 +6；识破幻象 -2，失败 +2；服用精神抑制类药物临时 -5。环境：亚当森住所 3、皮特办公室 3、闹钟酒吧及地窖
-    5、格林伍德宅邸 10、吉姆卧室 15、剧院与彼岸 30，其余现实地点 0；演出当晚中央广场和海滨公园原文只写“陡升”，由守秘人用 env 动作临时设定。时间：夜晚 18:00–06:00 +10（起止为
-    AutoKeeper 补充），剧院与彼岸不计时间腐化。首次达到 10/20/25/30/35/40/60 时设对应 corr_ 标记，但幻象阈值按此刻数值判断。正文中散见的“腐化+X”由守秘人用
-    add 动作记入，例如：看预告片 +1，反复观看或灵感认出自己 +2；进入酒吧、地窖、宅邸各 +1；哼唱或演奏富鲁格号乐谱 +3；听吉姆谈卡尔克萨 +2；听托马斯的结论 +2；向马蒂亚提供黄衣之王信息，双方各
-    +2；随身听 +1；皮特的舞会 +1；和剧院里的“自己”交流 +2；造梦机每用一次 +4；第一次接触达夫 +5；注视达夫 +4；营救人员进入酒吧 +2。区间表现：1–5 几乎没有幻象；6–20 偶尔出现；21–40
-    持续出现，见到幻想人物，开始注意到剧院；41–60 开始造访彼岸并与现实混淆；更高则难以离开彼岸。
-  why: 全模组：决定酒吧开没开、地窖门、剧院通道、光带、幻象人物和终幕判定
-  plugin: corruption
+  rules: 有效腐化值 = 个体腐化 + 环境腐化 + 时间腐化（夜晚 +10；剧院和彼岸不加时间腐化）。个体初始 1，不给特工看（建议终演抵达海滨公园时明示）。环境：亚当森住所 3、皮特办公室 3、闹钟酒吧
+    5、格林伍德宅邸 10、吉姆的卧室 15、剧院与彼岸 30。个体变化：调查中每过一天 +3；第一次目击黄印 +4；第一次向他人传递黄衣之王 +2，之后每次 +1；第一次进入剧院 +6；成功识别幻象
+    -2，失败 +2；吸食精神抑制类药物临时 -5；另按各线索、事件、地点写明的增减记（如进酒吧 +1、进宅邸 +1、进地窖 +1、预告片 +1/+2、随身听 +1、听吉姆谈卡尔克萨 +2、哼唱或演奏
+    SI 乐谱 +3、向马蒂亚透露黄衣之王双方 +2、营救人员进酒吧 +2、首次接触达夫 +5、目击达夫 +4、尤里卡后醒来 +4、终演抵达检定成功 +5）。插件据此维护 corr_N（有效腐化 ≥N）和
+    self_25/self_50（个体腐化 >25/>50）。结局时：阻止广场转播恢复 1D6 理智并减等量腐化；阻止最终演出恢复 2D6 理智并减等量腐化；找到《黄衣之王》但没读减 1D8 腐化；成功阻止后腐化短时间大幅下降、幻境坍塌。区间效果：1–5
+    几乎无幻象；6–20 偶尔；21–40 持续出现幻想人物、文本，注意到剧院；41–60 开始造访彼岸；更高很难离开彼岸。
+  why: 全模组：幻象阈值、剧院门（阈值 30）、酒吧显现（>20）、地窖门（25）、经剧院进彼岸（个体 >25）、二月十二日之夜（35）、各线索前置 corr_N，以及结局结算。
+  plugin: shiling_corruption
   runs: 插件
-- name: 识破幻象
-  rules: 特工怀疑眼前是幻象时：腐化 <40 做意志检定，加一个惩罚骰（原文意志*5-20）；腐化 ≥40 做意志困难检定（原文意志*5-40）。成功腐化 -2，失败 +2（用腐化插件记入）。幻象不真实存在，但会影响功能，例如幻象里手被割伤，现实中仍握不稳枪。腐化
-    20 起部分幻象常驻（黑色巨石、上涨的湖水、天空光带）。
-  why: 附录B 幻象；雨中交合中反抗用同一检定，造梦机戴眼镜也用意志检定加一个惩罚骰
-  runs: 核心规则
 - name: 腐化值检定
-  rules: 掷 D100，不超过此刻腐化值为成功。用在：想主动离开剧院时（失败为“虚假的离场”，之后被揭穿时 SAN 0/1D4）；抵达海滨公园演出现场时做“腐化值+10%”检定，成功则腐化 +5，并被拉入彼岸的边缘；在现实中疯狂发作时，成功则意识再入彼岸或触发彼岸事件。
-  why: 剧院“离开剧院”、终演 e_paradox_arrive、彼岸“现实中”
-  plugin: corruption
-  runs: 插件
+  rules: 以有效腐化值为目标值掷百分骰（≤ 即成功）；原文写「腐化值+10%」的就以有效腐化 +10 为目标。用在：终演抵达海滨公园时（腐化+10%，成功腐化 +5 并被拉入彼岸）；想离开剧院时失败则进入「虚假的离场」（来到与现实无异之处，直到鲸鱼声、铁路浮现，才发现从未离开，理智
+    0/1D4）；现实里疯狂发作时成功则意识进入彼岸或触发彼岸事件。
+  why: 海滨公园终演、剧院离场、彼岸进入。
+  runs: 守秘人
+- name: 识别幻象
+  rules: 特工怀疑眼前是幻象时：有效腐化 <40 做 意志 检定（困难，原文 意志×5-20），≥40 做 意志 检定（极难，原文 意志×5-40）。成功个体腐化 -2，失败 +2（由 shiling_corruption
+    记）。幻象虽不真实但影响功能（幻象中割伤手就握不稳扳机）；叙诡不提供错误信息误导调查，特工问出难以躲过的问题时如实回答。
+  why: 所有阈值幻象、附录 B 幻象事件、坎蒂与亚当森的幻象。
+  runs: 核心规则
 - name: 心想事成
-  rules: 在腐化之地中：简单愿望不需检定；主动或困难的愿望（如离开剧院）要过检定，技能值＝腐化值，且须持续想象。无论成败魔法值 -1D6、理智 0/1D2、腐化 +2。分阶段：前期特工尚未意识到这项能力时，守秘人暗中代掷，成功则以隐晦方式实现并伴随乏力眩晕，只扣魔法值；中期特工主动请求，仍由守秘人掷骰，但公示点数，不解释成败，直接描述结果，受完整惩罚；末期腐化值明示后由特工自己检定，完整惩罚。撑过八次鞭子（whipped）后检定
-    +20。争夺叙事权（如地窖里吉姆召出蛇来捆绑）时，双方以“意志＋腐化值”对抗，特工无论如何都受完整惩罚。愿望总以意想不到的形式实现。NPC 的心想事成：吉姆 60、约瑟芬 35、皮特 20、达夫
-    99。
-  why: 剧院、彼岸、被困地窖、终演中吉姆的恢复
-  plugin: corruption
-  runs: 插件
-- name: 幻象阈值与通道
-  rules: 各处写的“阈值 X”指此刻腐化值的最低要求，要按当下数值判断，不按曾经达到的标记。达到 30：亚当森卧室、皮特办公室、酒吧铁门、宅邸书房、吉姆卧室窗户与储物间柜门都变成通往剧院的门，相应通路的
-    blocked 由守秘人解除。腐化 <30 时去开酒吧铁门，它只是一幅钉在墙上的画，SAN 0/1D3，腐化 +2。地窖门的阈值是 25：低于 25 时它是一幅画着门的装饰画，掀开这幅画就变成木门，SAN
-    0/1D3，腐化 +2。酒吧 ≤20 时看起来是倒闭的玩具店，执意进入 SAN 0/1D3，腐化 +2。巴特阈值 21，托马斯阈值 30；亚当森卧室里“他仍在这里”阈值 7。离开卧室后再回来时若腐化
-    <7，尸体不翼而飞，准备的材料变成潦草的图画。
-  why: 所有地点的守秘人须知与通路
+  rules: 腐化空间（被腐化的地点、剧院、彼岸）中的特殊技能，技能值 = 有效腐化值。简单愿望不检定；主动或困难的（如离开剧院）要检定。无论成败：毅力 -1D6，理智 0/1D2，腐化 +2。前期守秘人暗骰，成功就隐晦实现，伴随失力晕眩，只扣毅力；中期特工主动请求，守秘人检定但公开骰点，不解释成败直接描述结果，完整惩罚；末期腐化值明示后特工自己掷，完整惩罚。剧院中的心想事成会以意想不到的形式实现，代价更深。经历完整「八次鞭子」仪式并与吉姆交流后，心想事成检定
+    +20%。
+  why: 剧院与腐化空间内的愿望、离开剧院、地窖午夜对抗吉姆、终演。
   runs: 守秘人
-- name: 离开剧院与彼岸
-  rules: 剧院事件结束后可能被动离开（如“吉姆的幼年”之后进入现实中的吉姆卧室）。主动离开要过腐化值检定：成功后，下一个打开的包厢映出扭曲的现实光景，穿过即抵达希望去的地点；没有明确去处就回自己家、亚当森家或进入时的位置；只能回到造访过且已被腐蚀的现实地点。个体腐化
-    >25 时可经剧院进入彼岸。彼岸只有两种离开办法：找到剧院站台登上停靠的剧院（要出示邀请函），或借造梦机回到现实。在剧院或彼岸中行动照样消耗现实时间（“走神”）；终幕只调彼岸与剧院事件的顺序，现实按客观时间走。可选的“时间的把戏”：出入时间不一致，向特工希望的方向偏移。
-  why: 剧院、彼岸、终幕运行建议
+- name: 争夺叙事权
+  rules: 两个被腐化的角色在腐蚀空间中争夺对空间的改写时，各以 意志×5 + 有效腐化值 对抗；特工无论成败都受心想事成的完整惩罚（毅力 -1D6、理智 0/1D2、腐化 +2）。参考值：吉姆腐化
+    60、约瑟芬与皮特 35、达夫心想事成 99%、在腐蚀空间有绝对权限。
+  why: 午夜地窖吉姆召蛇捆绑时的对抗、剧院与彼岸中与悖论的冲突。
   runs: 守秘人
-- name: 造梦机
-  rules: 尝试理解构造 SAN 0/1；每使用一次腐化 +4。戴上眼镜后被强制拉回“现实”继续行动，并做意志检定（加一个惩罚骰）：成功则清楚知道自己正在用机械观察，可以主动回到车厢。无论成败，现实剧情只前进半天，就被强行拉回车厢：“请植入一枚新的胶囊。”投入新胶囊后以对象的视角进入（同样过意志检定），最多两小时被弹出：“警告。胶囊匹配度过低，已弹出。”它不能逆算，遗传物质耗尽自动暂停。但丁以血液和一段回忆交换造梦机；要用胶囊体验，先得给他血。
-  why: theatre_dream、other_station
+- name: 终演进度与击杀吉姆
+  rules: 悖论 D4 20:00 抵达，20:18 开始。演出持续 2 小时；转播被中断（broadcast_cut）则延长到 4 小时（结局事件已按两个时点写）。吉姆被人群环绕，外面无法开枪，须挤进去（接彼岸边缘）。攻击或干扰参与者不引起反抗，只有特工是施暴者；射杀吉姆时他不反抗。海滨公园刚开始被腐化，起初心想事成的修复速度抵消不了子弹等高杀伤武器；随时间吉姆恢复越来越快；演出结束前最后半小时内仍未杀死他，他就像在剧院一样无法被杀死，只能等仪式结束。吉姆死亡（jim_dead）仪式即终止，参与者瘫倒，只剩铜管声。期间特工越来越难把意识维持在现实，感到现实时间流逝变快（在彼岸的行动消耗现实时间）。
+  why: 海滨公园终幕与 e_rite_done / e_rite_done_long 的时限。
+  runs: 守秘人
+- name: 达夫不可攻击
+  rules: 特工试图攻击达夫时，产生念头的当下就感到已经攻击过，随即发现实际什么也没做（弹夹仍满、人在原地）；对达夫无伤。发现这一悖论理智 0/1D4。注视达夫理智 1/1D8、腐化 +4；首次接触腐化
+    +5。达夫在腐蚀空间外依附吉姆；在剧院或彼岸，达夫使吉姆不会死亡（拉来另一个可能性的吉姆替代）。
+  why: 通往愉悦之路、二月十二日之夜、终演。
+  runs: 守秘人
+- name: 剧院与腐化地的生死
+  rules: 在酒吧、宅邸中死亡者，若当时有效腐化 >20 会诡异复活。剧院和彼岸里生死没有意义；剧院乘客杀不死，伤口下是棉花和齿轮。与现实仍有关系者（特工、悖论成员）在剧院或重度腐蚀之地以外死亡，就成为乘客永远徘徊。二月十二日之夜攻击乘客伤口诡异自愈（理智
+    0/1），攻击吉姆则化为黑线、被新的吉姆替代（理智 0/1D4）。
+  why: 酒吧、宅邸、剧院、彼岸中的暴力。
   runs: 守秘人
 - name: 八次鞭子
-  rules: 连续鞭打 8 次，每两次受 1D2 伤害、SAN 0/1，并过体质检定，否则晕倒，醒来时三人已经不在；后背烙下黄印形的伤痕；腐化增加等于仪式中失去的理智总值。撑过后吉姆与约瑟芬邀请特工一同交媾，皮特摊手鼓励；完成整个仪式
-    SAN 0/1D6、腐化 +2，设 whipped，此后心想事成 +20。发现身上刻的是黄印另 SAN 0/1D3、腐化 +2。特工可随时终止逃离，他们不阻拦。伤害、检定、理智按核心规则结算，腐化用插件记入。
-  why: e_pleasure、被困地窖没能逃脱时
+  rules: 吉姆邀请特工加入与神联系的仪式，连续鞭打 8 次：每两次 1D2 伤害、理智 0/1，并做 体质 检定（原文 体质×5），失败晕倒（醒来三人已不在）。背后烙下黄印状伤痕；本次仪式的理智损失总和加到个体腐化。撑过后吉姆和约瑟芬邀请交媾，完成整个仪式理智
+    0/1D6、腐化 +2；之后可与平静的吉姆交流得到剧院知识，此后心想事成检定 +20%。发现身上刻的是黄印，额外理智 0/1D3、腐化 +2。特工可随时终止逃离，他们不阻拦。经历过就略去「通往愉悦之路」。
+  why: joy_car，以及午夜地窖没逃脱时（e_cellar_midnight）。
   runs: 守秘人
-- name: 不死与复活
-  rules: 闹钟酒吧和格林伍德宅邸中死亡的人，若腐化 >20，会以诡异姿态复活。剧院乘客不能真正被杀死，被破坏的部分以难解的形式恢复，伤口下是棉花和齿轮。尚与现实有关的人（特工、悖论）在剧院或其他严重腐蚀地之外死亡，会成为永远徘徊的乘客。达夫让吉姆在剧院或彼岸中不会死亡：攻击他只会让另一个可能性的吉姆替代（目击
-    SAN 0/1D4）。只有在被腐蚀之地以外杀死吉姆，或在演出最后半小时之前于现场将他击杀，才能终止仪式。
-  why: 酒吧、宅邸、剧院、二月十二日之夜、k_stop
+- name: 二月十二日之夜的留场检定
+  rules: 预演开始后可立刻逃离；选择留下先做 意志 检定暂免成为观众，失败即尤里卡（eureka）。迈向高潮时目击理智 1/1D6、腐化 +3；之后留下的每两轮做 意志 检定（困难），失败就成为仪式一员、尤里卡。呼叫外援：DG
+    说会尽快处理但不是今晚，并导致之后 DG 主动接触；市警来也被拉入；呼援算向外传递腐蚀，腐化 +2。尤里卡后离开剧院在叙诡前那天的次日某处醒来，腐化 +4，此后可进入彼岸。
+  why: e_feb12（阈值 35，夜里在酒吧，尽量放在接近结束）。
   runs: 守秘人
-- name: 达夫的特性
-  rules: 第一次接触达夫腐化 +5。注视达夫：视线被黑线吸住无限放大，SAN 1/1D8、腐化 +4。攻击达夫进入“静止姿态”：特工以为自己已经攻击过，实际上什么也没做（弹夹仍满，人还在原地），察觉这个悖论
-    SAN 0/1D4。在被腐蚀的空间里达夫有实体和绝对话语权，其他地方依附在吉姆身上；行为不受吉姆控制，但更倾向于吉姆的想法，特工可以尝试改变它，非常困难。
-  why: 通往愉悦之路、二月十二日之夜、终演
+- name: 被困地窖
+  rules: 悖论发现特工进地窖就偷偷锁门（cellar_locked），晾到午夜。逃脱：通风口附近有手机信号、皮特电脑连着网线；钝器 + 力量 检定（原文 力量×5）破门；向路人求救做 魅力 检定（原文
+    魅力×5），成功路人进酒吧营救或报警（市警可能找不到门当假报警，或约瑟芬说不知道里面有人）。营救人员进入酒吧即接触黄衣之王，腐化 +2。半夜有效腐化 ≥30 时场景约半小时内渐变成列车，期间可立刻逃回现实，转变结束仍在就进入剧院（理智
+    0/1D6，腐化 +6）。午夜约瑟芬和吉姆来访：吉姆召蛇绊倒捆绑，可用心想事成对抗或 敏捷 检定（原文 敏捷×5）躲过逃出（到剧院走廊，不追）；没逃脱转「八次鞭子」。
+  why: bar_cellar，e_cellar_trap / e_cellar_midnight。
   runs: 守秘人
-- name: 终演时限与吉姆的恢复
-  rules: 8 点 18 分开演，持续 2 小时；中央广场转播被切断则延长到 4 小时。外面无法向吉姆开枪，须挤入人群；挤进去后来到彼岸的边缘，配枪不知所踪，吉姆劝说特工，交谈后回到人群。参与者受攻击都不反抗。吉姆借心想事成恢复，起初抵消不了子弹等高杀伤武器，之后越来越快；进入最后半小时（jim_unkillable）后无法被击杀，只能等仪式结束。吉姆一死，仪式立即结束（performance_stopped），腐化在短时间内大幅下降。钟点由事件
-    e_finale、e_unkillable_*、e_ritual_complete_* 触发。
-  why: 终幕“终止演出”“射杀吉姆”
+- name: 中控室破解与皮特巡检
+  rules: 开门：钥匙在商场管理人员、皮特、奥斯丁手里；工艺(锁匠) 检定可开锁，但内外有监控，须隐藏身份否则被起诉。电脑密码：计算机科学 困难检定 + 1D4 小时（奥斯丁有密码）。进入后 1D2
+    小时发现与远程电脑交换数据，再 1D2 小时解除皮特控制或植入病毒摧毁转播（broadcast_cut）。管理人员旁站时阻止改广告；除非官方勒令很难说服关屏。皮特每天远程检查一次，发现端倪立刻离开酒吧来修；正式演出当天白天亲自来做最后检查（D4
+    13:00）。演出当晚管理员 说服 或 行政 成功就开门；也可破坏四块巨幕。
+  why: plaza_control 与广场转播。
   runs: 守秘人
-- name: 耗时与技能门槛
-  rules: 耗时：狂热观众 1D6+2 小时后回复（每项信息各 50 美元）；市警协助认人约 1D6 小时；破解中控电脑密码要计算机使用（困难）检定加 1D4 小时；发现中控电脑在与远程交换数据 1D2
-    小时，解除皮特控制或植入病毒再 1D2 小时；看懂劫持代码 1D3 小时；读《黄衣之王》1 小时、《无门之界》2D4 小时、《火车的历史》1D6+3 小时、《卡尔克萨王族食谱》2D6 小时；地窖转变为剧院约半小时。原文的技能门槛：艺术与手艺(音乐)
-    ≥20 认出皮特的磁带，并让他分享随身听（也可用魅力检定）；计算机使用 ≥30 旁敲侧击出皮特懂计算机，以及看懂代码；历史 ≥20 辨出托马斯的埃及史；科学(物理) ≥20 认出热寂假说；科学(司法科学)
-    ≥40 认出纸团笔迹；艺术与手艺(音乐) ≥20 听出铜管奏的是 SI 旋律。线索表里写成检定的，原文是门槛：达到即可。
-  why: 调查悖论、中控室、地窖、酒吧人物、吉姆卧室、彼岸边缘
+- name: 手提电脑与劫持代码
+  rules: 地窖货架后的手提电脑：搜寻 检定发现，计算机科学 检定破解六位密码。代码项目须计算机科学 ≥30%，读 1D3 小时才懂（劫持广场屏幕，2 月 18 日晚自动运行）。皮特每天下午两点左右进地窖检查程序。
+  why: bar_cellar 的 c_cellar_laptop / c_laptop_open / c_hijack_code。
   runs: 守秘人
-- name: 三角洲的怀疑与监视
-  rules: 怪异行径（旷工太久）、主动联络暴露自己可能已被腐化，或表明自己“正在执行某项行动”，都会引起怀疑（delta_suspects）；后者是最高等级怀疑，可能被监视甚至处决。被怀疑后 3D4
-    小时内外地调来的小队盯上特工；离开建筑时侦查检定可发现跟踪。小队几乎不干涉，发现“反常”的危险举动时镇压。终幕前已被监视的，终幕请求帮助时坎蒂立刻同意并挂断，整装的队伍出现但拒绝交流。试图甩掉或敌对：坎蒂召开新简报会暗中评估，必要时当场击杀；逃出则要避开组织已掌握的地点，不久小队可能闯入酒吧。要联系三角洲须有适当证据；以
-    YouTube 视频和被修改的屏幕代码为由申请网络管理权限，要过说服检定。
-  why: 附录C、坎蒂、end_delta
+- name: DG 怀疑与监视
+  rules: 怪异行径（旷工太久）或主动联络暴露可能被腐化，3D4 小时内外调小队盯上（dg_suspicious）；离开建筑时 警觉 检定发现跟踪。他们几乎不干涉，发现反常危险举动就镇压。联系 DG
+    表明「正在执行某项行动」直接引起最高等级怀疑，被监视甚至处决。终幕前已被监视的，终幕求助时坎蒂立刻同意并挂断，整装队伍出现但拒绝交流。试图甩掉或更敌对：坎蒂在新的简报会暗中评估，必要时当场击杀；逃出后须避开组织已掌握的地点，不久可能在酒吧遇见闯入的小队。特工主动暴露非自然被坎蒂得知，坎蒂和伙伴出马歼灭特工。申请网络权限须证据
+    + 行政 检定。
+  why: 联系 DG、日常生活崩坏、终幕 DG 结局分支。
   runs: 守秘人
-- name: 当患者被拘束
-  rules: 借警方或精神病院拘束约瑟芬、皮特、吉姆，不超过两天，他们会在夜里打开新的剧院通道（窗户或门）消失，消息经官方渠道传给特工。在监视画面或摄像头里看到对方仿佛穿过媒介消失 SAN 0/1D3；腐化
-    ≥30 的人看见通道生成过程 SAN 0/1D6、腐化 +3。
-  why: 附录C；约瑟芬、皮特拒绝离开腐蚀地界
+- name: 患者被拘束
+  rules: 约瑟芬、皮特、吉姆等被警方或精神病院拘束不超过两天，夜间以窗户或门为媒介创建剧院通道消失，消息经官方传来；在监视范围内看似穿过媒介消失，理智 0/1D3；有效腐化 ≥30 看见通道生成过程，理智
+    0/1D6、腐化 +3。
+  why: 拘捕悖论成员、结局里从监禁房间消失。
   runs: 守秘人
-- name: 家人察觉与心理医生
-  rules: 深夜出门会吵醒家人，他们可能看到特工对着空气比划，宽容地说“不会有事的，但你需要休息”。多次目睹后，家人会偷偷联络心理医生；医生傍晚来电“您明天有时间吗？或许我们可以聊聊。”，语气反映特工的腐化程度。特工做出费解之事或严重伤害亲密关系时，可能在街上发现伴侣背着自己做某些事。
-  why: 叙述性诡计、附录C
-  runs: 守秘人
-- name: 结局奖励与后续
-  rules: end_shadow：阻止最终演出 +2D6 理智，并减少等量腐化；另外成功阻止中央广场转播，再 +1D6 理智、减少等量腐化。end_delta：成功阻止转播 +1D6 理智、减少等量腐化。找到《黄衣之王》而没读的，腐化
-    -1D8。end_delta 和 end_remember 按最终个体腐化分档（<25 / 25–50 / …，其余分档见原文）决定特工此后的生活。特工完全疯狂时，可让玩家短暂扮演失忆后的马蒂亚，以她的视角讲述结局。
-  why: 结局
+- name: 幻象事件与无意识行径
+  rules: 按有效腐化区间放附录 B 事件（错误的对象、听筒和花洒 0/1D3、空转、串线、错误印刷、幻听、巴特×3、阻路巨石 理智 0/1 HP 0/1、入梦、积水与彼岸、深入交流 毅力 -1D6
+    理智 1/1D6、被造梦机弹出）和无意识行径（特工的房间 6、灰袍面具与手稿 10 理智 0/1、垃圾堆中惊醒 15、陌生的床伴 15 理智 0/1D3 腐化 +2、成为扩散者 20 可能招来 DG
+    怀疑、臭气熏天 20 理智 0/1D3）。腐化 20 起部分幻象常驻；>30 时五处地点与海滨公园天空可见光带折角。附录 C 突发事件（网上扩散、上司责问、家人联系心理医生、伴侣出轨、周围人被污染、生活琐事）按特工行为触发：家人多次目睹异常就联系心理医生。
+  why: 全程日常与调查中的幻象节奏。
   runs: 守秘人
 history:
-- when: 1980 年至 1995 年
-  text: 约瑟芬 1980 年嫁给马里亚诺，改姓格林伍德。马里亚诺 1976 年接手的家族油漆厂 1992 年破产，此后他酗酒，把屈辱以非暴力的方式发泄在约瑟芬身上，家里长年压抑。吉姆在卧室墙上乱画，借画画躲开这一切。
+- when: 约 1976 年起至 1995 年（马里亚诺接手油漆厂的年份原文有 1975、1976 两说）
+  text: 马里亚诺·格林伍德接手家族油漆厂，1992 年工厂破产后闭门酗酒，把屈辱以非暴力的方式发泄在妻子约瑟芬身上，家中常年压抑；吉姆在卧室墙上涂画来转移注意力。
   who:
   - josephine
-  - mariano_corpse
   - jim
-  where: greenwood_mansion
+  where: greenwood_house
 - when: 1995 年 3 月 21 日起
-  text: 10 岁的吉姆常去路边一家不起眼的书店，店主送他一本无名红皮小书（《黄衣之王》最早的英译本）。吉姆照着它画出绘本《瓦普内克剧院》，在宅邸里找到通往卡尔克萨的“剧院”。约瑟芬拿着绘本跑了好几家出版社，都以“对孩子心理不利”为由拒绝。约瑟芬是绘本的第一位读者。
+  text: 十岁的吉姆常去辛普敦大厦地下一层的罗伯特书店，店主送给他一本红皮无名小书（《黄衣之王》最初的英译本）。吉姆据此画出绘本《瓦普内克剧院》，并找到了通往卡尔克萨的通道「剧院」。
   who:
   - jim
+  where: simpson_building
+- when: 1995 年
+  text: 约瑟芬成了《瓦普内克剧院》的第一位读者。她带着绘本跑了多家本地出版社，编辑们都认为它会伤害儿童心理，拒绝出版。
+  who:
   - josephine
-  where: greenwood_mansion
+  - jim
 - when: 1995 年 11 月
-  text: 吉姆经剧院的门进入父亲马里亚诺的书房，让喀巴奇·劳捆住马里亚诺，伪造自杀现场后开枪打死他，再从剧院离开，造成门窗反锁的密室。他的思想在无意中影响了这个空间，引导警方很快判为自杀。
+  text: 吉姆经剧院进入父亲马里亚诺的书房，让卷心菜国王喀巴奇·劳捆住马里亚诺，再开枪打死他，把现场伪造成门窗反锁的自杀密室。他的思想在无意中影响了这个空间，诱使警方草草认定为自杀。
   who:
   - jim
-  - cabbage_king
-  - mariano_corpse
-  where: mansion_study
+  - kabachi
+  where: gw_study
 - when: 1995 年 11 月
-  text: 马里亚诺死后，约瑟芬立刻明白这是吉姆干的，相信那是神迹、吉姆一定会回来。她协助警方草草结了自杀案，后来也让吉姆失踪案草草了结。
+  text: 马里亚诺死后，约瑟芬立刻明白是吉姆干的，并认定这是吉姆展现的神迹、他会离开去远行，然后回来创作震惊世人的艺术。她协助警方草草结了自杀案和随后的失踪案。
   who:
   - josephine
   - jim
-  where: greenwood_mansion
-- when: 1995 年末（自杀案结案后不久）
-  text: 吉姆从自己的卧室消失，进入剧院，在卡尔克萨里长途旅行。约瑟芬报警，警方连续搜查数日一无所获，按失踪结案。
+- when: 1995 年 11 月，马里亚诺案结案后不久
+  text: 吉姆从自己的卧室消失，进入剧院，此后在卡尔克萨的种种可能性中长途旅行。约瑟芬报案说他回房后再没出来；警方找不到任何踪迹，以失踪结案。
   who:
   - jim
   - josephine
-  where: jim_bedroom
-- when: 1996 年
-  text: 约瑟芬恢复原名约瑟芬·莱特，卖掉马里亚诺除宅邸以外的全部遗产，买下辛普敦大厦负一楼的罗伯特书店，改成“凌晨十二点闹钟”酒吧，从此在酒吧里等吉姆回来。
-  who:
-  - josephine
-  where: bar
+  where: jim_room
 - when: 1996 年至 2007 年
-  text: 约瑟芬在纸团上一遍遍写“吉姆·格林伍德”，有的落了 1996 到 2007 年的日期。纸团堆在吉姆卧室的书桌上。
+  text: 约瑟芬恢复原名约瑟芬·莱特，卖掉马里亚诺除宅邸以外的全部遗产，买下罗伯特书店改成「凌晨十二点闹钟」酒吧，在店里放荡地猎取情人，一边等吉姆回来；这些年她在纸上反复写「吉姆·格林伍德」，留在吉姆卧室里。
   who:
   - josephine
-  where: jim_bedroom
-- when: 2007 年 11 月 20 日至 12 月 24 日
-  text: 坎蒂启动“黑线行动”，召集特工、亚当森、巴特三人小组调查斑衣笛手贩卖黑色致幻粉末一案。12 月 24 日，小组追到奥克兰郊区的废弃工厂，那里是陷阱：亚当森作前锋识破后通知特工撤离，随即爆炸，亚当森被倒塌的厂房掩埋，当场死亡；特工和巴特撤离时吸入毒气昏迷，被救援人员在工厂附近发现。
+  where: alarm_bar
+- when: 1995 年至 2007 年
+  text: 吉姆旅行归来后回到剧院专心创作，凭想象和对黄衣之王的崇拜创造了「兄弟」达夫·格林伍德。达夫在被想象出来的马里亚诺的「子宫」中诞生，是黄衣之王概念的一角，不受吉姆控制。
   who:
-  - kandi
+  - jim
+  - duff
+  where: crib_car
+- when: 2007 年 11 月 20 日至 12 月 24 日
+  text: 坎蒂召集特工、亚当森、巴特三人启动「黑线行动」，追查贩卖致幻黑粉的团伙「斑衣笛手」。12 月 24 日，奥克兰郊区废弃工厂的陷阱被远程引爆，亚当森被倒塌的厂房掩埋，当场死亡；特工和巴特撤离时吸入毒气昏迷，被救援人员救起。
+  who:
+  - candy
   - adamson
   - bart
-- when: 2007 年 12 月底至 2008 年 1 月
-  text: 黑线行动之后，后续追查移交其他小组，巴特被调离奥克兰；三角洲担心亚当森之死给特工留下心理创伤，暗中把她调离前线。三角洲处理掉亚当森的大部分材料，第九区前任负责人也被调走。
-  who:
-  - kandi
+  known_by:
+  - candy
   - bart
-  - former_chief
-  where: nppd_office
-- when: 2007 年 12 月底至 2008 年 1 月
-  text: 特工亲自去第九区办公室收拾亚当森的东西。前任负责人交接时提醒，特工可能在和亚当森的共同任务中受了精神冲击，需要照顾。
+- when: 2007 年 12 月底，黑线行动之后
+  text: DG 担心亚当森之死给特工留下心理阴影，暗中把特工调离前线；追查斑衣笛手的任务移交给其他小组，巴特被调往旧金山。
   who:
-  - former_chief
-  where: adamson_office
-- when: 亚当森牺牲后不久
-  text: 亚当森的妻子温妮搬离奥克兰，临走托特工照看林登街的房子并交了钥匙。此后特工一直把那里当安全屋用（特工自己不记得）。
+  - candy
+  - bart
+  known_by:
+  - candy
+- when: 2007 年 12 月 25 日
+  text: 吉姆和达夫离开剧院回到现实。约瑟芬与吉姆开始乱伦和性虐的关系，并成为第二个读《黄衣之王》的人。两人成立芝诺悖论，开始往 YouTube 上传现代舞，观察人们的反应。
+  who:
+  - jim
+  - duff
+  - josephine
+- when: 约两个月前（2007 年 12 月）
+  text: 亚当森在 NPPD 第九区的材料被 DG 处理掉，前任负责人调走，走前交代特工受了精神冲击需要照顾；来收拾亚当森遗物的正是特工本人。
+  who:
+  - prev_chief
+  where: nppd_adamson_office
+  known_by:
+  - candy
+- when: 开局前（原文未写具体时间）
+  text: 亚当森的妻子温妮搬离奥克兰，临走把林登街 2441 号的钥匙交给特工，托他照看房子；特工后来把这里当作安全屋，自己却不记得了。
   who:
   - winnie
-  where: adamson_home
-- when: 黑线行动之后
-  text: 组织把一张纸条转交给特工，上面用她和亚当森约定的加密法写着亚当森的电脑密码。
+  where: adamson_house
+- when: 约一个半月前至 2008 年 1 月 10 日
+  text: 皮特（约瑟芬的前情人之一）嫉妒归来的吉姆，在罗伯勒多大道的宅邸对面偷窥、偷拍母子夜里的仪式；后来尾随两人穿过剧院，被邀请做仪式的见证者，见到了达夫，读完了《黄衣之王》，于 1 月 10 日加入悖论，此后抛下妻女和工作。
   who:
-  - kandi
-  where: adamson_bedroom
-- when: 2007 年 12 月 25 日
-  text: 吉姆在剧院中凭想象和对黄衣之王的崇拜创造了“兄弟”达夫·格林伍德（诞生于剧院婴儿床里马里亚诺尸体的子宫），随后与达夫一起回到现实，创立“芝诺悖论”，当天开始在 YouTube 发表现代舞。约瑟芬立刻和吉姆开始乱伦与性虐关系，每夜从吉姆的鞭子里获得快感，成为第二个读《黄衣之王》的人。
-  who:
+  - pete
   - jim
   - josephine
-  where: greenwood_mansion
-- when: 2008 年 1 月初
-  text: 伯莎·史密斯调任 NPPD 第九区负责人（原文另处写“一个月前”，她自己说“一两周”，原文矛盾）。上级告诉她亚当森死于一次针对网络恐怖分子的联合调查，并指示她不要随意回答与亚当森有关的问题。
-  who:
-  - bertha
-  where: nppd_office
-- when: 2007 年底至 2008 年 1 月 10 日
-  text: 皮特原是约瑟芬的情人之一。吉姆回来后，他只能在白天与约瑟芬交欢。出于嫉妒，他跟踪约瑟芬，在宅邸对面窥视、偷拍母子的仪式（照片集中在开局前约一个半月），之后尾随二人穿过剧院，被邀请做仪式的见证者，见到了达夫，读完《黄衣之王》，成了信徒。1
-    月 10 日他加入悖论。
-  who:
-  - peter
-  - jim
-  - josephine
-  where: greenwood_mansion
+  where: greenwood_house
 - when: 2008 年 1 月 18 日起
-  text: 皮特为悖论搭建私人网站，开始夜不归宿，筹划把演出连上互联网，并修改程序、劫持中央广场四块大屏。最近一两个月他工作心不在焉。
+  text: 皮特为悖论建了私人网站，并改动中央广场中控室的电脑，让它和远程电脑交换数据，准备把演出转播到四块电子屏上；他一两个月来心不在焉，近两周不理顾客。
   who:
-  - peter
-  where: central_plaza
-- when: 开局前约两周
-  text: 中央广场的广告商要求更换广告，皮特一直没有落实，也开始忽视顾客的其他请求。
-  who:
-  - peter
-  where: horn_media
-- when: 2008 年 2 月 8 日
-  text: 特工从悖论的网站嗅到非自然气息，开始用亚当森卧室里的电脑追查悖论。
-  where: adamson_bedroom
-- when: 2008 年 2 月 8 日夜
-  text: 吉姆在闹钟酒吧和恐怖小说作家马蒂亚聊天，认可她的才华，建议她用“从脑海里浮现、却不知道含义的符号”写恐怖故事。马蒂亚随即动笔写小说《失灵》。
-  who:
-  - jim
-  - mathia
-  where: bar
-- when: 2008 年 2 月 9 日起
-  text: 特工没有按要求到第九区出勤。伯莎注意到了，但不会主动提起。
+  - pete
+  where: plaza_control
+- when: 约一个月前
+  text: 伯莎·史密斯从第八区调任第九区负责人。她与 DG 无关，只被告知亚当森死于一次网上恐怖分子联合调查，并收到不要随意回答的指令。
   who:
   - bertha
   where: nppd_office
-- when: 2008 年 2 月 10 日夜
-  text: 皮特经剧院回到鹿角传媒的办公室取走自己的电脑，为预演做准备。奥斯丁下班时听见里面有响动，敲门后皮特说顾客着急要处理。奥斯丁不知道当天没人看见皮特走进办公室。
+- when: 约两周前
+  text: 中央广场的广告投放方要求更换广告，负责的皮特一直没落实。
   who:
-  - peter
+  - pete
   - austin
-  where: peter_office
-- when: 2008 年 2 月 11 日
-  text: 特工用钓鱼程序向 zeno@paradox.com 发邮件。皮特在夜里的混乱中点开，特工由此拿到他电脑的 IP（指向辛普敦大厦），并在那台电脑上留下后门。第二天白天，皮特觉得自己犯了错，心存侥幸，把当作网站服务器的电脑草草藏进酒吧地窖。
+  known_by:
+  - austin
+- when: 2008 年 1 月底
+  text: 约瑟芬缴了格林伍德宅邸拖欠的水电网费，收费人员觉得她既兴奋又睡眠不足。
   who:
-  - peter
+  - josephine
+  where: greenwood_house
+- when: 2008 年 2 月 8 日夜
+  text: 吉姆在闹钟酒吧和恐怖小说作家马蒂亚聊天，认可了她的才华，建议她用从脑海里浮现、自己却不懂含义的神秘符号。她随即开始写小说《失灵》。
+  who:
+  - jim
+  - mattia
+  where: alarm_bar
+- when: 2008 年 2 月 8 日起
+  text: 特工开始在亚当森卧室的电脑上追踪芝诺悖论。
+  where: adamson_bedroom
+- when: 2008 年 2 月 10 日夜
+  text: 皮特从剧院回到鹿角传媒的办公室，取走自己的电脑，为预演做准备。
+  who:
+  - pete
+  where: pete_office
+- when: 2008 年 2 月 10 日夜
+  text: 奥斯丁下班时听见皮特办公室里有响动，敲门，皮特在里面答说顾客有急事；可那天似乎没人看见皮特进办公室。
+  who:
+  - austin
+  - pete
+  where: pete_office
+- when: 2008 年 2 月 11 日
+  text: 特工给 zeno@paradox.com 发了钓鱼邮件，皮特在夜里的混乱中点开，特工由此拿到辛普敦大厦的 IP。第二天白天，皮特察觉自己犯了错，把充当网站服务器的手提电脑藏进了酒吧地窖的货架后面。
+  who:
+  - pete
   where: bar_cellar
 - when: 2008 年 2 月 12 日夜
-  text: SI 在闹钟酒吧预演，吉姆与达夫主舞，约瑟芬在场，皮特用藏起的摄像机录下全程。特工在准备不足时闯进来，目击了整场演出，在极度兴奋和疯癫中与剧院建立联系，之后因保护性失忆忘了这一切，把这段调查记忆嫁接到亚当森身上。现场多数观众同样忘了演出，却会下意识回到酒吧。
+  text: SI 在闹钟酒吧预演，由吉姆和达夫主舞，约瑟芬组织，皮特用摄像机录下全程。特工追着 IP 闯入，目击了整场演出，在兴奋和疯癫中与剧院建立了联系，随后保护性地失忆；在场观众也被感染，此后会下意识地回到酒吧。
   who:
   - jim
+  - duff
   - josephine
-  - peter
-  where: bar
+  - pete
+  where: alarm_bar
 - when: 2008 年 2 月 13 日凌晨
-  text: 皮特剪掉暴露位置和身份的片段，把 SI 预告片上传到 YouTube。
+  text: 皮特把预演录像剪掉暴露位置和身份的部分，作为 SI 预告片上传到 YouTube。
   who:
-  - peter
-  where: bar
+  - pete
+- when: 开局前一周
+  text: 论坛网友「旅客」在辛普敦大厦地下一层的酒吧偶然撞见悖论的现场演出，偷拍了戴头罩的吉姆和摆弄摄像机的皮特。
+  who:
+  - tourist
+  where: alarm_bar
+- when: 开局前两天内
+  text: 约瑟芬锁骨附近添了新伤，是她每夜与吉姆举行鞭打仪式留下的；她全身的鞭痕和齿痕重叠成无数黄印。
+  who:
+  - josephine
+  - jim
+  known_by:
+  - pete
+- when: 1840 年代（托马斯自述）
+  text: 托马斯在埃及遗迹里接触了古代祭司的神秘学石板，由此接触黄衣之王，进入剧院。
+  who:
+  - thomas
+- when: 很久以前
+  text: 一个戴苍白面具的卡尔克萨外交团来访咣物瓜王国，《黄衣之王》的台词盖过了一切，王国就此覆灭，国王喀巴奇·劳流亡到剧院，想去宫廷杀了那个王复仇。
+  who:
+  - kabachi
+- when: 很久以前（时间不详）
+  text: 但丁弄丢了王的侍者俾德丽采给他的邀请函。俾德丽采给他一份清单，说把造梦机卖给清单上的人就能取回邀请函；清单上有特工和特工重要之人的名字。
+  who:
+  - dante
+  where: other_platform
 agendas:
-- npc: kandi
+- npc: candy_vision
   goals:
-  - 幻象中：让特工完成“停机行动”
-  - 现实中：不让非自然事件扩大，必要时除掉被腐化的特工
+  - 把「停机行动」（处理亚当森）交给特工
+  - 交代完就开车离开，不多停留
   steps:
-  - id: kandi_vision_followup
-    text: 幻象中的坎蒂说过：特工带着足够线索联系他，他会考虑提供掩护或人手；被问到邮件真伪时保证邮件是真的
-    meet: true
-    once: false
-    source: kandi；c_halting_brief
-  - id: kandi_real_contact
-    text: 特工联系真实的三角洲并当面出示证据（如 YouTube 视频、被改过的中央广场屏幕代码）申请网络管理权限：要过说服检定；他可以给出大部分黑线行动资料，包括亚当森已死
-    meet: true
-    once: false
-    only_if: 特工实际向坎蒂出示了手里已有的证据；出示屏幕代码的前提是特工已经从皮特电脑里读到了劫持代码（c_laptop_code）
-    source: 守秘人须知·联系三角洲；附录C
-  - id: kandi_contact_result
-    text: 说服检定的结果，以及他是否因特工的说法起疑（特工若声称自己“正在执行某项行动”，就是最高等级怀疑），由守秘人裁定，可能设 delta_contacted 或 delta_suspects
-    ruling: true
-    source: 守秘人须知·联系三角洲；规则·三角洲的怀疑与监视
-  - id: kandi_suspect_tail
-    text: 三角洲起疑后 3D4 小时内，外地调来的小队盯上特工；她离开建筑时可以过侦查检定发现跟踪。小队几乎不干涉，看到反常的危险举动时出手镇压
-    when: flag:delta_suspects
-    meet: false
-    source: 规则·三角洲的怀疑与监视
-  - id: kandi_suspect_hostile
-    text: 特工想甩掉小队或与组织敌对：坎蒂召开新的简报会暗中评估，必要时当场击杀她；她逃脱后，不久小队可能闯进酒吧
-    when: flag:delta_suspects
-    only_if: 特工确实试图甩掉监视，或对小队、组织做出敌对举动
-    ruling: true
-    source: 规则·三角洲的怀疑与监视
-  - id: kandi_finale_help
-    text: 特工终幕前已经被监视、终幕时又请求帮助的：坎蒂立刻同意并挂断电话，一支整装的队伍随后出现，但拒绝和她交流
+  - id: cv_brief_in_car
+    text: 请特工上门外熄了火的轿车，关灯讲停机行动的简报，给特工看亚当森的邮件；问到邮件真伪，就保证邮件是「真实」的；简报可以前后矛盾
+    when: D1 00:00
     meet: true
     once: true
-    only_if: 特工在终幕当晚亲自打电话请求支援，并且之前已经处在三角洲监视下
-    source: 规则·三角洲的怀疑与监视
-  - id: kandi_exposure_kill
-    text: 特工主动暴露非自然事件并被他得知时，他和伙伴会毫不犹豫出手歼灭特工
-    only_if: 坎蒂通过实际的渠道（特工的报告、发给他的带黄印的图片等）得知特工在扩散或暴露非自然事件
+    source: agent_home、candy_vision、c_briefing、c_email
+  - id: cv_hand_kit_in_car
+    text: 在熄火的车里讲停机行动简报时，把过量的安眠药、伪造的遗书和诊断书、几张安眠药发票亲手交给特工，要他伪装成抑郁症患者服药过量
+    when: D1 00:00
+    does: owner:sleeping_pills:players & owner:fake_note:players
+    meet: false
+    only_if: 特工上了坎蒂的车、当面听了简报，东西是在车里亲手递给他的；特工没上车或拒绝接，就不交
+    source: c_briefing；agent_home 守秘人须知
+  - id: cv_drive_off
+    text: 简报讲完就开车离开，此后再也不会以这副样子出现（时间是补写的）
+    when: D1 00:50
+    does: gone:candy_vision
+    meet: false
+    source: agent_home 守秘人须知；时间为补写
+- npc: candy
+  goals:
+  - 不让奥克兰发展成大规模的非自然事件
+  - 保住组织，必要时清除被腐化的特工
+  steps:
+  - id: candy_contact_stance
+    text: 被联系时措辞含糊，很少正面回答；从不在明亮、信号好的地方碰头，不贸然打开发给他的信息
+    meet: true
+    once: false
+    source: candy
+  - id: candy_give_files
+    text: 特工拿出证据，以 YouTube 视频、中央广场屏幕代码为由申请权限时，要看行政检定；成功就给黑线行动的资料（含亚当森已死）。特工提供了证据就设 dg_alerted
     ruling: true
-    source: kandi 秘密；附录A 奥德里奇
+    source: c_candy_dg；守秘人须知「联系 DG」
+  - id: candy_not_deny
+    text: 听说特工在执行「他」布置的行动，他不否认，含糊地指点，同时下令派人监视：「如果有必要，除掉他。」
+    meet: true
+    once: true
+    source: candy 秘密
+  - id: candy_watch_team
+    text: 派出外调小队监视特工（设 dg_suspicious），3D4 小时内到位；小队几乎不插手，看到反常的危险举动就镇压
+    only_if: 特工主动联系 DG 并说自己「正在执行某项行动」，或长期旷工、行为怪异，经上司或同事报到 DG
+    ruling: true
+    source: 守秘人须知「被 DG 怀疑」
+  - id: candy_reassess
+    text: 特工想甩掉监视，或做出更严重的敌对举动时，他会召开一场新的简报会暗中评估，必要时当场击杀；特工逃走后，不久可能在酒吧撞上闯进去的小队
+    only_if: 监视小队报告特工在甩掉跟踪或公开敌对
+    ruling: true
+    source: 守秘人须知「被 DG 怀疑」
+  - id: candy_final_help
+    text: 终幕特工求援时：已被监视的，他立刻答应并挂断，整装的队伍突然出现但不和特工交流；他们镇压现场、打断仪式的结果（dg_stopped_rite）由守秘人定
+    only_if: 特工在 2 月 18 日晚亲自联系他求援
+    ruling: true
+    source: 守秘人须知；结局 end_dg
+  - id: candy_annihilate
+    text: 得知特工主动暴露非自然时，带伙伴出马消灭特工
+    only_if: 特工主动暴露非自然的举动经报告或亲眼所见传到他那里
+    ruling: true
+    source: candy 秘密；守秘人须知
 - npc: adamson
   goals:
-  - 鼓励特工唤回记忆
-  - 配合特工完成“任务”，在呓语中迎接“死亡”
+  - 作为黄衣之王的诱饵，引特工找回记忆、走进剧院
   steps:
-  - id: adamson_chair
-    text: 腐化达到 7 时坐在卧室的椅子上，间歇地问候她，像同时在和好几个人说话；对她的来意了然于心，不反抗“处理”
+  - id: ad_chair
+    text: 有效腐化达到 7 以后，坐在卧室的椅子上平静地配合特工的「任务」，在呓语里等死；胡话里带着特工的名字、「温妮」「瓦普内克」
+    when: flag:corr_7
     meet: true
     once: false
-    source: adamson_bedroom 幻象“他仍在这里”；adamson
-  - id: adamson_ghost_talk
-    text: 交谈时间歇地说夹杂非英语的问候，像同时在和几个人说话，胡话里冒出特工的名字、“温妮”、“瓦普内克”；问到邮件里的“选择”只摇头：“寻求选择的意义就是选择本身。”守秘人可以让他的话变成一团乱麻，借此悄悄透露特工忘掉的两段过去（从
-      2 月 8 日至 12 日追查悖论的经历中选取）
-    meet: true
-    once: false
-    source: adamson_bedroom 幻象“他仍在这里”（阈值 7）；c_adamson_ghost
-  - id: adamson_after_death
-    text: 被“处理”以后，特工离开再回来时，腐化≥7 他仍平静地品味着死亡；腐化<7 尸体不翼而飞，准备好的材料变成潦草的图画
-    when: flag:halting_done
-    meet: true
-    once: false
-    source: adamson_bedroom·再会，亚当森
-  - id: adamson_lure
-    text: 随着腐化升高，他越来越脱离她理想中的形象，用性或好奇心引诱她；腐化≥30 时可在街上从背后拍她的肩（示例“雨中交合”）
+    source: adamson_bedroom、c_adamson_ghost
+  - id: ad_lure
+    text: 越到后来越不像特工记忆里的样子，用性或好奇心引诱特工；腐化很高时，可能在辛普敦大厦外的雨里从背后拍特工的肩（「雨中交合」）
     when: flag:corr_30
-    only_if: 守秘人按此刻腐化≥30、特工独处或在室外时引入
-    ruling: true
-    source: 重要角色·亚当森；bar 示例“雨中交合”
-  - id: adamson_theatre
-    text: 在剧院里可以鼓励她对抗，也可以劝她停手回到生活，或者讲卡尔克萨的知识，几种态度之间快速切换
     meet: true
     once: false
-    source: 剧院·迷途羔羊的羔羊
-- npc: peter
-  goals:
-  - 让演出连上网络，转播到中央广场的大屏
-  - 保护地窖里的电脑
-  steps:
-  - id: peter_day_corner
-    text: 白天窝在酒吧角落听随身听、敲节奏，不想理人；被问到网站就装傻，自称磁带收藏家；有人跟他聊音乐、聊得在行，他愿意多说几句
+    source: adamson；simpson_building「雨中交合」
+  - id: ad_teatro
+    text: 在剧院里随时换立场：鼓励特工对抗，劝他停下回去过日子，或者讲卡尔克萨
     meet: true
     once: false
-    source: peter；p27
-  - id: peter_cellar_check
-    text: 每天下午两点左右进地窖检查中央广场的程序，其余时间在大厅
-    when: hour:14-15
-    does: at:peter:bar_cellar
-    source: p27
-  - id: peter_back_hall
-    text: 检查完回到大厅的角落
-    when: hour:15-23
-    does: at:peter:bar
-    source: p27
-  - id: peter_admit
-    text: 拿出确凿证据证明他的身份，他就停下抖腿，承认自己是悖论成员，除了演出时间什么都不说；特工一有攻击性他就拒绝再提供信息，但愿意当中间人把她介绍给吉姆
+    source: adamson
+  - id: ad_other
+    text: 在彼岸是穿格子衫的「朋友」，上门送邀请函和绘本（见事件 e_adamson_other）
     meet: true
-    once: false
-    source: p27；c_peter_admits
-  - id: peter_tell_jim
-    text: 起疑或身份暴露后不动手，照常行事，夜里把特工的事告诉吉姆
-    when: hour:18-6
-    meet: false
-    only_if: 皮特在当面交谈中对特工起了疑，或身份已经被她揭穿
-    source: p27
-  - id: peter_notice_cellar
-    text: 悖论成员发现特工进了地窖，就在她进去以后偷偷锁上门
-    meet: false
-    only_if: 皮特、约瑟芬或吉姆亲眼看见，或听员工说特工进了地窖
-    source: bar_cellar；e_cellar_trapped
-  - id: peter_ritual
-    text: 午夜经剧院去宅邸，做吉姆与约瑟芬仪式的见证人，持续约两小时
-    when: hour:0-2
-    does: at:peter:mansion_playroom
-    source: 格林伍德宅邸·监视；理解为三人都在场
-  - id: peter_fix_screens
-    text: 每天远程检查时发现屏幕被动过，就立刻离开酒吧赶去中央广场维修
-    meet: false
-    only_if: 特工在演出前解除了皮特对中控电脑的控制或植入了病毒，皮特在每天的远程检查中发现
-    source: central_plaza；p20
-  - id: peter_final_check
-    text: 演出当天白天在中控室做最后检查
-    when: D4 12:00
-    does: at:peter:plaza_control
-    source: p20；e_peter_plaza_check
-  - id: peter_to_park
-    text: 跟悖论一起经现实前往海滨公园
-    when: D4 20:00
-    does: at:peter:seaside_park
-    source: p50；e_paradox_arrive
+    once: true
+    source: e_adamson_other、c_adamson_gift
 - npc: josephine
   goals:
-  - 获取幸福
   - 帮吉姆完成理想
+  - 让「他」带自己去理想之地，得到永恒的幸福
   steps:
-  - id: jo_day
-    text: 白天心不在焉，前言不搭后语，讲酒吧怎么经营，偶尔把特工当成前几天的情人，动手动脚；问起悖论、血迹、网站，就照她的谎话回答
+  - id: jo_day_stance
+    text: 白天在吧台后心不在焉，话前后接不上，自顾自讲开酒吧的心得，把特工当成几天前的情人调情、动手动脚。被问到锁骨的伤，随口说是情人留的，问情人是谁就说「耶稣」（伤是什么时候留的，要医学检定才看得出来，她不会说）
     meet: true
     once: false
-    source: josephine；p26
+    source: josephine
+  - id: jo_deny
+    text: 不承认自己是悖论成员；被问到悖论就一脸疑惑说不知道，被问到网站就说不懂这些高级的东西，被问到舞池的血就说是醉客打架
+    meet: true
+    once: false
+    source: josephine
   - id: jo_cellar_ok
-    text: 特工申请进地窖，她干脆地答应
+    text: 特工要进地窖，她干脆地答应
     meet: true
     once: false
     source: bar_cellar
-  - id: jo_night
-    text: 夜里不再放荡，目光止不住地朝吧台旁的吉姆看
-    when: hour:18-24
+  - id: jo_seduced
+    text: 被特工成功引诱后（交涉门槛：说服），带他去员工办公室，露出身上的伤
+    ruling: true
+    source: c_josephine_wounds
+  - id: jo_never_leave
+    text: 不愿意离开被腐化的地方；被强行带走或拘束不超过两天，就在夜里经门窗消失（按「患者被拘束」处理）
     meet: true
     once: false
-    source: p26
-  - id: jo_midnight
-    text: 午夜从铁门溜进剧院
-    when: hour:0-1
-    does: at:josephine:theatre
-    source: c_josephine_midnight
-  - id: jo_ritual
-    text: 在宅邸娱乐室与吉姆举行“爱之仪式”，约两小时
-    when: hour:0-2
-    does: at:josephine:mansion_playroom
-    source: 格林伍德宅邸·监视；mansion_playroom
-  - id: jo_back_bar
-    text: 仪式结束后回到酒吧
-    when: hour:2-24
-    does: at:josephine:bar
-    source: p26（约瑟芬日夜都在酒吧）
-  - id: jo_cellar_visit
-    text: 特工被锁在地窖里时，午夜和吉姆一起去地窖找她（见 e_cellar_trapped）
-    when: flag:cellar_locked
+    source: josephine；守秘人须知「当患者被拘束」
+  - id: jo_rite_d1
+    text: 午夜从铁门溜进剧院，到宅邸参加爱之仪式
+    when: D1 00:00
+    does: at:josephine:gw_playroom
     meet: false
-    source: e_cellar_trapped
-  - id: jo_to_park
-    text: 跟悖论一起前往海滨公园
+    source: josephine 秘密；greenwood_house 监视；gw_playroom
+  - id: jo_back_d1
+    text: 仪式持续约两小时，结束后回到酒吧
+    when: D1 02:00
+    does: at:josephine:alarm_bar
+    meet: false
+    source: greenwood_house 监视
+  - id: jo_rite_d2
+    text: 午夜去宅邸参加仪式
+    when: D2 00:00
+    does: at:josephine:gw_playroom
+    meet: false
+    source: 同 jo_rite_d1
+  - id: jo_back_d2
+    text: 回到酒吧
+    when: D2 02:00
+    does: at:josephine:alarm_bar
+    meet: false
+    source: 同 jo_back_d1
+  - id: jo_rite_d3
+    text: 午夜去宅邸参加仪式
+    when: D3 00:00
+    does: at:josephine:gw_playroom
+    meet: false
+    source: 同 jo_rite_d1
+  - id: jo_back_d3
+    text: 回到酒吧
+    when: D3 02:00
+    does: at:josephine:alarm_bar
+    meet: false
+    source: 同 jo_back_d1
+  - id: jo_rite_d4
+    text: 午夜去宅邸参加仪式
+    when: D4 00:00
+    does: at:josephine:gw_playroom
+    meet: false
+    source: 同 jo_rite_d1
+  - id: jo_back_d4
+    text: 回到酒吧
+    when: D4 02:00
+    does: at:josephine:alarm_bar
+    meet: false
+    source: 同 jo_back_d1
+  - id: jo_cellar_visit
+    text: 特工被锁在地窖时，午夜和吉姆一起去地窖看他（见事件 e_cellar_midnight）
+    when: flag:cellar_locked & at:players:bar_cellar & hour:0-1
+    does: at:josephine:bar_cellar
+    meet: false
+    source: e_cellar_midnight
+  - id: jo_park
+    text: 晚 8 点到海滨公园参加正式演出
     when: D4 20:00
-    does: at:josephine:seaside_park
-    source: p50
-- npc: jim
+    does: at:josephine:waterfront_park
+    meet: false
+    source: e_paradox_arrive
+- npc: pete
   goals:
-  - 用 SI 统一众人的思想，把剧院推向永远即将抵达王的宴会的那一刻
+  - 让 SI 经互联网和广场的电子屏传出去
+  - 「吉姆！吉姆！吉姆！」
   steps:
-  - id: jim_bar_night
-    text: 天黑后推开铁门走进酒吧，带着平静的微笑独自坐在吧台旁喝酒
-    when: hour:18-24
-    does: at:jim:bar
-    source: p28
-  - id: jim_talk
-    text: 对谁都温和宽厚，不生气，还会出面阻止冲突；问到杀父、施虐，毫不犹豫地承认；问到目的就绕开话题，最后反问她能否构建永远幸福的生活
+  - id: pete_stance
+    text: 窝在角落抖腿，不想理人，回话很短；被问到网站就装作没听说过，自称只是磁带收藏家；被拆穿时腿会停下；就算被怀疑也不主动动手
     meet: true
     once: false
-    source: jim；p28
-  - id: jim_ritual
-    text: 午夜在宅邸娱乐室与约瑟芬举行仪式，约两小时
-    when: hour:0-2
-    does: at:jim:mansion_playroom
-    source: 格林伍德宅邸·监视
-  - id: jim_day_theatre
-    text: 白天不出现在酒吧，在剧院或卡尔克萨中（白天的去处原文没写，是补写）
-    when: hour:6-18
-    does: at:jim:theatre
-    source: 补写
-  - id: jim_to_park
-    text: 前往“很早以前就决定了的地方”海滨公园，8 点 18 分开演（见 e_finale）
-    when: D4 20:00
-    does: at:jim:seaside_park
-    source: p50；c_camera_footage
-  - id: jim_plea
-    text: 特工挤进人群、来到彼岸的边缘时，吉姆欢迎她，由衷地劝她放弃阻挠；她接受，就离场或留下参与演出
-    when: flag:finale_started
+    source: pete
+  - id: pete_confess
+    text: 特工拿出确凿证据后，他严肃地承认自己是悖论成员，但只透露演出在 2 月 18 日晚；特工没有表现出攻击性的话，他可以替特工引见吉姆
     meet: true
     once: true
-    source: c_jim_plea；p52
-- npc: mathia
-  goals:
-  - 成为优秀的恐怖小说作家
-  steps:
-  - id: mathia_help
-    text: 出于好奇，答应帮特工分散店员的注意力；简单的警告反而勾起她的兴趣；特工遇险时她会伸手
-    meet: true
-    once: false
-    source: mathia；p29
-  - id: mathia_final_night
-    text: 得到她的信任后，她可能在最后一夜协助特工阻止演出
-    only_if: 特工在此前的接触中实际赢得了她的信任，并在最后一夜向她求助
+    source: c_pete_member；pete→players
+  - id: pete_walkman
+    text: 特工认真和他聊音乐，他可能愿意分享随身听（交涉门槛：说服，或艺术（音乐）≥20%）；随身听被硬抢会让他不满，但他不会动手
     ruling: true
-    source: p29
-  - id: mathia_lost
-    text: 特工没帮过她的，她渐渐被黄衣之王影响，在最后的演出中陷入疯狂与失忆
+    source: c_walkman
+  - id: pete_tell_jim
+    text: 夜里把特工的事告诉吉姆
+    meet: false
+    only_if: 皮特当面和特工打过交道，起了疑心或自己的身份被揭穿；吉姆当晚在酒吧
+    source: pete
+  - id: pete_lock_cellar
+    text: 偷偷锁上地窖的门（用他钥匙扣上的钥匙），把特工晾到午夜
+    when: at:players:bar_cellar
+    does: flag:cellar_locked
+    meet: false
+    only_if: 悖论成员（皮特或约瑟芬）亲眼看见，或在现场发现特工进了地窖
+    source: bar_cellar；e_cellar_trap
+  - id: pete_remote_fix
+    text: 每天远程检查一次中控室；发现被人动过手脚，就马上离开酒吧去中控室修，能不能修好由守秘人定
+    only_if: 中控室电脑确实被改过（解除控制、植入病毒、改了广告），而且在他当天的远程检查里显露出来
+    ruling: true
+    source: plaza_control
+  - id: pete_rite_d1
+    text: 午夜去宅邸的仪式上给两人递工具
+    when: D1 00:00
+    does: at:pete:gw_playroom
+    meet: false
+    source: joy_car；greenwood_house 监视
+  - id: pete_back_d1
+    text: 回到酒吧
+    when: D1 02:00
+    does: at:pete:alarm_bar
+    meet: false
+    source: pete「日夜都在酒吧」
+  - id: pete_cellar_d1
+    text: 下午两点左右进地窖检查广场的程序
+    when: D1 14:00
+    does: at:pete:bar_cellar
+    meet: false
+    source: bar_cellar；pete
+  - id: pete_cellar_out_d1
+    text: 检查完回到大厅的角落（时长是补写的）
+    when: D1 14:30
+    does: at:pete:alarm_bar
+    meet: false
+    source: 补写
+  - id: pete_rite_d2
+    text: 午夜去宅邸参加仪式
+    when: D2 00:00
+    does: at:pete:gw_playroom
+    meet: false
+    source: 同 pete_rite_d1
+  - id: pete_back_d2
+    text: 回到酒吧
+    when: D2 02:00
+    does: at:pete:alarm_bar
+    meet: false
+    source: 同 pete_back_d1
+  - id: pete_cellar_d2
+    text: 进地窖检查程序
+    when: D2 14:00
+    does: at:pete:bar_cellar
+    meet: false
+    source: bar_cellar
+  - id: pete_cellar_out_d2
+    text: 回到大厅
+    when: D2 14:30
+    does: at:pete:alarm_bar
+    meet: false
+    source: 补写
+  - id: pete_rite_d3
+    text: 午夜去宅邸参加仪式
+    when: D3 00:00
+    does: at:pete:gw_playroom
+    meet: false
+    source: 同 pete_rite_d1
+  - id: pete_back_d3
+    text: 回到酒吧
+    when: D3 02:00
+    does: at:pete:alarm_bar
+    meet: false
+    source: 同 pete_back_d1
+  - id: pete_cellar_d3
+    text: 进地窖检查程序
+    when: D3 14:00
+    does: at:pete:bar_cellar
+    meet: false
+    source: bar_cellar
+  - id: pete_cellar_out_d3
+    text: 回到大厅
+    when: D3 14:30
+    does: at:pete:alarm_bar
+    meet: false
+    source: 补写
+  - id: pete_rite_d4
+    text: 午夜去宅邸参加仪式
+    when: D4 00:00
+    does: at:pete:gw_playroom
+    meet: false
+    source: 同 pete_rite_d1
+  - id: pete_back_d4
+    text: 回到酒吧
+    when: D4 02:00
+    does: at:pete:alarm_bar
+    meet: false
+    source: 同 pete_back_d1
+  - id: pete_final_check
+    text: 演出当天白天亲自去中控室做最后检查（见事件 e_pete_final_check）
+    when: D4 13:00
+    does: at:pete:plaza_control
+    meet: false
+    source: e_pete_final_check
+  - id: pete_park
+    text: 晚 8 点带着直播摄像机到海滨公园
     when: D4 20:00
-    does: at:mathia:seaside_park
-    only_if: 特工一直没有帮助她、取得她的信任
-    source: p29
-- npc: bart
+    does: at:pete:waterfront_park
+    meet: false
+    source: e_paradox_arrive
+- npc: jim
   goals:
-  - 执行另一个现实里的“停机行动”，追踪特工 A
+  - 用 SI 完成彼岸，让所有人永远停在快要抵达王的宴会的那一刻
   steps:
-  - id: bart_probe
-    text: 腐化≥21 时出现在酒吧，不暴露身份，像特工一样主动向她提问；她拿出惊人一致的证据，他才交换信息
+  - id: jim_meet_stance
+    text: 夜里独自坐在吧台边喝酒，态度温和，从不生气，会去拦下快要发生的冲突；称特工「在这里的你」。问他「谁是吉姆」，就说那人很多年前就走了；特工拿 SI 的影片给他看时，他夸录得好，不刻意隐瞒自己是舞者，但说起来像在否认
     meet: true
     once: false
-    source: bart；p30
+    source: jim
+  - id: jim_admit
+    text: 被问到马里亚诺怎么死的、是不是他对约瑟芬施虐，都毫不犹豫地承认，还会详细描述
+    meet: true
+    once: false
+    source: c_jim_patricide
+  - id: jim_carcosa
+    text: 说起卡尔克萨就像孩子一样讲个不停（听的人腐化 +2）；被问到目的，就列举特工生活里的幸事和不幸，最后问「我们是否可以构建一个永远幸福的生活？」
+    meet: true
+    once: false
+    source: c_jim_carcosa
+  - id: jim_bar_d1
+    text: 入夜后推开铁门进酒吧（时间是补写的）
+    when: D1 19:00
+    does: at:jim:alarm_bar
+    meet: false
+    source: jim；时间为补写
+  - id: jim_rite_d1
+    text: 在宅邸娱乐室主持爱之仪式
+    when: D1 00:00
+    does: at:jim:gw_playroom
+    meet: false
+    source: gw_playroom；greenwood_house 监视
+  - id: jim_teatro_d1
+    text: 仪式结束后回剧院，白天不在酒吧
+    when: D1 02:00
+    does: at:jim:teatro_corridor
+    meet: false
+    source: jim「白天不在酒吧」；去向为补写
+  - id: jim_rite_d2
+    text: 午夜回宅邸主持仪式
+    when: D2 00:00
+    does: at:jim:gw_playroom
+    meet: false
+    source: 同 jim_rite_d1
+  - id: jim_teatro_d2
+    text: 回剧院
+    when: D2 02:00
+    does: at:jim:teatro_corridor
+    meet: false
+    source: 同 jim_teatro_d1
+  - id: jim_bar_d2
+    text: 入夜后进酒吧
+    when: D2 19:00
+    does: at:jim:alarm_bar
+    meet: false
+    source: 同 jim_bar_d1
+  - id: jim_rite_d3
+    text: 午夜回宅邸主持仪式
+    when: D3 00:00
+    does: at:jim:gw_playroom
+    meet: false
+    source: 同 jim_rite_d1
+  - id: jim_teatro_d3
+    text: 回剧院
+    when: D3 02:00
+    does: at:jim:teatro_corridor
+    meet: false
+    source: 同 jim_teatro_d1
+  - id: jim_bar_d3
+    text: 入夜后进酒吧
+    when: D3 19:00
+    does: at:jim:alarm_bar
+    meet: false
+    source: 同 jim_bar_d1
+  - id: jim_rite_d4
+    text: 午夜回宅邸主持仪式
+    when: D4 00:00
+    does: at:jim:gw_playroom
+    meet: false
+    source: 同 jim_rite_d1
+  - id: jim_teatro_d4
+    text: 回剧院
+    when: D4 02:00
+    does: at:jim:teatro_corridor
+    meet: false
+    source: 同 jim_teatro_d1
+  - id: jim_cellar_visit
+    text: 特工被锁在地窖时，午夜和约瑟芬一起去地窖；特工要逃，他召出粗壮的蛇把人绊倒捆住（见事件 e_cellar_midnight）
+    when: flag:cellar_locked & at:players:bar_cellar & hour:0-1
+    does: at:jim:bar_cellar
+    meet: false
+    source: e_cellar_midnight
+  - id: jim_whip_invite
+    text: 在剧院里注意到闯进来的特工，就热情地邀请他加入「八次鞭子」；特工随时要走他都不拦
+    meet: true
+    once: false
+    source: joy_car
+  - id: jim_park
+    text: 晚 8 点只身到海滨公园中央，准备 8:18 开始演出
+    when: D4 20:00
+    does: at:jim:waterfront_park
+    meet: false
+    source: e_paradox_arrive
+  - id: jim_edge_offer
+    text: 在彼岸的边缘欢迎特工，由衷地劝他放弃阻挠、让彼岸成立；被射杀时不反抗
+    meet: true
+    once: true
+    source: other_edge、c_jim_offer、waterfront_park
+- npc: mattia
+  goals:
+  - 写出优秀的恐怖小说
+  steps:
+  - id: mattia_stance
+    text: 好奇心重，愿意帮些小忙（比如替特工引开约瑟芬或店员的注意）；简单警告她这里危险，反而更勾起她的兴趣；特工遇险时她会出手。白天想不起带给她灵感的人，也婉拒给人看稿子
+    meet: true
+    once: false
+    source: mattia
+  - id: mattia_night
+    text: 夜里放得开些，同意给人看《失灵》，想得起那人的样子；吉姆在场时为特工指认他
+    when: hour:19-6
+    meet: true
+    once: false
+    source: c_mattia_story
+  - id: mattia_ally
+    text: 赢得她的信任后，最后一夜她可能协助特工阻止演出，具体怎么帮由守秘人定
+    only_if: 特工帮过她、取得了她的信任
+    ruling: true
+    source: mattia「援手」
+  - id: mattia_lost
+    text: 特工没帮过她的话，她被黄衣之王慢慢影响，在最后的演出里陷入疯狂和失忆
+    when: D4 20:00
+    does: at:mattia:waterfront_park
+    meet: false
+    only_if: 特工一直没有帮她、没取得她的信任
+    source: mattia「援手」；waterfront_park「酒吧见过的顾客都在场」
 foreshadow:
-- id: fs_knuckle_rhythm
-  hint: 阿尔伯特看报时，指关节在茶几上一下一下敲着一段短促又不太规整的节奏，他自己好像没察觉。
-  where: agent_home
-  pays_off: e_plaza_broadcast
-  stages:
-  - hint: 早餐桌边，爱丽丝用勺子柄敲着盘沿，敲的是同一段节奏；问她，她说是“好听的歌”，却哼不出来。
-    when: D2 08:00
-  - hint: 街上、广场上，越来越多陌生人的手指在扶手、手机壳上敲着那段节奏，彼此并不看对方。
-    when: D4 08:00
-    where: central_plaza
-- id: fs_kandi_papers
-  hint: 坎蒂留下的那几张安眠药发票摸上去有点潮，印刷的字迹边缘发虚，像没干透的墨。
-  where: agent_home
-  pays_off: k_adamson_dead
-  stages:
-  - hint: 再翻出那叠材料，伪造遗书的一角已经洇成一团意义不明的线条，像小孩的涂鸦。
-    when: D2 08:00
-- id: fs_unconscious_notes
-  hint: 床头柜上压着一张纸，字是你的笔迹，你却不记得写过，也读不太出来写的是什么。
-  where: home_bedroom
-  pays_off: k_agent_self
-  stages:
-  - hint: 衣柜深处挂着一件你从没买过的灰色粗布长袍，叠在下面的还有一样苍白、光滑的东西。
-    when: flag:corr_20
-    flag: sign_fs_unconscious_notes_1
-- id: fs_wall_voice
-  hint: 四下安静时，隔间的墙里像有人在很远很深的地方说话，带着浓重的回声，一个字也听不清。
-  where: bar_restroom
-  pays_off: k_stop
-  stages:
-  - hint: 墙里的声音近了些，语气急切，像在恳求什么人；中间夹着一下下液体滴落的声音。
-    when: flag:corr_25
-- id: fs_light_band
-  hint: 晴朗的天上横着一道极淡的光，像有人用手指在天幕上抹过，路人谁也没抬头。
-  where: adamson_home
-  pays_off: k_site
-  stages:
-  - hint: 那道光带在头顶折了一个角，和另一道光带接上，朝城东海边的方向拖过去。
-    where: horn_media
-  - hint: 站在宅子前抬头，两道光带又在这里拐了个弯，比之前更亮，像地图上画出的折线。
-    where: greenwood_mansion
-- id: fs_plaza_water
-  hint: 明明没下雨，广场的路面却积着一层薄水，水沟口卡着几片发白的碎贝壳。
+- id: fs_sky_band
+  hint: 入夜后抬头看，广场上空有一道很淡的光，像云被什么划过一下，旁边的行人谁都没往上看
   where: central_plaza
-  pays_off: e_plaza_broadcast
+  pays_off: k_venue
   stages:
-  - hint: 积水漫过了鞋面，有死去的小鱼贴着脚踝漂过，商场门口的人照常进出，鞋都是干的。
-    when: D4 08:00
-    flag: sign_fs_plaza_water_1
-- id: fs_stale_ad
-  hint: 东北角那块大屏还在循环放一则早就过期的情人节促销广告，日期停在上周。
+  - hint: 那道光比上次亮、也宽了些，另一侧天边隐约又有一道，两道都斜着朝城东压过去
+    when: flag:corr_25
+    flag: sign_fs_sky_band_1
+  - hint: 两道光带在天上接到了一起，折出一个角，那个折角的方向让人忍不住想去对一对地图
+    when: flag:corr_30
+- id: fs_knuckle_rhythm
+  hint: 酒吧角落里有人用指节一下一下敲着桌面，节拍很怪，听过一遍就从脑子里赶不走
+  where: alarm_bar
+  pays_off: k_paradox
+  stages:
+  - hint: 广场长椅上一个不认识的人，手指在膝盖上敲着同样的节拍，自己好像没察觉
+    when: flag:corr_20
+    where: central_plaza
+  - hint: 家里有人在餐桌边用指节轻轻敲着，还是那个节拍；你一看过去，那人就停了，冲你笑了笑
+    when: D3 18:00
+    where: agent_home
+- id: fs_stale_ads
+  hint: 广场四块巨幕滚着的还是那几条过季的广告，一个牌子的情人节促销已经过了日子，还在播
   where: central_plaza
   pays_off: k_broadcast
+- id: fs_bedroom_window
+  hint: 挡窗的床板后面隔一阵会传来一声很远的哐当，像车轮压过铁轨接缝
+  where: adamson_bedroom
+  pays_off: e_first_teatro
   stages:
-  - hint: 那则过期广告仍旧没换；屏幕下面的商场保安抬头看了一眼，嘟囔着“又没人管”。
-    when: D3 08:00
+  - hint: 手按在挡窗的那面墙上，墙皮底下摸着像木头的纹理，哐当声更近、更有规律了
+    when: flag:corr_20
+  - hint: 床板边缘的缝里漏出幽暗的水绿色光，光影一晃一晃地往后流，像窗外不是街
+    when: flag:corr_25
+    flag: sign_fs_bedroom_window_2
+- id: fs_toyshop_steps
+  hint: 那间积灰的老玩具店门前，台阶上却有几道新鲜的鞋印，只往下走，没往上走
+  where: simpson_building
+  pays_off: k_bar
+  stages:
+  - hint: 天黑以后，积灰的玻璃后面映出几个走动的人影，可这阵子并没有人走下台阶
+    when: flag:corr_21
+    flag: sign_fs_toyshop_steps_1
+- id: fs_iron_door_painting
+  hint: 吧台边那幅画着铁门的画，画框底下的地砖比别处磨得更亮，像总有人站在那里
+  where: alarm_bar
+  pays_off: e_first_teatro
+  stages:
+  - hint: 走近那幅画，画里的门缝渗出一丝凉气，带着湖水的腥味，耳边好像有车轮声
+    when: flag:corr_25
+    flag: sign_fs_iron_door_painting_1
+- id: fs_unknown_key
+  hint: 钥匙串上有一把说不出来历的钥匙，齿口却磨得发亮，像你天天都在用它
+  where: agent_home
+  pays_off: k_feb12
+  stages:
+  - hint: 床头柜上压着一张你不记得写过的纸条，字歪歪扭扭，可笔迹分明是你自己的
+    when: flag:corr_10

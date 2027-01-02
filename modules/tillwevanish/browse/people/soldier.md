@@ -24,6 +24,22 @@ stats:
   移动: 8
 called: 穿制服的年轻士兵
 attacks:
-- 格斗(斗殴) 50%，伤害 1D3+DB
-- 射击(手枪) 40%，伤害 1D8
+- skill: 格斗(斗殴)
+  damage: 1D3+DB
+  name: 徒手
+  value: 50
+  natural: true
+- skill: 射击(手枪)
+  damage: 1D8
+  firearm: true
+  impale: true
+  range: 15
+  capacity: 7
+  loaded: 7
+  volley: 3
+  mechanism: auto
+  loading: magazine
+  name: 配枪
+  value: 40
+  natural: false
 ```

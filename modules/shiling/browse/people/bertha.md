@@ -5,35 +5,47 @@
 ```yaml
 id: bertha
 name: 伯莎·史密斯
-role: NPPD 第九区现任负责人
-look: 黑色短卷发，没有涂口红，白色细条纹的黑西装套装。
-personality: 第八区时就干练规矩；想在岗位上令人敬佩、保护无辜；新教信仰。与三角洲和非自然事件无关。
-voice: 简短、公事公办；涉及保密时会停顿一下再回答。
-goal: 守好办公室，不随意回答亚当森相关的问题。
+role: NPPD 第九区办公室现任负责人
+look: 黑色短卷发，不涂口红，白细条纹的黑西装套装
+personality: 干练规矩，有新教信仰，想保护无辜
+voice: 公事公办，句子简短
+goal: 在岗位上令人敬佩
 knows:
-- 上级告知她亚当森在一次对网上恐怖分子的联合调查行动中牺牲
-- 她收到过不要随意回答亚当森相关问题的指令
-- 2008 年 1 月初入驻第九区（原文另处写“一个月前”调任，她自己说“才调来一两周”，原文矛盾）
-- 若特工也在第九区工作：特工从 9 号起没按要求出勤（她不会主动提）
+- 一个月前从第八区调来，与 DG 无关
+- 她被告知亚当森在一次网上恐怖分子联合调查中牺牲，并收到不要随意回答的指令
 lies:
-- 信任特工的官方身份后被问亚当森，说自己才调来一两周，对亚当森不太熟，东西已被收拾过，不会找到有用的材料；追问具体时间，她狐疑地看一眼，表示不便回答
+- 信任官方身份后，被问起亚当森，说自己才调来一两周、不熟、东西已经收拾了；追问具体时间就狐疑、不便回答
 clues:
-- c_bertha_word
+- c_bertha_info
 gates:
-  c_bertha_word:
-    skill: 说服
+  c_bertha_info:
+    skill: 行政
 location: nppd_office
 stats:
   力量: 45
   体质: 45
   敏捷: 55
-  意志: 65
   生命: 9
-  闪避: 27
-  格斗(斗殴): 50
-  射击(手枪): 40
-called: 穿细条纹西装的女士
+  徒手搏斗: 50
+  射击: 40
+called: 黑西装的短发女人
 attacks:
-- 格斗(斗殴) 50%，伤害 1D4
-- 射击(手枪) 40%，伤害 1D10
+- skill: 徒手搏斗
+  damage: 1D4
+  name: 徒手
+  value: 50
+  natural: true
+- skill: 射击
+  damage: 1D10
+  firearm: true
+  impale: true
+  range: 15
+  capacity: 12
+  loaded: 12
+  volley: 3
+  mechanism: auto
+  loading: magazine
+  name: 手枪
+  value: 40
+  natural: false
 ```

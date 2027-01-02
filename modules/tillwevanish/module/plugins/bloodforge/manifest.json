@@ -1,0 +1,74 @@
+{
+  "id": "bloodforge",
+  "name": "余烬",
+  "version": "1.0.0",
+  "description": "按实物追踪配发武器和样品。实际造成流血伤害后记录使用者与生还受害者，只有使用者承受异象检定。充能、时限与到期后果由守秘人裁定，不公开武器状态。",
+  "hooks": ["start", "action", "harm", "timer", "roll"],
+  "capabilities": ["timer", "dice", "show", "sanity", "damage"],
+  "actions": [
+    {
+      "name": "deadline",
+      "description": "插件提示待定时后，为受影响的本组调查员指定 who 和距发作的 minutes（1 至 10080）。按实际情况定时，不默认立即死亡。到期中断并交还裁定，NPC 的结局由守秘人另行处理。"
+    },
+    {
+      "name": "replacement",
+      "description": "换领或取得下属枪械后，指明本人已收到的替代枪实物 ID（item）。插件投幸运，失败时新枪仍需充能。不能填原配枪，不另掷骰。"
+    },
+    {
+      "name": "activate",
+      "description": "持有者的待机武器确已造成致命伤且守秘人判定积蓄足够时，以 item 指向该实物 ID 激活。不设置固定击杀数。"
+    },
+    {
+      "name": "contact",
+      "description": "接触已激活武器较久后可以触发个人幻象，item 填本人持有的实物 ID。严重时附 shock=true 检定理智；轻微时仅展示异象。"
+    }
+  ],
+  "tests": [
+    {
+      "name": "同名实物各自登记",
+      "event": {"hook":"start"},
+      "context": {"investigators":[{"id":"a","weapons":{"g1":"瓦尔特 PPK 配枪（握柄刻着奇怪的花纹）"}},{"id":"b","weapons":{"g2":"瓦尔特 PPK 配枪（握柄刻着奇怪的花纹）"}}]},
+      "expected_state": {"arms":{"g1":"active","g2":"active","i_ppk_demo":"active"}}
+    },
+    {
+      "name": "击伤生还者",
+      "event": {"hook":"harm","injury":"w1","item":"g","who":"b","target":"c","human":true,"amount":3,"dead":false},
+      "state": {"arms":{"g":"active"}},
+      "context": {"investigators":[{"id":"b"}]},
+      "expected_state": {"marked":{"b":"pending","c":"pending"}},
+      "expected_effects": [
+        {"kind":"show","to":["b"],"frames":[{"text":"四周骤然冷了下来。一团白炽的火在极远处睁开眼睛。"}]},
+        {"kind":"sanity","who":"b","success":"1D3","failure":"1D8","sanity_kind":"supernatural"}
+      ]
+    },
+    {
+      "name": "换枪检定失败",
+      "event": {"hook":"action","action":"replacement","arguments":{"item":"new"}},
+      "context": {"acting":"a","investigators":[{"id":"a","weapons":{"new":"替换品"}}]},
+      "state": {"arms":{"old":"active"}},
+      "checks": [false],
+      "expected_state": {"arms":{"old":"active","new":"dormant"}}
+    },
+    {
+      "name": "指定发作时间",
+      "event": {"hook":"action","action":"deadline","arguments":{"who":"b","minutes":300}},
+      "context": {"members":["b"]},
+      "state": {"marked":{"b":"pending"}},
+      "expected_state": {"marked":{"b":"waiting"}},
+      "expected_effects": [{"kind":"timer","key":"burn","who":"b","minutes":300,"interrupt":true}]
+    },
+    {
+      "name": "到期给本人提示",
+      "event": {"hook":"timer","key":"burn","who":"b"},
+      "state": {"marked":{"b":"waiting"}},
+      "expected_state": {"marked":{"b":"due"}},
+      "expected_effects": [{"kind":"show","to":["b"],"frames":[{"text":"热意已穿过皮肤，从骨头里漫了出来。"}]}]
+    },
+    {
+      "name": "明确标记的现场火球溅射",
+      "event": {"hook":"roll","purpose":"sanity","who":"b","sanity_kind":"factory_fire"},
+      "checks": [false], "dice": [5],
+      "expected_effects": [{"kind":"damage","who":"b","amount":5}]
+    }
+  ]
+}

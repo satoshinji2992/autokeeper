@@ -55,7 +55,7 @@ keeper_notes: '原作规则：CoC 7 版，2-5 人，可用旧卡；原作没有�
   '
 flags:
   bought_gear: 调查员在渔具铺买了东西，老头送了线香
-  zhang_aboard: 老张已到，带调查员上了船
+  zhang_aboard: 老张已和调查员碰面并招呼登船
   set_sail: 乘风破浪888号离开码头
   at_nearshore: 船停在近海钓点
   mirage_risen: 日出时出现了蜃气，老张的烙印被唤醒
@@ -77,6 +77,7 @@ flags:
   sign_fs_zhang_far_gaze_1: 伏笔 fs_zhang_far_gaze 第 1 步露出了，场景图换成：船舷边多了一个背对甲板、朝远海站着的敦实人影。（露出时由引擎设置）
   sign_fs_radio_static_1: 伏笔 fs_radio_static 第 1 步露出了，场景图换成：电台面板上的一盏小红灯微微亮着。（露出时由引擎设置）
 start: wharf
+opening_people: {}
 start_time: D1 04:30
 opening: '凌晨四点半，你们起了个大早，带着些许困意来到芝罘湾渔人码头集合。春日拂晓前的空气带着凉意，掺着海水的咸腥涌入鼻腔。天还没亮，墨蓝色天幕下只能瞧见隐约的码头轮廓。几盏昏黄路灯下，早起的钓客搓着手等船家；码头入口处，几个挂着小灯泡的早餐、渔具铺子已经支了起来。海浪一下一下拍着堤岸和停靠齐整的渔船，哗啦哗啦地响。
 

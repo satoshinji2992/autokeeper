@@ -16,7 +16,7 @@ knows:
 clues:
 - c_wake_sneak
 - c_farm_history
-location: manor
+location: manor_hall
 portrait: servants
 called: 压低声音的仆人
 ```

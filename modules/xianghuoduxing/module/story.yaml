@@ -184,44 +184,54 @@ endings:
     text: §247：车夫们放弃了被打倒的调查员，驾车离开。早晨，他从树林里站了起来，离开了烬头村。
     reward: 度过冒险，可以保留角色卡；打过勾的技能可做成长检定
   - id: burned
+    outcome_condition: 死亡
     title: 灯塔上的火
     condition: flag:burned_on_beacon
     text: §65/§77/§93/§109/§123：调查员没能逃出灯塔的火焰，被烧死在高台上。
   - id: chant_end
+    outcome_condition: 死亡
     title: 第二颗太阳
     condition: flag:chant_cast
     requires: [c_chant]
     text: §270：火舌停在半空，村民涂黑的面孔变白剥落，天上升起第二颗太阳。人群、村庄和山丘都被焚化；调查员的存在被解放，飞往北落师门，在活火焰中起舞。方圆十六英里被毁，他也不能幸免。
   - id: summon_end
+    outcome_condition: 死亡
     title: 群星坠落
     condition: flag:summon_cast
     requires: [c_fire_tome]
     text: §80：调查员念起召唤天之火，村民同声吟诵，群星坠落，他被烧死。
   - id: star_madness
+    outcome_condition: 死亡
     title: 我是星星
     condition: flag:star_madness
     text: §220：调查员的理智归零，彻悟自己就是一颗星星，被烧死。
   - id: command_return
+    outcome_condition: 死亡
     title: 群星归位
     condition: flag:command_return
     text: §255：调查员号令群星返回原位。群星飘升，村民喘息着，陷入深深的悲伤；他仍被烧死。
   - id: command_release
+    outcome_condition: 死亡
     title: 解脱
     condition: flag:command_release
     text: §243：调查员号令群星放他解脱，被白炽的光湮灭、烧死。
   - id: command_burn
+    outcome_condition: 死亡
     title: 陪葬
     condition: flag:command_burn_village
     text: §231：光点落下，全村人燃烧起来，无人生还；调查员也被烧死，村子为他陪葬。
   - id: bear_death
+    outcome_condition: 死亡
     title: 熊爪之下
     condition: flag:killed_by_bear
     text: §193：调查员被黑熊撕碎。
   - id: fall_death
+    outcome_condition: 死亡
     title: 崖下
     condition: flag:fell_to_death
     text: §92：调查员坠下断崖，失血而死。
   - id: roof_death
+    outcome_condition: 死亡
     title: 坍塌的教堂
     condition: flag:crushed_by_roof
     text: §196：教堂屋顶塌下，把调查员砸死。

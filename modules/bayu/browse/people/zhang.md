@@ -59,5 +59,9 @@ looks:
 important: true
 called: 穿蓝工装的敦实船长
 attacks:
-- 格斗(斗殴) 40%，伤害 1D3+DB
+- skill: 格斗(斗殴)
+  damage: 1D3+DB
+  name: 徒手
+  value: 40
+  natural: true
 ```

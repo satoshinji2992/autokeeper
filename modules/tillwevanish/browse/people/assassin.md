@@ -25,6 +25,21 @@ stats:
   移动: 8
 called: 暗处持枪的男人
 attacks:
-- 射击(手枪) 55%，伤害 1D10
-- 格斗(斗殴) 50%，伤害 1D3+DB
+- skill: 射击(手枪)
+  damage: 1D10
+  firearm: true
+  impale: true
+  range: 15
+  capacity: 6
+  loaded: 6
+  volley: 3
+  mechanism: revolver
+  name: .38 左轮手枪
+  value: 55
+  natural: false
+- skill: 格斗(斗殴)
+  damage: 1D3+DB
+  name: 徒手
+  value: 50
+  natural: true
 ```
